@@ -26,3 +26,11 @@ This repository host files generated from [DNS-over-HTTPS wiki](https://github.c
 ### [doh-servers.md](data/doh-servers.md): Server list as DNSStamp
 
 For `dnscrypt-proxy` clients.
+Add this to the [sources] section of your `dnscrypt-proxy.toml` configuration file:
+
+```
+    [sources.'doh-wiki-servers']
+    urls = ['https://raw.githubusercontent.com/DNSStamp/DNS-over-HTTPS/refs/heads/main/data/doh-servers.md']
+    minisign_key = 'RWQQuGTFlbyESiBw2gVvPycVzihrST2VmkIX2Tx45dao0BrVMblytZSA'
+    cache_file = 'doh-wiki-servers.md'
+```
