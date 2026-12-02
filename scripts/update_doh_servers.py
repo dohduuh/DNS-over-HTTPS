@@ -453,11 +453,11 @@ def render_markdown(servers: list[dict]) -> str:
         comment = server.get("comment") or "No additional information provided."
         try:
             stamp = make_doh_stamp(server)
-            stamp_note = ""
         except Exception as exc:
-            # Do not silently emit an unpinned stamp if lookup fails.
-            stamp = None
-            stamp_note = f"Stamp generation failed: {exc}"
+            # Skip this endpoint in Markdown if DNS resolution or TLS pin
+            # retrieval fails. It remains in the JSON output.
+            print(f"Skipping {server.get('base_url', '')} in Markdown: {exc}")
+            continue
 
         properties = []
         if server.get("flag_nolog") is True:
@@ -477,10 +477,7 @@ def render_markdown(servers: list[dict]) -> str:
             f"DoH URL: {server.get('base_url', '')}",
             "",
         ])
-        if stamp:
-            lines.append(stamp)
-        else:
-            lines.append(f"<!-- {html.escape(stamp_note)} -->")
+        lines.append(stamp)
         lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"
