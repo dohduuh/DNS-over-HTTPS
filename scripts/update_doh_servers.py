@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
 """Extract individual DoH endpoints and their flags from curl's wiki."""
 
+import base64
 import hashlib
 import html
 import json
 import re
+import socket
+import select
+import time
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 import requests
+from cryptography import x509
+from cryptography.x509 import ExtensionNotFound
+from OpenSSL import SSL, crypto
 
 WIKI_URL = "https://raw.githubusercontent.com/wiki/curl/curl/DNS-over-HTTPS.md"
 OUTPUT = Path("data/doh-servers.json")
+MARKDOWN_OUTPUT = Path("data/doh-servers.md")
 
 
 def make_id(base_url: str) -> str:
@@ -231,6 +239,253 @@ def working_for_endpoint(values: list[bool | None], endpoint_index: int,
     return None
 
 
+
+def flag_text(value: bool | None) -> str:
+    """Render a tri-state flag as readable Markdown text."""
+    if value is True:
+        return ":heavy_check_mark:"
+    if value is False:
+        return ":x:"
+    return "?"
+
+
+def _lp(value: bytes) -> bytes:
+    """Encode a DNS stamp length-prefixed byte string."""
+    if len(value) > 255:
+        raise ValueError("DNS stamp field is longer than 255 bytes")
+    return bytes((len(value),)) + value
+
+
+# TBS SHA-256 pins published by Let's Encrypt. Keep in sync with
+# dnscrypt-resolvers/utils/lets_encrypt.py.
+LETS_ENCRYPT_HASHES = [
+    bytes.fromhex("8c5033973ffe4ff1ef0aa92984fc93281ba7a9278ef8bf641226b898d10d4e74"),
+    bytes.fromhex("369d1cf858e309c02aa2824c3763e12c05975e03291bff2bb462567bcbe93f21"),
+    bytes.fromhex("32edbb11cc258fbe33c2cd24a149270f0be6f446f57264b3bd1c25b98533272e"),
+]
+
+
+def resolve_host(hostname: str, port: int) -> list[str]:
+    """Resolve a DoH hostname and return unique IPs, IPv4 first."""
+    results = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
+    ipv4, ipv6 = [], []
+    for family, _, _, _, sockaddr in results:
+        ip = sockaddr[0]
+        target = ipv4 if family == socket.AF_INET else ipv6
+        if ip not in target:
+            target.append(ip)
+    return ipv4 + ipv6
+
+
+def _parse_der_length(data: bytes, offset: int) -> tuple[int, int]:
+    if data[offset] < 0x80:
+        return data[offset], 1
+    count = data[offset] & 0x7f
+    length = int.from_bytes(data[offset + 1:offset + 1 + count], "big")
+    return length, 1 + count
+
+
+def _tbs_sha256(cert_der: bytes) -> bytes:
+    """Return SHA-256 of the X.509 TBSCertificate, as dnscrypt-proxy expects."""
+    if not cert_der or cert_der[0] != 0x30:
+        raise ValueError("Invalid DER certificate")
+    _, outer_len_size = _parse_der_length(cert_der, 1)
+    tbs_start = 1 + outer_len_size
+    if cert_der[tbs_start] != 0x30:
+        raise ValueError("Invalid TBSCertificate sequence")
+    tbs_len, tbs_len_size = _parse_der_length(cert_der, tbs_start + 1)
+    tbs_end = tbs_start + 1 + tbs_len_size + tbs_len
+    return hashlib.sha256(cert_der[tbs_start:tbs_end]).digest()
+
+
+def fetch_peer_chain(ip: str, port: int, hostname: str, timeout: float = 15):
+    """Connect to a resolved IP using the original hostname as TLS SNI."""
+    context = SSL.Context(SSL.TLS_CLIENT_METHOD)
+    context.set_default_verify_paths()
+    context.set_verify(SSL.VERIFY_PEER, lambda *args: True)
+
+    sock = socket.create_connection((ip, port), timeout=timeout)
+    sock.setblocking(False)
+    conn = SSL.Connection(context, sock)
+    conn.set_tlsext_host_name(hostname.encode("ascii"))
+    conn.set_connect_state()
+    deadline = time.monotonic() + timeout
+
+    try:
+        while True:
+            try:
+                conn.do_handshake()
+                break
+            except SSL.WantReadError:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    raise TimeoutError("TLS handshake timed out")
+                select.select([sock], [], [], remaining)
+            except SSL.WantWriteError:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    raise TimeoutError("TLS handshake timed out")
+                select.select([], [sock], [], remaining)
+
+        chain = conn.get_peer_cert_chain()
+        if not chain:
+            raise RuntimeError("TLS server did not provide a certificate chain")
+
+        certs = []
+        for cert in chain:
+            der = crypto.dump_certificate(crypto.FILETYPE_ASN1, cert)
+            parsed = cert.to_cryptography()
+            subject = cert.get_subject()
+            try:
+                is_ca = parsed.extensions.get_extension_for_class(
+                    x509.BasicConstraints
+                ).value.ca
+            except ExtensionNotFound:
+                is_ca = False
+            certs.append({
+                "hash": _tbs_sha256(der),
+                "is_ca": is_ca,
+                "self_issued": parsed.subject == parsed.issuer,
+                "organization": subject.O or "",
+            })
+        return certs
+    finally:
+        try:
+            conn.shutdown()
+        except Exception:
+            pass
+        sock.close()
+
+
+def lookup_doh_metadata(hostname: str, port: int) -> tuple[str, list[bytes]]:
+    """Resolve the hostname and derive dnscrypt-proxy-compatible CA pins."""
+    ips = resolve_host(hostname, port)
+    if not ips:
+        raise RuntimeError(f"No IP addresses found for {hostname}")
+
+    # Match utils/add-doh-ip.py: put a resolved address in the stamp's addr field.
+    ip = ips[0]
+    chain = fetch_peer_chain(ip, port, hostname)
+    selected = next(
+        (
+            cert for cert in reversed(chain)
+            if cert["is_ca"] and not cert["self_issued"]
+        ),
+        None,
+    )
+    if selected is None:
+        raise RuntimeError("TLS chain has no non-root CA certificate sent by the server")
+
+    # Match utils/lets_encrypt.py: Let's Encrypt stamps pin all supported chain hashes.
+    if any(cert["is_ca"] and cert["organization"] == "Let's Encrypt" for cert in chain):
+        return ip, LETS_ENCRYPT_HASHES
+
+    return ip, [selected["hash"]]
+
+
+def make_doh_stamp(server: dict) -> str:
+    """Build a DoH stamp with a resolved IP and a TLS CA certificate pin."""
+    parsed = urlsplit(server["base_url"])
+    if parsed.scheme.lower() != "https" or not parsed.hostname:
+        raise ValueError(f"Not a valid HTTPS resolver URL: {server['base_url']}")
+
+    hostname = parsed.hostname.encode("idna").decode("ascii")
+    port = parsed.port or 443
+    stamp_address, hashes = lookup_doh_metadata(hostname, port)
+
+    if ":" in stamp_address and not stamp_address.startswith("["):
+        stamp_address = f"[{stamp_address}]"
+    if port != 443:
+        stamp_address = f"{stamp_address}:{port}"
+
+    path = parsed.path or "/"
+    props = 0
+    if server.get("flag_dnssec") is True:
+        props |= 1 << 0
+    if server.get("flag_nolog") is True:
+        props |= 1 << 1
+    if server.get("flag_nofilter") is True:
+        props |= 1 << 2
+
+    # VLP-encode one or more SHA-256 TBS certificate hashes.
+    hash_field = b""
+    for index, cert_hash in enumerate(hashes):
+        length = len(cert_hash) | (0x80 if index < len(hashes) - 1 else 0)
+        hash_field += bytes((length,)) + cert_hash
+
+    payload = (
+        b"\x02"
+        + props.to_bytes(8, "little")
+        + _lp(stamp_address.encode("utf-8"))
+        + hash_field
+        + _lp(hostname.encode("utf-8"))
+        + _lp(path.encode("utf-8"))
+    )
+    encoded = base64.urlsafe_b64encode(payload).decode("ascii").rstrip("=")
+    return "sdns://" + encoded
+
+
+def markdown_slug(value: str) -> str:
+    """Create a simple lowercase heading slug."""
+    slug = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+    return slug or "resolver"
+
+
+def render_markdown(servers: list[dict]) -> str:
+    """Render DoH resolver sections with DNS stamps, like public-resolvers.md."""
+    lines = [
+        "# public-resolvers",
+        "",
+        "This is a list of public DNS-over-HTTPS resolvers.",
+        "",
+        "Each resolver entry includes an `sdns://` DNS stamp for DNS-over-HTTPS.",
+        "Stamps include a resolved server IP and a pin for the TLS issuing CA.",
+        "Only properties explicitly marked true in the source list are enabled.",
+        "",
+        "--",
+        "",
+    ]
+
+    for server in servers:
+        name = server.get("name", "Unknown resolver")
+        endpoint_id = server.get("id", "")
+        heading = f"{markdown_slug(name)}-{endpoint_id}" if endpoint_id else markdown_slug(name)
+        comment = server.get("comment") or "No additional information provided."
+        try:
+            stamp = make_doh_stamp(server)
+            stamp_note = ""
+        except Exception as exc:
+            # Do not silently emit an unpinned stamp if lookup fails.
+            stamp = None
+            stamp_note = f"Stamp generation failed: {exc}"
+
+        properties = []
+        if server.get("flag_nolog") is True:
+            properties.append("No logging")
+        if server.get("flag_nofilter") is True:
+            properties.append("No filtering")
+        if server.get("flag_dnssec") is True:
+            properties.append("DNSSEC validation")
+        property_text = ", ".join(properties) if properties else "No properties confirmed"
+
+        lines.extend([
+            f"## {heading}",
+            "",
+            f"{name}.",
+            comment,
+            f"{property_text}.",
+            f"DoH URL: {server.get('base_url', '')}",
+            "",
+        ])
+        if stamp:
+            lines.append(stamp)
+        else:
+            lines.append(f"<!-- {html.escape(stamp_note)} -->")
+        lines.append("")
+
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def main() -> None:
     response = requests.get(
         WIKI_URL,
@@ -291,7 +546,13 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    MARKDOWN_OUTPUT.write_text(
+        render_markdown(servers),
+        encoding="utf-8",
+    )
+
     print(f"Wrote {len(servers)} DoH endpoints to {OUTPUT}")
+    print(f"Wrote Markdown list to {MARKDOWN_OUTPUT}")
 
 
 if __name__ == "__main__":
