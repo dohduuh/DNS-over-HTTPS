@@ -3,9 +3,7 @@
     {
       "id": "9bc3c7affa7c",
       "name": "AdFilter",
-      "base_url": [
-        "https://per.adfilter.net/dns-query"
-      ],
+      "base_url": "https://per.adfilter.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -15,9 +13,7 @@
     {
       "id": "29d89c5c9caa",
       "name": "AdFilter",
-      "base_url": [
-        "https://adl.adfilter.net/dns-query"
-      ],
+      "base_url": "https://adl.adfilter.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -27,9 +23,7 @@
     {
       "id": "4bb18e437c73",
       "name": "Adfreedns",
-      "base_url": [
-        "https://adfreedns.top/dns-query"
-      ],
+      "base_url": "https://adfreedns.top/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -39,9 +33,7 @@
     {
       "id": "b00d491890ef",
       "name": "AdGuard",
-      "base_url": [
-        "https://dns.adguard-dns.com/dns-query"
-      ],
+      "base_url": "https://dns.adguard-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -51,9 +43,7 @@
     {
       "id": "12c661ef8146",
       "name": "AdGuard",
-      "base_url": [
-        "https://family.adguard-dns.com/dns-query"
-      ],
+      "base_url": "https://family.adguard-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -63,9 +53,7 @@
     {
       "id": "610914c7252b",
       "name": "AdGuard",
-      "base_url": [
-        "https://unfiltered.adguard-dns.com/dns-query"
-      ],
+      "base_url": "https://unfiltered.adguard-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -75,9 +63,7 @@
     {
       "id": "f69124aa7682",
       "name": "AliDNS",
-      "base_url": [
-        "https://dns.alidns.com/dns-query"
-      ],
+      "base_url": "https://dns.alidns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -87,9 +73,7 @@
     {
       "id": "5a7cf20d792e",
       "name": "Andrews & Arnold",
-      "base_url": [
-        "https://dns.aa.net.uk/dns-query"
-      ],
+      "base_url": "https://dns.aa.net.uk/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -99,9 +83,7 @@
     {
       "id": "92b63ebac4c9",
       "name": "Angry.im",
-      "base_url": [
-        "https://doh.angry.im/dns-query"
-      ],
+      "base_url": "https://doh.angry.im/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -111,9 +93,7 @@
     {
       "id": "78dd5841eae9",
       "name": "anon.no",
-      "base_url": [
-        "https://dns.anon.no/dns-query"
-      ],
+      "base_url": "https://dns.anon.no/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -123,9 +103,7 @@
     {
       "id": "baa673f6e9a6",
       "name": "applewebkit.dev",
-      "base_url": [
-        "https://dns.applewebkit.dev/dns-query"
-      ],
+      "base_url": "https://dns.applewebkit.dev/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -135,9 +113,7 @@
     {
       "id": "bee246290bfa",
       "name": "Aquilenet DNS",
-      "base_url": [
-        "https://dns.aquilenet.fr/dns-query"
-      ],
+      "base_url": "https://dns.aquilenet.fr/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -147,9 +123,7 @@
     {
       "id": "fcd0b7c0fe75",
       "name": "arnor.org",
-      "base_url": [
-        "https://nsec.arnor.org/dns-query"
-      ],
+      "base_url": "https://nsec.arnor.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -159,9 +133,7 @@
     {
       "id": "d04f8d9e03af",
       "name": "Asteri Moon",
-      "base_url": [
-        "https://dns.asterimoon.com/dns-query"
-      ],
+      "base_url": "https://dns.asterimoon.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -171,9 +143,7 @@
     {
       "id": "82f51eefeae4",
       "name": "a47.me",
-      "base_url": [
-        "https://dns.a47.me/dns-query"
-      ],
+      "base_url": "https://dns.a47.me/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -183,9 +153,7 @@
     {
       "id": "04a7747e8b58",
       "name": "bazooki-infra.dev",
-      "base_url": [
-        "https://bazooki-infra.dev/dns-query"
-      ],
+      "base_url": "https://bazooki-infra.dev/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -195,9 +163,7 @@
     {
       "id": "e67b9c1ee81f",
       "name": "BeatQuantum",
-      "base_url": [
-        "https://beatquantum.com/dns-query"
-      ],
+      "base_url": "https://beatquantum.com/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -207,9 +173,7 @@
     {
       "id": "b5644b851b51",
       "name": "Belnet",
-      "base_url": [
-        "https://dns.belnet.be/dns-query"
-      ],
+      "base_url": "https://dns.belnet.be/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -219,9 +183,7 @@
     {
       "id": "40e18c550385",
       "name": "Ben Hocking",
-      "base_url": [
-        "https://dns.bmwhocking.com/dns-query"
-      ],
+      "base_url": "https://dns.bmwhocking.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -231,9 +193,7 @@
     {
       "id": "4044b8374cbd",
       "name": "BITServices",
-      "base_url": [
-        "https://dns.bitservices.io/dns-query"
-      ],
+      "base_url": "https://dns.bitservices.io/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -243,9 +203,7 @@
     {
       "id": "a9e1eb66b382",
       "name": "Blokada DNS",
-      "base_url": [
-        "https://dns.blokada.org/dns-query"
-      ],
+      "base_url": "https://dns.blokada.org/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -255,9 +213,7 @@
     {
       "id": "cdf753b7ba78",
       "name": "Blue Shield Umbrella",
-      "base_url": [
-        "https://rfree1.blue-shield.at/dns-query"
-      ],
+      "base_url": "https://rfree1.blue-shield.at/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -267,9 +223,7 @@
     {
       "id": "c1ff84ca8ba8",
       "name": "Blue Shield Umbrella",
-      "base_url": [
-        "https://rfree2.blue-shield.at/dns-query"
-      ],
+      "base_url": "https://rfree2.blue-shield.at/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -279,9 +233,7 @@
     {
       "id": "8bdadf1ec9f1",
       "name": "brembeck.cloud",
-      "base_url": [
-        "https://dns.brembeck.cloud/dns-query"
-      ],
+      "base_url": "https://dns.brembeck.cloud/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -291,9 +243,7 @@
     {
       "id": "59bf8aa03bd2",
       "name": "busold.ws",
-      "base_url": [
-        "https://dns.busold.ws/dns-query"
-      ],
+      "base_url": "https://dns.busold.ws/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -303,9 +253,7 @@
     {
       "id": "1433ec57952c",
       "name": "Canarypwn",
-      "base_url": [
-        "https://doh.aaaab3n.moe/dns-query-114514"
-      ],
+      "base_url": "https://doh.aaaab3n.moe/dns-query-114514",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -315,9 +263,7 @@
     {
       "id": "f31ef5753226",
       "name": "caspervk.net",
-      "base_url": [
-        "https://dns.caspervk.net/dns-query"
-      ],
+      "base_url": "https://dns.caspervk.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -327,9 +273,7 @@
     {
       "id": "cf244594675d",
       "name": "CERT Estonia",
-      "base_url": [
-        "https://dns.cert.ee/dns-query"
-      ],
+      "base_url": "https://dns.cert.ee/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -339,9 +283,7 @@
     {
       "id": "af577a36df97",
       "name": "chenu.ch",
-      "base_url": [
-        "https://dns.chenu.ch/dns-query"
-      ],
+      "base_url": "https://dns.chenu.ch/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -351,9 +293,7 @@
     {
       "id": "6036b0308c65",
       "name": "Christer Warén",
-      "base_url": [
-        "https://dns.christerwaren.fi"
-      ],
+      "base_url": "https://dns.christerwaren.fi",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -363,9 +303,7 @@
     {
       "id": "11d9f371951e",
       "name": "ChunghwaMC",
-      "base_url": [
-        "https://dns.chunghwamc.com/dns-query"
-      ],
+      "base_url": "https://dns.chunghwamc.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -375,9 +313,7 @@
     {
       "id": "98e0f17b0b61",
       "name": "CIRA Canadian Shield",
-      "base_url": [
-        "https://private.canadianshield.cira.ca/dns-query"
-      ],
+      "base_url": "https://private.canadianshield.cira.ca/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -387,9 +323,7 @@
     {
       "id": "bdc77da24ca7",
       "name": "CIRA Canadian Shield",
-      "base_url": [
-        "https://protected.canadianshield.cira.ca/dns-query"
-      ],
+      "base_url": "https://protected.canadianshield.cira.ca/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -399,9 +333,7 @@
     {
       "id": "6858e81051bf",
       "name": "CIRA Canadian Shield",
-      "base_url": [
-        "https://family.canadianshield.cira.ca/dns-query"
-      ],
+      "base_url": "https://family.canadianshield.cira.ca/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -411,9 +343,7 @@
     {
       "id": "89857f00bd24",
       "name": "Cisco Umbrella (OpenDNS)",
-      "base_url": [
-        "https://doh.opendns.com/dns-query"
-      ],
+      "base_url": "https://doh.opendns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -423,9 +353,7 @@
     {
       "id": "09b9ff5762c0",
       "name": "Cisco Umbrella (OpenDNS)",
-      "base_url": [
-        "https://doh.familyshield.opendns.com/dns-query"
-      ],
+      "base_url": "https://doh.familyshield.opendns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -435,9 +363,7 @@
     {
       "id": "2c672b2ef7bc",
       "name": "Cisco Umbrella (OpenDNS)",
-      "base_url": [
-        "https://doh.umbrella.com/dns-query"
-      ],
+      "base_url": "https://doh.umbrella.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -447,9 +373,7 @@
     {
       "id": "cc619eca71be",
       "name": "CleanBrowsing",
-      "base_url": [
-        "https://doh.cleanbrowsing.org/doh/family-filter/"
-      ],
+      "base_url": "https://doh.cleanbrowsing.org/doh/family-filter/",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -459,9 +383,7 @@
     {
       "id": "206067726e83",
       "name": "CleanBrowsing",
-      "base_url": [
-        "https://doh.cleanbrowsing.org/doh/adult-filter/"
-      ],
+      "base_url": "https://doh.cleanbrowsing.org/doh/adult-filter/",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -471,9 +393,7 @@
     {
       "id": "fdb1b26222d8",
       "name": "CleanBrowsing",
-      "base_url": [
-        "https://doh.cleanbrowsing.org/doh/security-filter/"
-      ],
+      "base_url": "https://doh.cleanbrowsing.org/doh/security-filter/",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -483,9 +403,7 @@
     {
       "id": "297e7e744086",
       "name": "CleverAdmin",
-      "base_url": [
-        "https://dns1.techniverse.net/dns-query"
-      ],
+      "base_url": "https://dns1.techniverse.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -495,9 +413,7 @@
     {
       "id": "4b148f5270d8",
       "name": "Cloudflare",
-      "base_url": [
-        "https://cloudflare-dns.com/dns-query"
-      ],
+      "base_url": "https://cloudflare-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -507,9 +423,7 @@
     {
       "id": "7e78fadac684",
       "name": "Cloudflare",
-      "base_url": [
-        "https://mozilla.cloudflare-dns.com/dns-query"
-      ],
+      "base_url": "https://mozilla.cloudflare-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -519,9 +433,7 @@
     {
       "id": "5cf6e60d73e7",
       "name": "Cloudflare",
-      "base_url": [
-        "https://security.cloudflare-dns.com/dns-query"
-      ],
+      "base_url": "https://security.cloudflare-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -531,9 +443,7 @@
     {
       "id": "bad5856c7f17",
       "name": "Cloudflare",
-      "base_url": [
-        "https://family.cloudflare-dns.com/dns-query"
-      ],
+      "base_url": "https://family.cloudflare-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -543,9 +453,7 @@
     {
       "id": "ec1a0e9d333d",
       "name": "Cloudflare",
-      "base_url": [
-        "https://dns64.cloudflare-dns.com/dns-query"
-      ],
+      "base_url": "https://dns64.cloudflare-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -555,9 +463,7 @@
     {
       "id": "37ba190ba0bf",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/p0"
-      ],
+      "base_url": "https://freedns.controld.com/p0",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -567,9 +473,7 @@
     {
       "id": "42c8df0dcf2e",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/p1"
-      ],
+      "base_url": "https://freedns.controld.com/p1",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -579,9 +483,7 @@
     {
       "id": "1d81f96fbad0",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/p2"
-      ],
+      "base_url": "https://freedns.controld.com/p2",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -591,9 +493,7 @@
     {
       "id": "367da9f4eaca",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/p3"
-      ],
+      "base_url": "https://freedns.controld.com/p3",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -603,9 +503,7 @@
     {
       "id": "6bfece67c6ef",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/family"
-      ],
+      "base_url": "https://freedns.controld.com/family",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -615,9 +513,7 @@
     {
       "id": "9e1b8ae64359",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/uncensored"
-      ],
+      "base_url": "https://freedns.controld.com/uncensored",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -627,9 +523,7 @@
     {
       "id": "89dabf540432",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-oisd"
-      ],
+      "base_url": "https://freedns.controld.com/x-oisd",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -639,9 +533,7 @@
     {
       "id": "323f6e534e44",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-oisd-basic"
-      ],
+      "base_url": "https://freedns.controld.com/x-oisd-basic",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -651,9 +543,7 @@
     {
       "id": "c8b077bb88e7",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-stevenblack"
-      ],
+      "base_url": "https://freedns.controld.com/x-stevenblack",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -663,9 +553,7 @@
     {
       "id": "c324b17f2369",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-devdan"
-      ],
+      "base_url": "https://freedns.controld.com/x-devdan",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -675,9 +563,7 @@
     {
       "id": "e78d5e14fddc",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-1hosts-mini"
-      ],
+      "base_url": "https://freedns.controld.com/x-1hosts-mini",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -687,9 +573,7 @@
     {
       "id": "5585d6c21072",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-1hosts-lite"
-      ],
+      "base_url": "https://freedns.controld.com/x-1hosts-lite",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -699,9 +583,7 @@
     {
       "id": "c2c77f66fb97",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-1hosts-pro"
-      ],
+      "base_url": "https://freedns.controld.com/x-1hosts-pro",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -711,9 +593,7 @@
     {
       "id": "687de1f38e61",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-light"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-light",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -723,9 +603,7 @@
     {
       "id": "fc54dea4995c",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-normal"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-normal",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -735,9 +613,7 @@
     {
       "id": "d67ff8d45d1e",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-pro"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-pro",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -747,9 +623,7 @@
     {
       "id": "5b5b870a980a",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-proplus"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-proplus",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -759,9 +633,7 @@
     {
       "id": "9ada2ea9f595",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-ultimate"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-ultimate",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -771,9 +643,7 @@
     {
       "id": "2316d0c3c011",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-hagezi-tif"
-      ],
+      "base_url": "https://freedns.controld.com/x-hagezi-tif",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -783,9 +653,7 @@
     {
       "id": "4632c7fdc569",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-goodbyeads"
-      ],
+      "base_url": "https://freedns.controld.com/x-goodbyeads",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -795,9 +663,7 @@
     {
       "id": "0fb0bd3b4b6a",
       "name": "Control D",
-      "base_url": [
-        "https://freedns.controld.com/x-adguard"
-      ],
+      "base_url": "https://freedns.controld.com/x-adguard",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -807,9 +673,7 @@
     {
       "id": "4440076d552f",
       "name": "CynthiaLabs",
-      "base_url": [
-        "https://dns.cynthialabs.net/dns-query"
-      ],
+      "base_url": "https://dns.cynthialabs.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -819,9 +683,7 @@
     {
       "id": "0794bf2d38f4",
       "name": "CZ.NIC",
-      "base_url": [
-        "https://odvr.nic.cz/dns-query"
-      ],
+      "base_url": "https://odvr.nic.cz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -831,9 +693,7 @@
     {
       "id": "362274cc28d3",
       "name": "datenquark.de",
-      "base_url": [
-        "https://dns.datenquark.de/dns-query"
-      ],
+      "base_url": "https://dns.datenquark.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -843,9 +703,7 @@
     {
       "id": "20e723042edf",
       "name": "dev-umbrellagov",
-      "base_url": [
-        "https://dns.dev-umbrellagov.com/dns-query"
-      ],
+      "base_url": "https://dns.dev-umbrellagov.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -855,9 +713,7 @@
     {
       "id": "0b65bff71ab6",
       "name": "Digitale Gesellschaft",
-      "base_url": [
-        "https://dns.digitale-gesellschaft.ch/dns-query"
-      ],
+      "base_url": "https://dns.digitale-gesellschaft.ch/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -867,9 +723,7 @@
     {
       "id": "0b71500eade7",
       "name": "Disconnect.app",
-      "base_url": [
-        "https://doh.disconnect.app/dns-query"
-      ],
+      "base_url": "https://doh.disconnect.app/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -879,9 +733,7 @@
     {
       "id": "0d1ef362db98",
       "name": "dns.digitalsize.net",
-      "base_url": [
-        "https://dns.digitalsize.net/dns-query"
-      ],
+      "base_url": "https://dns.digitalsize.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -891,9 +743,7 @@
     {
       "id": "1b755744da34",
       "name": "DNSGuard",
-      "base_url": [
-        "https://dns.dnsguard.pub/dns-query"
-      ],
+      "base_url": "https://dns.dnsguard.pub/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -903,9 +753,7 @@
     {
       "id": "b1b737736879",
       "name": "DNS.SB",
-      "base_url": [
-        "https://doh.dns.sb/dns-query"
-      ],
+      "base_url": "https://doh.dns.sb/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -915,9 +763,7 @@
     {
       "id": "33513ddcb094",
       "name": "DNS4all",
-      "base_url": [
-        "https://doh.dns4all.eu/dns-query"
-      ],
+      "base_url": "https://doh.dns4all.eu/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -927,9 +773,7 @@
     {
       "id": "7c8ca23a956d",
       "name": "DNS4EU",
-      "base_url": [
-        "https://protective.joindns4.eu/dns-query"
-      ],
+      "base_url": "https://protective.joindns4.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -939,9 +783,7 @@
     {
       "id": "494c0b2066e8",
       "name": "DNS4EU",
-      "base_url": [
-        "https://child.joindns4.eu/dns-query"
-      ],
+      "base_url": "https://child.joindns4.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -951,9 +793,7 @@
     {
       "id": "7d31d4bb108a",
       "name": "DNS4EU",
-      "base_url": [
-        "https://noads.joindns4.eu/dns-query"
-      ],
+      "base_url": "https://noads.joindns4.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -963,9 +803,7 @@
     {
       "id": "269ce33ac037",
       "name": "DNS4EU",
-      "base_url": [
-        "https://child-noads.joindns4.eu/dns-query"
-      ],
+      "base_url": "https://child-noads.joindns4.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -975,9 +813,7 @@
     {
       "id": "09f464ff06e3",
       "name": "DNS4EU",
-      "base_url": [
-        "https://unfiltered.joindns4.eu/dns-query"
-      ],
+      "base_url": "https://unfiltered.joindns4.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -987,9 +823,7 @@
     {
       "id": "b591eac41ed8",
       "name": "dns4me",
-      "base_url": [
-        "https://ca01.dns4me.net"
-      ],
+      "base_url": "https://ca01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -999,9 +833,7 @@
     {
       "id": "f81eb2fa324b",
       "name": "dns4me",
-      "base_url": [
-        "https://ca02.dns4me.net"
-      ],
+      "base_url": "https://ca02.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1011,9 +843,7 @@
     {
       "id": "2e4a737ba37f",
       "name": "dns4me",
-      "base_url": [
-        "https://us01.dns4me.net"
-      ],
+      "base_url": "https://us01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1023,9 +853,7 @@
     {
       "id": "ba24b36a2dce",
       "name": "dns4me",
-      "base_url": [
-        "https://us02.dns4me.net"
-      ],
+      "base_url": "https://us02.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1035,9 +863,7 @@
     {
       "id": "74c41802c1b4",
       "name": "dns4me",
-      "base_url": [
-        "https://sg01.dns4me.net"
-      ],
+      "base_url": "https://sg01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1047,9 +873,7 @@
     {
       "id": "a88a880d5f30",
       "name": "dns4me",
-      "base_url": [
-        "https://sa01.dns4me.net"
-      ],
+      "base_url": "https://sa01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1059,9 +883,7 @@
     {
       "id": "6b4a4abbc7fa",
       "name": "dns4me",
-      "base_url": [
-        "https://au01.dns4me.net"
-      ],
+      "base_url": "https://au01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1071,9 +893,7 @@
     {
       "id": "216a081cb232",
       "name": "dns4me",
-      "base_url": [
-        "https://uk01.dns4me.net"
-      ],
+      "base_url": "https://uk01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1083,9 +903,7 @@
     {
       "id": "02c01a442359",
       "name": "dns4me",
-      "base_url": [
-        "https://nz01.dns4me.net"
-      ],
+      "base_url": "https://nz01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1095,9 +913,7 @@
     {
       "id": "6f1e62066d0e",
       "name": "dns4me",
-      "base_url": [
-        "https://ie01.dns4me.net"
-      ],
+      "base_url": "https://ie01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1107,9 +923,7 @@
     {
       "id": "500a982cc07d",
       "name": "dns4me",
-      "base_url": [
-        "https://de01.dns4me.net"
-      ],
+      "base_url": "https://de01.dns4me.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1119,9 +933,7 @@
     {
       "id": "959b8ab561c9",
       "name": "dnsforge.de",
-      "base_url": [
-        "https://dnsforge.de/dns-query"
-      ],
+      "base_url": "https://dnsforge.de/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1131,9 +943,7 @@
     {
       "id": "8a1c048722d8",
       "name": "dnsforge.de",
-      "base_url": [
-        "https://clean.dnsforge.de/dns-query"
-      ],
+      "base_url": "https://clean.dnsforge.de/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1143,9 +953,7 @@
     {
       "id": "15ad4bccdb2b",
       "name": "dnsforge.de",
-      "base_url": [
-        "https://hard.dnsforge.de/dns-query"
-      ],
+      "base_url": "https://hard.dnsforge.de/dns-query",
       "working": null,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1155,9 +963,7 @@
     {
       "id": "a90ba34205b4",
       "name": "dnsHome.de",
-      "base_url": [
-        "https://dns.dnshome.de/dns-query"
-      ],
+      "base_url": "https://dns.dnshome.de/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1167,9 +973,7 @@
     {
       "id": "cb2a86906b16",
       "name": "dnslow.me",
-      "base_url": [
-        "https://dnslow.me/dns-query"
-      ],
+      "base_url": "https://dnslow.me/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1179,9 +983,7 @@
     {
       "id": "16ef265267c1",
       "name": "DNS over Tor",
-      "base_url": [
-        "https://japan.dnsovertor.cc/dns-query"
-      ],
+      "base_url": "https://japan.dnsovertor.cc/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1191,9 +993,7 @@
     {
       "id": "df94fc57a54d",
       "name": "DNS over Tor",
-      "base_url": [
-        "https://chuncheon.dnsovertor.cc/dns-query"
-      ],
+      "base_url": "https://chuncheon.dnsovertor.cc/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1203,9 +1003,7 @@
     {
       "id": "8860bf2b5b98",
       "name": "DNS over Tor",
-      "base_url": [
-        "https://seoul.dnsovertor.cc/dns-query"
-      ],
+      "base_url": "https://seoul.dnsovertor.cc/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1215,9 +1013,7 @@
     {
       "id": "b2a9f2308d48",
       "name": "DNSDOH",
-      "base_url": [
-        "https://dnsdoh.art/dns-query"
-      ],
+      "base_url": "https://dnsdoh.art/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1227,9 +1023,7 @@
     {
       "id": "e8c83aa579d1",
       "name": "DNSPod",
-      "base_url": [
-        "https://dns.pub/dns-query"
-      ],
+      "base_url": "https://dns.pub/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1239,9 +1033,7 @@
     {
       "id": "67009c9dac4f",
       "name": "doh.beauty",
-      "base_url": [
-        "https://doh.beauty"
-      ],
+      "base_url": "https://doh.beauty",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1251,9 +1043,7 @@
     {
       "id": "ef656ad873de",
       "name": "doh.buzz",
-      "base_url": [
-        "https://doh.buzz/dns-query"
-      ],
+      "base_url": "https://doh.buzz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1263,9 +1053,7 @@
     {
       "id": "2f9804565e8e",
       "name": "domreg.lt",
-      "base_url": [
-        "https://doh.domreg.lt/dns-query"
-      ],
+      "base_url": "https://doh.domreg.lt/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1275,9 +1063,7 @@
     {
       "id": "fd9b8cfb72eb",
       "name": "dshubham.xyz",
-      "base_url": [
-        "https://agh.dshubham.xyz/dns-query"
-      ],
+      "base_url": "https://agh.dshubham.xyz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1287,9 +1073,7 @@
     {
       "id": "d925df810512",
       "name": "Dukun.de",
-      "base_url": [
-        "https://dukun.de/dns-query"
-      ],
+      "base_url": "https://dukun.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1299,9 +1083,7 @@
     {
       "id": "0bdd1b79aadb",
       "name": "duröhre.de",
-      "base_url": [
-        "https://xn--durhre-yxa.de/dns-query"
-      ],
+      "base_url": "https://xn--durhre-yxa.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1311,9 +1093,7 @@
     {
       "id": "d9a1f57e7007",
       "name": "d94.xyz",
-      "base_url": [
-        "https://dns.d94.xyz/dns-query"
-      ],
+      "base_url": "https://dns.d94.xyz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1323,9 +1103,7 @@
     {
       "id": "99a915b4c2db",
       "name": "Easy HNS",
-      "base_url": [
-        "https://dns.easyhns.com/dns-query"
-      ],
+      "base_url": "https://dns.easyhns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1335,9 +1113,7 @@
     {
       "id": "fba97ca2f058",
       "name": "Ekinao",
-      "base_url": [
-        "https://dns.ekinao.com/dns-query"
-      ],
+      "base_url": "https://dns.ekinao.com/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1347,9 +1123,7 @@
     {
       "id": "20b8540514c0",
       "name": "Elemental Software",
-      "base_url": [
-        "https://dns.elemental.software/dns-query"
-      ],
+      "base_url": "https://dns.elemental.software/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1359,9 +1133,7 @@
     {
       "id": "6496d1b14dda",
       "name": "envs.net",
-      "base_url": [
-        "https://dns.envs.net/dns-query"
-      ],
+      "base_url": "https://dns.envs.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1371,9 +1143,7 @@
     {
       "id": "c81b19163390",
       "name": "faked.org",
-      "base_url": [
-        "https://dns.faked.org/dns-query"
-      ],
+      "base_url": "https://dns.faked.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1383,9 +1153,7 @@
     {
       "id": "092878f00941",
       "name": "familiamv.net",
-      "base_url": [
-        "https://dnsvps.familiamv.net/dns-query"
-      ],
+      "base_url": "https://dnsvps.familiamv.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1395,9 +1163,7 @@
     {
       "id": "fe9ecc251d37",
       "name": "farshidhakimy.de",
-      "base_url": [
-        "https://dns.farshidhakimy.de/dns-query"
-      ],
+      "base_url": "https://dns.farshidhakimy.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1407,9 +1173,7 @@
     {
       "id": "5153d3bb8abf",
       "name": "FDN - French Data Network",
-      "base_url": [
-        "https://ns0.fdn.fr/dns-query"
-      ],
+      "base_url": "https://ns0.fdn.fr/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1419,9 +1183,7 @@
     {
       "id": "62d72f6f4240",
       "name": "FDN - French Data Network",
-      "base_url": [
-        "https://ns1.fdn.fr/dns-query"
-      ],
+      "base_url": "https://ns1.fdn.fr/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1431,9 +1193,7 @@
     {
       "id": "6984c28a404b",
       "name": "Feroz",
-      "base_url": [
-        "https://doh.li/dns-query"
-      ],
+      "base_url": "https://doh.li/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1443,9 +1203,7 @@
     {
       "id": "abb2f0ed67d6",
       "name": "ffmuc.net",
-      "base_url": [
-        "https://doh.ffmuc.net/dns-query"
-      ],
+      "base_url": "https://doh.ffmuc.net/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1455,9 +1213,7 @@
     {
       "id": "e5f859afc4b5",
       "name": "floriantinney.de",
-      "base_url": [
-        "https://dns.floriantinney.de/dns-query"
-      ],
+      "base_url": "https://dns.floriantinney.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1467,9 +1223,7 @@
     {
       "id": "80eb354a4144",
       "name": "Foundation for Applied Privacy",
-      "base_url": [
-        "https://doh.applied-privacy.net/query"
-      ],
+      "base_url": "https://doh.applied-privacy.net/query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -1479,9 +1233,7 @@
     {
       "id": "1d5c3e25613a",
       "name": "FurrIX vIX",
-      "base_url": [
-        "https://dns.furrix.zone/dns-query"
-      ],
+      "base_url": "https://dns.furrix.zone/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1491,9 +1243,7 @@
     {
       "id": "757159b2df59",
       "name": "FutaDNS",
-      "base_url": [
-        "https://doh.futa.gg/dns-query"
-      ],
+      "base_url": "https://doh.futa.gg/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1503,9 +1253,7 @@
     {
       "id": "d34b565c6ec3",
       "name": "Gamban",
-      "base_url": [
-        "https://dns.gamban.com/dns-query"
-      ],
+      "base_url": "https://dns.gamban.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1515,9 +1263,7 @@
     {
       "id": "b8f334f0e0a1",
       "name": "Google",
-      "base_url": [
-        "https://dns.google/dns-query"
-      ],
+      "base_url": "https://dns.google/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -1527,9 +1273,7 @@
     {
       "id": "239c6fcd6c60",
       "name": "Google",
-      "base_url": [
-        "https://dns64.dns.google/dns-query"
-      ],
+      "base_url": "https://dns64.dns.google/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -1539,9 +1283,7 @@
     {
       "id": "28158749b4bc",
       "name": "Google",
-      "base_url": [
-        "https://8888.google/dns-query"
-      ],
+      "base_url": "https://8888.google/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -1551,9 +1293,7 @@
     {
       "id": "a99ceb35e771",
       "name": "Guardio",
-      "base_url": [
-        "https://dns.guard.io/dns-query"
-      ],
+      "base_url": "https://dns.guard.io/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1563,9 +1303,7 @@
     {
       "id": "84b576fd6e5b",
       "name": "Hafnova",
-      "base_url": [
-        "https://secure.hafnova.com/dns-query"
-      ],
+      "base_url": "https://secure.hafnova.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1575,9 +1313,7 @@
     {
       "id": "5f57486c85b7",
       "name": "HaGeZi DNS",
-      "base_url": [
-        "https://root.hagezi.org/dns-query"
-      ],
+      "base_url": "https://root.hagezi.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1587,9 +1323,7 @@
     {
       "id": "e7ea2d1445d9",
       "name": "HaGeZi DNS",
-      "base_url": [
-        "https://wurzn.hagezi.org/dns-query"
-      ],
+      "base_url": "https://wurzn.hagezi.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1599,9 +1333,7 @@
     {
       "id": "45698028d75f",
       "name": "HaGeZi DNS",
-      "base_url": [
-        "https://juuri.hagezi.org/dns-query"
-      ],
+      "base_url": "https://juuri.hagezi.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1611,9 +1343,7 @@
     {
       "id": "af881257963f",
       "name": "HaGeZi DNS",
-      "base_url": [
-        "https://ctif.hagezi.org/dns-query"
-      ],
+      "base_url": "https://ctif.hagezi.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1623,9 +1353,7 @@
     {
       "id": "bde2086311f2",
       "name": "Hakase",
-      "base_url": [
-        "https://dns.haka.se/dns-query"
-      ],
+      "base_url": "https://dns.haka.se/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1635,9 +1363,7 @@
     {
       "id": "bc64d775071f",
       "name": "HNS DoH",
-      "base_url": [
-        "https://hnsdoh.com/dns-query"
-      ],
+      "base_url": "https://hnsdoh.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1647,9 +1373,7 @@
     {
       "id": "cc29932bfc5c",
       "name": "HostuxDNS",
-      "base_url": [
-        "https://dns.hostux.net/dns-query"
-      ],
+      "base_url": "https://dns.hostux.net/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1659,9 +1383,7 @@
     {
       "id": "e44961aa59b6",
       "name": "HostuxDNS",
-      "base_url": [
-        "https://dns.hostux.net/ads"
-      ],
+      "base_url": "https://dns.hostux.net/ads",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1671,9 +1393,7 @@
     {
       "id": "c3fe9ca6b11d",
       "name": "HostuxDNS",
-      "base_url": [
-        "https://dns.hostux.net/family"
-      ],
+      "base_url": "https://dns.hostux.net/family",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1683,9 +1403,7 @@
     {
       "id": "6fa63776a945",
       "name": "HostuxDNS",
-      "base_url": [
-        "https://dns.hostux.net/strict"
-      ],
+      "base_url": "https://dns.hostux.net/strict",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1695,9 +1413,7 @@
     {
       "id": "1e2e80d0a4d2",
       "name": "Huque",
-      "base_url": [
-        "https://doth.huque.com/dns-query"
-      ],
+      "base_url": "https://doth.huque.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1707,9 +1423,7 @@
     {
       "id": "8d89063445f2",
       "name": "In-Berlin",
-      "base_url": [
-        "https://dns1.in-berlin.de/dns-query"
-      ],
+      "base_url": "https://dns1.in-berlin.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1719,9 +1433,7 @@
     {
       "id": "fafd4ee6a3fe",
       "name": "In-Berlin",
-      "base_url": [
-        "https://dns2.in-berlin.de/dns-query"
-      ],
+      "base_url": "https://dns2.in-berlin.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1731,9 +1443,7 @@
     {
       "id": "9792371bfbfe",
       "name": "Inforlogia",
-      "base_url": [
-        "https://dns.inforlogia.com/dns-query"
-      ],
+      "base_url": "https://dns.inforlogia.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1743,9 +1453,7 @@
     {
       "id": "e720716ea24e",
       "name": "Internet Initiative Japan",
-      "base_url": [
-        "https://public.dns.iij.jp/dns-query"
-      ],
+      "base_url": "https://public.dns.iij.jp/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1755,9 +1463,7 @@
     {
       "id": "93166c490ff1",
       "name": "kapite.in",
-      "base_url": [
-        "https://dns.kapite.in/dns-query"
-      ],
+      "base_url": "https://dns.kapite.in/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1767,9 +1473,7 @@
     {
       "id": "16f71f065076",
       "name": "Kernel Error",
-      "base_url": [
-        "https://dns.kernel-error.de/dns-query"
-      ],
+      "base_url": "https://dns.kernel-error.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1779,9 +1483,7 @@
     {
       "id": "12b81056e506",
       "name": "kescher",
-      "base_url": [
-        "https://dns.kescher.at/dns-query"
-      ],
+      "base_url": "https://dns.kescher.at/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1791,9 +1493,7 @@
     {
       "id": "8100f02880aa",
       "name": "Koala",
-      "base_url": [
-        "https://dns.koala.us.to/dns-query"
-      ],
+      "base_url": "https://dns.koala.us.to/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1803,9 +1503,7 @@
     {
       "id": "ce11c98dc1d7",
       "name": "Kosan",
-      "base_url": [
-        "https://dns.kosan.moe/dns-query"
-      ],
+      "base_url": "https://dns.kosan.moe/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1815,9 +1513,7 @@
     {
       "id": "f774c640657e",
       "name": "krctech.dev",
-      "base_url": [
-        "https://adblock.krctech.dev/dns-query"
-      ],
+      "base_url": "https://adblock.krctech.dev/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1827,9 +1523,7 @@
     {
       "id": "e4809db745c1",
       "name": "La Contre-Voie",
-      "base_url": [
-        "https://doh.lacontrevoie.fr/dns-query"
-      ],
+      "base_url": "https://doh.lacontrevoie.fr/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1839,9 +1533,7 @@
     {
       "id": "2d6486a5ef00",
       "name": "ledns",
-      "base_url": [
-        "https://ledns.eu/dns-query"
-      ],
+      "base_url": "https://ledns.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1851,9 +1543,7 @@
     {
       "id": "a9cdd359ff7a",
       "name": "Liberador.net",
-      "base_url": [
-        "https://dns.liberador.net"
-      ],
+      "base_url": "https://dns.liberador.net",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1863,9 +1553,7 @@
     {
       "id": "d45e5485ac29",
       "name": "LibreDNS",
-      "base_url": [
-        "https://doh.libredns.gr/dns-query"
-      ],
+      "base_url": "https://doh.libredns.gr/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1875,9 +1563,7 @@
     {
       "id": "8f722cba5fed",
       "name": "LibreDNS",
-      "base_url": [
-        "https://doh.libredns.gr/noads"
-      ],
+      "base_url": "https://doh.libredns.gr/noads",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -1887,9 +1573,7 @@
     {
       "id": "a9d49f3283dd",
       "name": "loadlow.me",
-      "base_url": [
-        "https://loadlow.me/dns-query"
-      ],
+      "base_url": "https://loadlow.me/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1899,9 +1583,7 @@
     {
       "id": "3f021d01938f",
       "name": "LobbyGod",
-      "base_url": [
-        "https://dns.lobbygod.com/dns-query"
-      ],
+      "base_url": "https://dns.lobbygod.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1911,9 +1593,7 @@
     {
       "id": "ad1c3e84a317",
       "name": "LuMa Medien",
-      "base_url": [
-        "https://dns.luma-medien.com/dns-query"
-      ],
+      "base_url": "https://dns.luma-medien.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1923,9 +1603,7 @@
     {
       "id": "cbdffc99ae07",
       "name": "l337.site",
-      "base_url": [
-        "https://dns.l337.site/dns-query"
-      ],
+      "base_url": "https://dns.l337.site/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1935,9 +1613,7 @@
     {
       "id": "88190dba8838",
       "name": "marasov.id",
-      "base_url": [
-        "https://dns.marasov.id/dns-query"
-      ],
+      "base_url": "https://dns.marasov.id/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1947,9 +1623,7 @@
     {
       "id": "498ba28a8c33",
       "name": "Masters of Cloud",
-      "base_url": [
-        "https://masters-of-cloud.de/dns-query"
-      ],
+      "base_url": "https://masters-of-cloud.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1959,9 +1633,7 @@
     {
       "id": "05f8fcbae204",
       "name": "mateo.ovh",
-      "base_url": [
-        "https://dns.mateo.ovh/dns-query"
-      ],
+      "base_url": "https://dns.mateo.ovh/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1971,9 +1643,7 @@
     {
       "id": "c0414ed4af1d",
       "name": "Mayx",
-      "base_url": [
-        "https://dns.mayx.eu.org/dns-query"
-      ],
+      "base_url": "https://dns.mayx.eu.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1983,9 +1653,7 @@
     {
       "id": "578793ec9a1f",
       "name": "meddy94.de",
-      "base_url": [
-        "https://adguard.meddy94.de/dns-query"
-      ],
+      "base_url": "https://adguard.meddy94.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -1995,9 +1663,7 @@
     {
       "id": "fbbc082dc762",
       "name": "mh4ckt3mh4ckt1c4s.xyz",
-      "base_url": [
-        "https://dns.mh4ckt3mh4ckt1c4s.xyz/dns-query"
-      ],
+      "base_url": "https://dns.mh4ckt3mh4ckt1c4s.xyz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2007,9 +1673,7 @@
     {
       "id": "d77ff6ea46c4",
       "name": "m-it.ro",
-      "base_url": [
-        "https://addns1.m-it.ro/dns-query"
-      ],
+      "base_url": "https://addns1.m-it.ro/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2019,9 +1683,7 @@
     {
       "id": "18657e083aa3",
       "name": "mmmalia.com",
-      "base_url": [
-        "https://doh.mmmalia.com/dns-query"
-      ],
+      "base_url": "https://doh.mmmalia.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2031,9 +1693,7 @@
     {
       "id": "c1046319ca8d",
       "name": "mydns.network",
-      "base_url": [
-        "https://freedom.mydns.network/dns-query"
-      ],
+      "base_url": "https://freedom.mydns.network/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2043,9 +1703,7 @@
     {
       "id": "ccbe6836e749",
       "name": "mydns.network",
-      "base_url": [
-        "https://paranoia.mydns.network/dns-query"
-      ],
+      "base_url": "https://paranoia.mydns.network/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2055,9 +1713,7 @@
     {
       "id": "1e6cfc126569",
       "name": "mydns.network",
-      "base_url": [
-        "https://adblock.mydns.network/dns-query"
-      ],
+      "base_url": "https://adblock.mydns.network/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2067,9 +1723,7 @@
     {
       "id": "8ce80d78176e",
       "name": "mydns.network",
-      "base_url": [
-        "https://family.mydns.network/dns-query"
-      ],
+      "base_url": "https://family.mydns.network/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2079,9 +1733,7 @@
     {
       "id": "86a13ab367d6",
       "name": "MZJ Technology",
-      "base_url": [
-        "https://dns.mzjtechnology.com/dns-query"
-      ],
+      "base_url": "https://dns.mzjtechnology.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2091,9 +1743,7 @@
     {
       "id": "2ad178c47461",
       "name": "nashkan.net",
-      "base_url": [
-        "https://ae-fuj-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://ae-fuj-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2103,9 +1753,7 @@
     {
       "id": "c6cb3dbb510f",
       "name": "nashkan.net",
-      "base_url": [
-        "https://ae-fuj-w-p-2.nashkan.net/dns-query"
-      ],
+      "base_url": "https://ae-fuj-w-p-2.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2115,9 +1763,7 @@
     {
       "id": "e0225f48d999",
       "name": "nashkan.net",
-      "base_url": [
-        "https://ae-fuj-w-p-3.nashkan.net/dns-query"
-      ],
+      "base_url": "https://ae-fuj-w-p-3.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2127,9 +1773,7 @@
     {
       "id": "93a8729c968a",
       "name": "nashkan.net",
-      "base_url": [
-        "https://au-syd-w-f-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://au-syd-w-f-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2139,9 +1783,7 @@
     {
       "id": "2ae86aea431d",
       "name": "nashkan.net",
-      "base_url": [
-        "https://gb-lon-w-p-2.nashkan.net/dns-query"
-      ],
+      "base_url": "https://gb-lon-w-p-2.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2151,9 +1793,7 @@
     {
       "id": "5a03658173fa",
       "name": "nashkan.net",
-      "base_url": [
-        "https://ro-buc-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://ro-buc-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2163,9 +1803,7 @@
     {
       "id": "d2d225d86586",
       "name": "nashkan.net",
-      "base_url": [
-        "https://sg-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://sg-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2175,9 +1813,7 @@
     {
       "id": "d133bced0970",
       "name": "nashkan.net",
-      "base_url": [
-        "https://us-chi-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://us-chi-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2187,9 +1823,7 @@
     {
       "id": "4d958726d45a",
       "name": "nashkan.net",
-      "base_url": [
-        "https://us-jac-w-f-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://us-jac-w-f-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2199,9 +1833,7 @@
     {
       "id": "22899c086ce7",
       "name": "nashkan.net",
-      "base_url": [
-        "https://us-jac-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://us-jac-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2211,9 +1843,7 @@
     {
       "id": "f8d1eb098968",
       "name": "nashkan.net",
-      "base_url": [
-        "https://us-kan-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://us-kan-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2223,9 +1853,7 @@
     {
       "id": "4896cd10cfe5",
       "name": "nashkan.net",
-      "base_url": [
-        "https://us-nyc-w-p-1.nashkan.net/dns-query"
-      ],
+      "base_url": "https://us-nyc-w-p-1.nashkan.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2235,9 +1863,7 @@
     {
       "id": "e75013182dc5",
       "name": "neeb.it",
-      "base_url": [
-        "https://dns.neeb.it/dns-query"
-      ],
+      "base_url": "https://dns.neeb.it/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2247,9 +1873,7 @@
     {
       "id": "b560bbaafa10",
       "name": "NextDNS",
-      "base_url": [
-        "https://dns.nextdns.io"
-      ],
+      "base_url": "https://dns.nextdns.io",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -2259,9 +1883,7 @@
     {
       "id": "841f72a97af5",
       "name": "Nick Slowinski",
-      "base_url": [
-        "https://dns.nick-slowinski.de/dns-query"
-      ],
+      "base_url": "https://dns.nick-slowinski.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2271,9 +1893,7 @@
     {
       "id": "204bf9cc81f5",
       "name": "Nicolas Dorriere",
-      "base_url": [
-        "https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query"
-      ],
+      "base_url": "https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -2283,9 +1903,7 @@
     {
       "id": "cc29f21b9400",
       "name": "NiYaWe",
-      "base_url": [
-        "https://doh.niyawe.de/dns-query"
-      ],
+      "base_url": "https://doh.niyawe.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2295,9 +1913,7 @@
     {
       "id": "ef392e77d3a8",
       "name": "Njalla",
-      "base_url": [
-        "https://dns.njal.la/dns-query"
-      ],
+      "base_url": "https://dns.njal.la/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -2307,9 +1923,7 @@
     {
       "id": "10500085154b",
       "name": "novg.net",
-      "base_url": [
-        "https://dns.novg.net/dns-query"
-      ],
+      "base_url": "https://dns.novg.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2319,9 +1933,7 @@
     {
       "id": "982beff41641",
       "name": "Omada",
-      "base_url": [
-        "https://dns.omada.cafe/dns-query"
-      ],
+      "base_url": "https://dns.omada.cafe/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2331,9 +1943,7 @@
     {
       "id": "c7a9121b7809",
       "name": "OpenBLD.net",
-      "base_url": [
-        "https://ada.openbld.net/dns-query"
-      ],
+      "base_url": "https://ada.openbld.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2343,9 +1953,7 @@
     {
       "id": "6a78ae29fcfd",
       "name": "OpenLoop",
-      "base_url": [
-        "https://ag.apollohct.com/dns-query"
-      ],
+      "base_url": "https://ag.apollohct.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2355,9 +1963,7 @@
     {
       "id": "95415b112e14",
       "name": "PaesaDNS",
-      "base_url": [
-        "https://dns.paesa.es/dns-query"
-      ],
+      "base_url": "https://dns.paesa.es/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -2367,9 +1973,7 @@
     {
       "id": "160af8aa7c17",
       "name": "Paulo",
-      "base_url": [
-        "https://dns.paulo.nom.za/dns-query"
-      ],
+      "base_url": "https://dns.paulo.nom.za/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2379,9 +1983,7 @@
     {
       "id": "17f62bf00d4a",
       "name": "Pavol Decky",
-      "base_url": [
-        "https://dns.decky.eu/dns-query"
-      ],
+      "base_url": "https://dns.decky.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2391,9 +1993,7 @@
     {
       "id": "d4314c2e18a0",
       "name": "plan9-dns",
-      "base_url": [
-        "https://kronos.plan9-dns.com/dns-query"
-      ],
+      "base_url": "https://kronos.plan9-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2403,9 +2003,7 @@
     {
       "id": "3ed0f38368f3",
       "name": "plan9-dns",
-      "base_url": [
-        "https://helios.plan9-dns.com/dns-query"
-      ],
+      "base_url": "https://helios.plan9-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2415,9 +2013,7 @@
     {
       "id": "18ffbb9e9577",
       "name": "PlumeDNS",
-      "base_url": [
-        "https://privacy.plumedns.com/dns-query"
-      ],
+      "base_url": "https://privacy.plumedns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2427,9 +2023,7 @@
     {
       "id": "58c5522553b3",
       "name": "Practically Unhackable",
-      "base_url": [
-        "https://dns.practicallyunhackable.com/dns-query"
-      ],
+      "base_url": "https://dns.practicallyunhackable.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2439,9 +2033,7 @@
     {
       "id": "ccd6c9ebc887",
       "name": "Quad9",
-      "base_url": [
-        "https://dns.quad9.net/dns-query"
-      ],
+      "base_url": "https://dns.quad9.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2451,9 +2043,7 @@
     {
       "id": "32dede6a9cd5",
       "name": "Quad9",
-      "base_url": [
-        "https://dns9.quad9.net/dns-query"
-      ],
+      "base_url": "https://dns9.quad9.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2463,9 +2053,7 @@
     {
       "id": "66e7c3ce9c8a",
       "name": "Quad9",
-      "base_url": [
-        "https://dns10.quad9.net/dns-query"
-      ],
+      "base_url": "https://dns10.quad9.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2475,9 +2063,7 @@
     {
       "id": "1710c13b6199",
       "name": "Quad9",
-      "base_url": [
-        "https://dns11.quad9.net/dns-query"
-      ],
+      "base_url": "https://dns11.quad9.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2487,9 +2073,7 @@
     {
       "id": "c75d6a2e8364",
       "name": "Quad9",
-      "base_url": [
-        "https://dns12.quad9.net/dns-query"
-      ],
+      "base_url": "https://dns12.quad9.net/dns-query",
       "working": null,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2499,9 +2083,7 @@
     {
       "id": "7b6e24069943",
       "name": "Quiet Rocks",
-      "base_url": [
-        "https://dns.quiet.rocks/dns-query"
-      ],
+      "base_url": "https://dns.quiet.rocks/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2511,9 +2093,7 @@
     {
       "id": "13a5d81c62dd",
       "name": "QWER DNS",
-      "base_url": [
-        "https://dog.dns.qwer.pw/dns-query"
-      ],
+      "base_url": "https://dog.dns.qwer.pw/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2523,9 +2103,7 @@
     {
       "id": "47f7f45339be",
       "name": "QWER DNS",
-      "base_url": [
-        "https://tiger.dns.qwer.pw/dns-query"
-      ],
+      "base_url": "https://tiger.dns.qwer.pw/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2535,9 +2113,7 @@
     {
       "id": "f1e63a91c4f4",
       "name": "redhosting.com.ar",
-      "base_url": [
-        "https://dns.redhosting.com.ar/dns-query"
-      ],
+      "base_url": "https://dns.redhosting.com.ar/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2547,9 +2123,7 @@
     {
       "id": "bd35b4ebae16",
       "name": "regiopolis.cloud",
-      "base_url": [
-        "https://regiopolis.cloud/dns-query"
-      ],
+      "base_url": "https://regiopolis.cloud/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2559,9 +2133,7 @@
     {
       "id": "92441a45de3f",
       "name": "Restena",
-      "base_url": [
-        "https://dnspub.restena.lu/dns-query"
-      ],
+      "base_url": "https://dnspub.restena.lu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2571,9 +2143,7 @@
     {
       "id": "51b1796a2454",
       "name": "RetakeCS",
-      "base_url": [
-        "https://dns.retakecs.com/dns-query"
-      ],
+      "base_url": "https://dns.retakecs.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2583,9 +2153,7 @@
     {
       "id": "82ec6d963e1d",
       "name": "RethinkDNS",
-      "base_url": [
-        "https://sky.rethinkdns.com/dns-query"
-      ],
+      "base_url": "https://sky.rethinkdns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2595,9 +2163,7 @@
     {
       "id": "25e8ab303e71",
       "name": "RethinkDNS",
-      "base_url": [
-        "https://sky.rethinkdns.com/1:IAAgAA=="
-      ],
+      "base_url": "https://sky.rethinkdns.com/1:IAAgAA==",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2607,9 +2173,7 @@
     {
       "id": "220a4e4d42b2",
       "name": "RobinGroppe.de",
-      "base_url": [
-        "https://dns.rbn.gr/dns-query"
-      ],
+      "base_url": "https://dns.rbn.gr/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2619,9 +2183,7 @@
     {
       "id": "e4f7ce44808f",
       "name": "roedel.cloud",
-      "base_url": [
-        "https://dns.roedel.cloud/dns-query"
-      ],
+      "base_url": "https://dns.roedel.cloud/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2631,9 +2193,7 @@
     {
       "id": "42e5f94c748b",
       "name": "SafeServe",
-      "base_url": [
-        "https://safeservedns.com/dns-query"
-      ],
+      "base_url": "https://safeservedns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2643,9 +2203,7 @@
     {
       "id": "62dcdc3c7c92",
       "name": "shoupperuser.com",
-      "base_url": [
-        "https://adguard.shoupperuser.com/dns-query"
-      ],
+      "base_url": "https://adguard.shoupperuser.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2655,9 +2213,7 @@
     {
       "id": "32323a56f2f6",
       "name": "silen.org",
-      "base_url": [
-        "https://dns.silen.org/dns-query"
-      ],
+      "base_url": "https://dns.silen.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2667,9 +2223,7 @@
     {
       "id": "f10c36fd59a7",
       "name": "simplylinux.ch",
-      "base_url": [
-        "https://dns.simplylinux.ch/dns-query"
-      ],
+      "base_url": "https://dns.simplylinux.ch/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2679,9 +2233,7 @@
     {
       "id": "1dcbdac3c45b",
       "name": "skrep.eu",
-      "base_url": [
-        "https://dns.skrep.eu/dns-query"
-      ],
+      "base_url": "https://dns.skrep.eu/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2691,9 +2243,7 @@
     {
       "id": "c6878f074a6b",
       "name": "Sktr",
-      "base_url": [
-        "https://dns.sktr.com.tr/dns-query"
-      ],
+      "base_url": "https://dns.sktr.com.tr/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2703,9 +2253,7 @@
     {
       "id": "2e9d601c68bb",
       "name": "Slinkyman.net",
-      "base_url": [
-        "https://dns.slinkyman.net/dns-query"
-      ],
+      "base_url": "https://dns.slinkyman.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2715,9 +2263,7 @@
     {
       "id": "ed0e0f66981a",
       "name": "SmartGuard",
-      "base_url": [
-        "https://dns.smartguard.io/dns-query"
-      ],
+      "base_url": "https://dns.smartguard.io/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2727,9 +2273,7 @@
     {
       "id": "13154d695cb7",
       "name": "Startup Stack",
-      "base_url": [
-        "https://dns.startupstack.tech/dns-query"
-      ],
+      "base_url": "https://dns.startupstack.tech/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2739,9 +2283,7 @@
     {
       "id": "3bf3e3e5c99f",
       "name": "SZ DNS",
-      "base_url": [
-        "https://doh.sz-dns.com/dns-query"
-      ],
+      "base_url": "https://doh.sz-dns.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2751,9 +2293,7 @@
     {
       "id": "2865dd06ccb5",
       "name": "stirringphoto.com",
-      "base_url": [
-        "https://dns.stirringphoto.com/dns-query"
-      ],
+      "base_url": "https://dns.stirringphoto.com/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2763,9 +2303,7 @@
     {
       "id": "99ad5f82f55e",
       "name": "Sunet DNS",
-      "base_url": [
-        "https://resolver.sunet.se/dns-query"
-      ],
+      "base_url": "https://resolver.sunet.se/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2775,9 +2313,7 @@
     {
       "id": "9c539428f79c",
       "name": "Switch",
-      "base_url": [
-        "https://dns.switch.ch/dns-query"
-      ],
+      "base_url": "https://dns.switch.ch/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2787,9 +2323,7 @@
     {
       "id": "98253ef1db88",
       "name": "Telekom Deutschland",
-      "base_url": [
-        "https://dns.telekom.de/dns-query"
-      ],
+      "base_url": "https://dns.telekom.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2799,9 +2333,7 @@
     {
       "id": "3d010a55edba",
       "name": "TipsyCoffee",
-      "base_url": [
-        "https://dns.tipsy.coffee/dns-query"
-      ],
+      "base_url": "https://dns.tipsy.coffee/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2811,9 +2343,7 @@
     {
       "id": "a781088ec131",
       "name": "Tls-data.de",
-      "base_url": [
-        "https://dns.tls-data.de/dns-query"
-      ],
+      "base_url": "https://dns.tls-data.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2823,9 +2353,7 @@
     {
       "id": "91045084d97c",
       "name": "Tiarap",
-      "base_url": [
-        "https://doh.tiar.app/dns-query"
-      ],
+      "base_url": "https://doh.tiar.app/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -2835,9 +2363,7 @@
     {
       "id": "9ab18b5f623e",
       "name": "UncensoredDNS",
-      "base_url": [
-        "https://anycast.uncensoreddns.org/dns-query"
-      ],
+      "base_url": "https://anycast.uncensoreddns.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2847,9 +2373,7 @@
     {
       "id": "987e19e62c9c",
       "name": "unx.io",
-      "base_url": [
-        "https://dns.unx.io/dns-query"
-      ],
+      "base_url": "https://dns.unx.io/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2859,9 +2383,7 @@
     {
       "id": "04f47a38f9c0",
       "name": "Usable Privacy",
-      "base_url": [
-        "https://adfree.usableprivacy.net/dns-query"
-      ],
+      "base_url": "https://adfree.usableprivacy.net/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2871,9 +2393,7 @@
     {
       "id": "b3193003da7e",
       "name": "v.recipes",
-      "base_url": [
-        "https://v.recipes/dns-query"
-      ],
+      "base_url": "https://v.recipes/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2883,9 +2403,7 @@
     {
       "id": "4fad62193a67",
       "name": "v.recipes",
-      "base_url": [
-        "https://v.recipes/dns-adblock"
-      ],
+      "base_url": "https://v.recipes/dns-adblock",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2895,9 +2413,7 @@
     {
       "id": "a44e7804afab",
       "name": "v.recipes",
-      "base_url": [
-        "https://v.recipes/dns-ecs"
-      ],
+      "base_url": "https://v.recipes/dns-ecs",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2907,9 +2423,7 @@
     {
       "id": "eb10c427d581",
       "name": "vaioswolke.xyz",
-      "base_url": [
-        "https://dns.vaioswolke.xyz/dns-query"
-      ],
+      "base_url": "https://dns.vaioswolke.xyz/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2919,9 +2433,7 @@
     {
       "id": "1f84a6cae4b3",
       "name": "v0dka.ru",
-      "base_url": [
-        "https://v0dka.ru/dns-query"
-      ],
+      "base_url": "https://v0dka.ru/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -2931,9 +2443,7 @@
     {
       "id": "9a6727516366",
       "name": "waringer-atg.de",
-      "base_url": [
-        "https://abel.waringer-atg.de/dns-query"
-      ],
+      "base_url": "https://abel.waringer-atg.de/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2943,9 +2453,7 @@
     {
       "id": "90b4e4713ea5",
       "name": "Wikimedia DNS",
-      "base_url": [
-        "https://wikimedia-dns.org/dns-query"
-      ],
+      "base_url": "https://wikimedia-dns.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": true,
@@ -2955,9 +2463,7 @@
     {
       "id": "5d766b94508c",
       "name": "W3C TAG",
-      "base_url": [
-        "https://dns.w3ctag.org/dns-query"
-      ],
+      "base_url": "https://dns.w3ctag.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -2967,9 +2473,7 @@
     {
       "id": "8129b2c2fa8d",
       "name": "YunZheng LAB DNS",
-      "base_url": [
-        "https://dns.yunzheng.space/dns-query"
-      ],
+      "base_url": "https://dns.yunzheng.space/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -2979,9 +2483,7 @@
     {
       "id": "666044ebe27d",
       "name": "YunZheng LAB DNS",
-      "base_url": [
-        "https://filter.dns.yunzheng.space/dns-query"
-      ],
+      "base_url": "https://filter.dns.yunzheng.space/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
@@ -2991,9 +2493,7 @@
     {
       "id": "030e96064c8b",
       "name": "zdn.ro",
-      "base_url": [
-        "https://zdn.ro/dns-query"
-      ],
+      "base_url": "https://zdn.ro/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -3003,9 +2503,7 @@
     {
       "id": "d3dde8637e31",
       "name": "4NetGuides",
-      "base_url": [
-        "https://ns2.4netguides.org/dns-query"
-      ],
+      "base_url": "https://ns2.4netguides.org/dns-query",
       "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
@@ -3015,9 +2513,7 @@
     {
       "id": "57a150af69c2",
       "name": "@null31",
-      "base_url": [
-        "https://ibuki.cgnat.net/dns-query"
-      ],
+      "base_url": "https://ibuki.cgnat.net/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -3027,9 +2523,7 @@
     {
       "id": "0a4c60c85fed",
       "name": "@publicarray dns.seby.io",
-      "base_url": [
-        "https://doh.seby.io/dns-query"
-      ],
+      "base_url": "https://doh.seby.io/dns-query",
       "working": true,
       "flag_nolog": true,
       "flag_nofilter": false,
