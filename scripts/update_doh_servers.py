@@ -272,7 +272,7 @@ def main() -> None:
             servers.append({
                 "id": server_id,
                 "name": name,
-                "base_url": [url],
+                "base_url": url,
                 "working": working_for_endpoint(
                     working_values, endpoint_index, len(urls)
                 ),
