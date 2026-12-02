@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract individual DoH endpoints from curl's DNS-over-HTTPS wiki."""
+"""Extract individual DoH endpoints and their flags from curl's wiki."""
 
 import hashlib
 import html
@@ -15,20 +15,19 @@ OUTPUT = Path("data/doh-servers.json")
 
 
 def make_id(base_url: str) -> str:
-    """Return a stable ID based only on the normalized endpoint URL."""
+    """Create a stable 12-character SHA-256 ID from the normalized URL."""
     parsed = urlsplit(base_url.strip())
-
     scheme = parsed.scheme.lower()
     hostname = (parsed.hostname or "").lower()
     port = parsed.port
+
+    if ":" in hostname and not hostname.startswith("["):
+        hostname = f"[{hostname}]"
 
     if port and not (
         (scheme == "https" and port == 443)
         or (scheme == "http" and port == 80)
     ):
-        # Preserve IPv6 host syntax when rebuilding the netloc.
-        if ":" in hostname and not hostname.startswith("["):
-            hostname = f"[{hostname}]"
         hostname = f"{hostname}:{port}"
 
     normalized = urlunsplit((
@@ -38,14 +37,12 @@ def make_id(base_url: str) -> str:
         parsed.query,
         parsed.fragment,
     ))
-
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()[:12]
 
 
 def split_markdown_row(line: str) -> list[str]:
-    """Split a Markdown table row on unescaped pipe characters."""
+    """Split a Markdown table row, respecting escaped pipe characters."""
     line = line.strip()
-
     if line.startswith("|"):
         line = line[1:]
     if line.endswith("|") and not line.endswith(r"\|"):
@@ -71,6 +68,62 @@ def split_markdown_row(line: str) -> list[str]:
     return cells
 
 
+def clean_text(value: str) -> str:
+    """Convert basic Markdown/HTML cell content to readable text."""
+    value = html.unescape(value)
+    value = re.sub(r"<br\s*/?>", " ", value, flags=re.IGNORECASE)
+    value = re.sub(r"\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)", r"\1", value)
+    value = re.sub(r"[*`_]", "", value)
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def extract_urls(value: str) -> list[str]:
+    """Extract endpoint URLs from a DOH URL cell, preserving their order."""
+    value = html.unescape(value)
+    urls = re.findall(r"https?://[^\s<>|)\]]+", value, flags=re.IGNORECASE)
+
+    result = []
+    for url in urls:
+        url = url.strip().rstrip(".,;")
+        if url not in result:
+            result.append(url)
+    return result
+
+
+def parse_flag_values(value: str) -> list[bool | None]:
+    """Read explicit GitHub Markdown status symbols from a cell."""
+    value = html.unescape(value).lower()
+    tokens = re.findall(
+        r":heavy_check_mark:|:white_check_mark:|:x:|:heavy_multiplication_x:|"
+        r"✓|✔️?|☑|✗|✘|❌",
+        value,
+    )
+
+    parsed = []
+    for token in tokens:
+        if token in (
+            ":heavy_check_mark:", ":white_check_mark:",
+            "✓", "✔", "✔️", "☑",
+        ):
+            parsed.append(True)
+        else:
+            parsed.append(False)
+
+    return parsed
+
+
+def parse_single_flag(value: str) -> bool | None:
+    values = parse_flag_values(value)
+    if not values:
+        return None
+
+    # A shared flag column should normally have one value.
+    # If repeated values disagree, treat the flag as unknown.
+    if any(item != values[0] for item in values):
+        return None
+    return values[0]
+
+
 def is_separator_row(cells: list[str]) -> bool:
     return bool(cells) and all(
         re.fullmatch(r":?-{3,}:?", cell.replace(" ", "")) is not None
@@ -78,51 +131,8 @@ def is_separator_row(cells: list[str]) -> bool:
     )
 
 
-def clean_markdown_text(value: str) -> str:
-    """Remove simple Markdown formatting while preserving link labels."""
-    value = html.unescape(value)
-    value = re.sub(r"\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)", r"\1", value)
-    value = re.sub(r"<br\s*/?>", " ", value, flags=re.IGNORECASE)
-    value = re.sub(r"[*`_]", "", value)
-    return re.sub(r"\s+", " ", value).strip()
-
-
-def extract_urls(value: str) -> list[str]:
-    """Extract every distinct HTTP(S) URL from a table cell."""
-    value = html.unescape(value)
-
-    # Extract Markdown link destinations first.
-    urls = re.findall(
-        r"\[[^\]]*\]\((https?://[^)\s]+)\)",
-        value,
-        flags=re.IGNORECASE,
-    )
-
-    # Also support bare URLs and autolinks.
-    without_markdown_links = re.sub(
-        r"\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)",
-        " ",
-        value,
-    )
-    urls.extend(
-        re.findall(
-            r"https?://[^\s<>|)\]]+",
-            without_markdown_links,
-            flags=re.IGNORECASE,
-        )
-    )
-
-    cleaned = []
-    for url in urls:
-        url = url.strip().rstrip(".,;")
-        if url.startswith(("http://", "https://")) and url not in cleaned:
-            cleaned.append(url)
-
-    return cleaned
-
-
 def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
-    """Find and parse the publicly available servers Markdown table."""
+    """Parse the current seven-column public DoH server table."""
     lines = markdown.splitlines()
     header_index = None
     headers = None
@@ -132,11 +142,18 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
             continue
 
         cells = split_markdown_row(line)
-        normalized = [clean_markdown_text(cell).lower() for cell in cells]
+        normalized = [clean_text(cell).lower().rstrip("?") for cell in cells]
 
+        # Current wiki header: Name | DOH URL | Working | No Logging? |
+        # No Filter? | DNSSEC? | Comment
         if (
-            any("who runs it" in cell for cell in normalized)
-            and any("base url" in cell for cell in normalized)
+            "name" in normalized
+            and any(header in ("doh url", "dohurl") for header in normalized)
+            and "working" in normalized
+            and "no logging" in normalized
+            and "no filter" in normalized
+            and "dnssec" in normalized
+            and "comment" in normalized
         ):
             header_index = index
             headers = normalized
@@ -144,98 +161,74 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
 
     if header_index is None or headers is None:
         raise RuntimeError(
-            "Could not find the DoH servers Markdown table header. "
-            "The source wiki may have changed its table format."
+            "Could not find the current seven-column DoH table header. "
+            "Expected: Name, DOH URL, Working, No Logging?, No Filter?, "
+            "DNSSEC?, Comment. Check the source wiki format."
         )
 
-    def find_column(fragment: str) -> int:
-        for index, header in enumerate(headers):
-            if fragment in header:
-                return index
-        raise RuntimeError(f"Missing expected table column: {fragment}")
+    def column_index(name: str) -> int:
+        try:
+            return headers.index(name)
+        except ValueError as exc:
+            raise RuntimeError(f"Missing DoH table column: {name}") from exc
 
-    name_col = find_column("who runs it")
-    url_col = find_column("base url")
-    working_col = find_column("working")
-    comment_col = find_column("comment")
+    columns = {
+        "name": column_index("name"),
+        "url_cell": column_index("doh url") if "doh url" in headers else column_index("dohurl"),
+        "working_cell": column_index("working"),
+        "nolog_cell": column_index("no logging"),
+        "nofilter_cell": column_index("no filter"),
+        "dnssec_cell": column_index("dnssec"),
+        "comment": column_index("comment"),
+    }
+    expected_count = len(headers)
 
-    parsed_rows = []
-
-    for line_number, line in enumerate(lines[header_index + 1:], start=header_index + 2):
+    rows = []
+    for line in lines[header_index + 1:]:
         stripped = line.strip()
-
         if not stripped:
             continue
 
         if "|" not in stripped:
-            # Some wiki entries wrap comments onto a following line.
-            if parsed_rows:
-                parsed_rows[-1]["comment"] += " " + stripped
+            # Physical continuation lines belong to the preceding comment.
+            if rows:
+                rows[-1]["comment"] += " " + stripped
             continue
 
         cells = split_markdown_row(stripped)
-
         if is_separator_row(cells):
             continue
 
-        required_max = max(name_col, url_col, working_col, comment_col)
-        if len(cells) <= required_max:
-            # Ignore non-table prose rather than accidentally treating it as data.
+        # Ignore blank table lines. Some wiki rows continue the previous
+        # comment on a separate physical line, with only one cell.
+        if len(cells) == 1 and not cells[0].strip():
             continue
 
-        parsed_rows.append({
-            "name": cells[name_col],
-            "url_cell": cells[url_col],
-            "working_cell": cells[working_col],
-            "comment": cells[comment_col],
-            "source_line": str(line_number),
-        })
+        if len(cells) < expected_count:
+            if rows:
+                rows[-1]["comment"] += " " + " ".join(cells)
+            continue
 
-    if not parsed_rows:
-        raise RuntimeError("The DoH table was found, but no data rows were parsed.")
+        row = {key: cells[index] for key, index in columns.items()}
+        rows.append(row)
 
-    return parsed_rows
+    if not rows:
+        raise RuntimeError("Found the DoH table header, but parsed no data rows.")
 
-
-def extract_flags(comment: str) -> dict[str, bool | None]:
-    """Infer flags conservatively from the provider's comment."""
-    text = clean_markdown_text(comment).lower()
-
-    nolog = None
-    if re.search(
-        r"\b(no logging|no log(?:ging)?|does not log|don't log|do not log|no query logging)\b",
-        text,
-    ):
-        nolog = True
-    elif re.search(r"\b(logs?|logging|logged)\b", text):
-        nolog = False
-
-    nofilter = None
-    if re.search(r"\b(unfiltered|no filtering|no filter(?:ing)?)\b", text):
-        nofilter = True
-    elif re.search(r"\b(filter(?:s|ed|ing)?|blocking|blocks|block)\b", text):
-        nofilter = False
-
-    # A mere mention of DNSSEC does not prove validation is enabled.
-    dnssec = None
-    if re.search(r"\b(dnssec validation|validates dnssec|dnssec validating)\b", text):
-        dnssec = True
-    elif re.search(r"\b(dnssec disabled|does not validate dnssec|no dnssec validation)\b", text):
-        dnssec = False
-
-    return {
-        "flag_nolog": nolog,
-        "flag_nofilter": nofilter,
-        "flag_dnssec": dnssec,
-    }
+    return rows
 
 
-def is_working_mark(value: str) -> bool:
-    value = html.unescape(value).lower()
-    return any(mark in value for mark in (
-        "✔", "✓", "☑", ":heavy_check_mark:",
-        ":white_check_mark:", "[x]", "[ x ]",
-    ))
+def working_for_endpoint(values: list[bool | None], endpoint_index: int,
+                          endpoint_count: int) -> bool | None:
+    if not values:
+        return None
+    if len(values) == 1:
+        return values[0]
+    if len(values) == endpoint_count:
+        return values[endpoint_index]
+    if endpoint_index < len(values):
+        return values[endpoint_index]
+    return None
 
 
 def main() -> None:
@@ -252,9 +245,9 @@ def main() -> None:
     seen_ids = set()
 
     for row in rows:
-        name = clean_markdown_text(row["name"])
+        name = clean_text(row["name"])
 
-        # Skip alphabetic section headings and rows without an endpoint.
+        # Ignore alphabetical section headings such as **A**, **B**, etc.
         if not name or re.fullmatch(r"[A-Z]", name, flags=re.IGNORECASE):
             continue
 
@@ -262,31 +255,35 @@ def main() -> None:
         if not urls:
             continue
 
-        comment = clean_markdown_text(row["comment"])
-        working = is_working_mark(row["working_cell"])
-        flags = extract_flags(comment)
+        working_values = parse_flag_values(row["working_cell"])
+        flag_nolog = parse_single_flag(row["nolog_cell"])
+        flag_nofilter = parse_single_flag(row["nofilter_cell"])
+        flag_dnssec = parse_single_flag(row["dnssec_cell"])
+        comment = clean_text(row["comment"])
 
-        # One JSON record per endpoint, even for providers with multiple URLs.
-        for url in urls:
+        for endpoint_index, url in enumerate(urls):
             server_id = make_id(url)
 
+            # IDs are URL-based, so repeated endpoint URLs share an ID.
             if server_id in seen_ids:
                 continue
-
             seen_ids.add(server_id)
+
             servers.append({
                 "id": server_id,
                 "name": name,
                 "base_url": [url],
-                "working": working,
-                **flags,
+                "working": working_for_endpoint(
+                    working_values, endpoint_index, len(urls)
+                ),
+                "flag_nolog": flag_nolog,
+                "flag_nofilter": flag_nofilter,
+                "flag_dnssec": flag_dnssec,
                 "comment": comment,
             })
 
     if not servers:
-        raise RuntimeError(
-            "The table was parsed, but no HTTP(S) DoH endpoints were extracted."
-        )
+        raise RuntimeError("Parsed the table, but found no DoH endpoint URLs.")
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
