@@ -1,1 +1,3040 @@
-{}
+{
+  "servers": [
+    {
+      "id": "9bc3c7affa7c",
+      "name": "AdFilter",
+      "base_url": [
+        "https://per.adfilter.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, aggregated statistics kept for 30 days. Also support DoT"
+    },
+    {
+      "id": "29d89c5c9caa",
+      "name": "AdFilter",
+      "base_url": [
+        "https://adl.adfilter.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, aggregated statistics kept for 30 days. Also support DoT"
+    },
+    {
+      "id": "4bb18e437c73",
+      "name": "Adfreedns",
+      "base_url": [
+        "https://adfreedns.top/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking. Also support DoT & DoQ"
+    },
+    {
+      "id": "b00d491890ef",
+      "name": "AdGuard",
+      "base_url": [
+        "https://dns.adguard-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
+    },
+    {
+      "id": "12c661ef8146",
+      "name": "AdGuard",
+      "base_url": [
+        "https://family.adguard-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
+    },
+    {
+      "id": "610914c7252b",
+      "name": "AdGuard",
+      "base_url": [
+        "https://unfiltered.adguard-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
+    },
+    {
+      "id": "f69124aa7682",
+      "name": "AliDNS",
+      "base_url": [
+        "https://dns.alidns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT & DoQ"
+    },
+    {
+      "id": "5a7cf20d792e",
+      "name": "Andrews & Arnold",
+      "base_url": [
+        "https://dns.aa.net.uk/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "no logging (see DNS Disclaimer), also support DoT"
+    },
+    {
+      "id": "92b63ebac4c9",
+      "name": "Angry.im",
+      "base_url": [
+        "https://doh.angry.im/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, OpenNIC"
+    },
+    {
+      "id": "78dd5841eae9",
+      "name": "anon.no",
+      "base_url": [
+        "https://dns.anon.no/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use AdGuard browsing security web service, also support DoT & DoQ"
+    },
+    {
+      "id": "baa673f6e9a6",
+      "name": "applewebkit.dev",
+      "base_url": [
+        "https://dns.applewebkit.dev/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, also support DoT"
+    },
+    {
+      "id": "bee246290bfa",
+      "name": "Aquilenet DNS",
+      "base_url": [
+        "https://dns.aquilenet.fr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Non profit ISP DIY in France. Support IPv4+IPv6, DoT, uncensored, unfiltered, encrypted, DNSSEC"
+    },
+    {
+      "id": "fcd0b7c0fe75",
+      "name": "arnor.org",
+      "base_url": [
+        "https://nsec.arnor.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, malware, phishing. support DoT, DoQ & DoH3. Only logs filtered URLs. Redirects some URLs for privacy. DNSSEC is enforced. (see DNS Disclaimer)"
+    },
+    {
+      "id": "d04f8d9e03af",
+      "name": "Asteri Moon",
+      "base_url": [
+        "https://dns.asterimoon.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, also support DoT"
+    },
+    {
+      "id": "82f51eefeae4",
+      "name": "a47.me",
+      "base_url": [
+        "https://dns.a47.me/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "04a7747e8b58",
+      "name": "bazooki-infra.dev",
+      "base_url": [
+        "https://bazooki-infra.dev/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "e67b9c1ee81f",
+      "name": "BeatQuantum",
+      "base_url": [
+        "https://beatquantum.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No logging, unfiltered, DNSSEC validated, UK. Also support DoH3, DoT & DoQ. Classical, hybrid (X25519MLKEM768) and pure ML-KEM key exchange"
+    },
+    {
+      "id": "b5644b851b51",
+      "name": "Belnet",
+      "base_url": [
+        "https://dns.belnet.be/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "40e18c550385",
+      "name": "Ben Hocking",
+      "base_url": [
+        "https://dns.bmwhocking.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "4044b8374cbd",
+      "name": "BITServices",
+      "base_url": [
+        "https://dns.bitservices.io/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, use Cloudflare upstream, also support DoT & DoQ"
+    },
+    {
+      "id": "a9e1eb66b382",
+      "name": "Blokada DNS",
+      "base_url": [
+        "https://dns.blokada.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "No logging, also support DoT"
+    },
+    {
+      "id": "cdf753b7ba78",
+      "name": "Blue Shield Umbrella",
+      "base_url": [
+        "https://rfree1.blue-shield.at/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "c1ff84ca8ba8",
+      "name": "Blue Shield Umbrella",
+      "base_url": [
+        "https://rfree2.blue-shield.at/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "8bdadf1ec9f1",
+      "name": "brembeck.cloud",
+      "base_url": [
+        "https://dns.brembeck.cloud/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & porn, use AdGuard browsing security and parental control web service"
+    },
+    {
+      "id": "59bf8aa03bd2",
+      "name": "busold.ws",
+      "base_url": [
+        "https://dns.busold.ws/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, also support DoT"
+    },
+    {
+      "id": "1433ec57952c",
+      "name": "Canarypwn",
+      "base_url": [
+        "https://doh.aaaab3n.moe/dns-query-114514"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Use Cloudflare upstream"
+    },
+    {
+      "id": "f31ef5753226",
+      "name": "caspervk.net",
+      "base_url": [
+        "https://dns.caspervk.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT"
+    },
+    {
+      "id": "cf244594675d",
+      "name": "CERT Estonia",
+      "base_url": [
+        "https://dns.cert.ee/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block phishing, malware, porn & gambling, support DoT"
+    },
+    {
+      "id": "af577a36df97",
+      "name": "chenu.ch",
+      "base_url": [
+        "https://dns.chenu.ch/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, support DoT"
+    },
+    {
+      "id": "6036b0308c65",
+      "name": "Christer Warén",
+      "base_url": [
+        "https://dns.christerwaren.fi"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "11d9f371951e",
+      "name": "ChunghwaMC",
+      "base_url": [
+        "https://dns.chunghwamc.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT & DoQ"
+    },
+    {
+      "id": "98e0f17b0b61",
+      "name": "CIRA Canadian Shield",
+      "base_url": [
+        "https://private.canadianshield.cira.ca/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+    },
+    {
+      "id": "bdc77da24ca7",
+      "name": "CIRA Canadian Shield",
+      "base_url": [
+        "https://protected.canadianshield.cira.ca/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+    },
+    {
+      "id": "6858e81051bf",
+      "name": "CIRA Canadian Shield",
+      "base_url": [
+        "https://family.canadianshield.cira.ca/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+    },
+    {
+      "id": "89857f00bd24",
+      "name": "Cisco Umbrella (OpenDNS)",
+      "base_url": [
+        "https://doh.opendns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC, Anycast"
+    },
+    {
+      "id": "09b9ff5762c0",
+      "name": "Cisco Umbrella (OpenDNS)",
+      "base_url": [
+        "https://doh.familyshield.opendns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC, Anycast"
+    },
+    {
+      "id": "2c672b2ef7bc",
+      "name": "Cisco Umbrella (OpenDNS)",
+      "base_url": [
+        "https://doh.umbrella.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC, Anycast"
+    },
+    {
+      "id": "cc619eca71be",
+      "name": "CleanBrowsing",
+      "base_url": [
+        "https://doh.cleanbrowsing.org/doh/family-filter/"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "anycast DoH server with parental control (restricts access to adult content + enforces safe search), support DoT"
+    },
+    {
+      "id": "206067726e83",
+      "name": "CleanBrowsing",
+      "base_url": [
+        "https://doh.cleanbrowsing.org/doh/adult-filter/"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "anycast DoH server with parental control (restricts access to adult content + enforces safe search), support DoT"
+    },
+    {
+      "id": "fdb1b26222d8",
+      "name": "CleanBrowsing",
+      "base_url": [
+        "https://doh.cleanbrowsing.org/doh/security-filter/"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "anycast DoH server with parental control (restricts access to adult content + enforces safe search), support DoT"
+    },
+    {
+      "id": "297e7e744086",
+      "name": "CleverAdmin",
+      "base_url": [
+        "https://dns1.techniverse.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, also support DoT & DoQ"
+    },
+    {
+      "id": "4b148f5270d8",
+      "name": "Cloudflare",
+      "base_url": [
+        "https://cloudflare-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports both -04 and -13 content-types, also support DoT"
+    },
+    {
+      "id": "7e78fadac684",
+      "name": "Cloudflare",
+      "base_url": [
+        "https://mozilla.cloudflare-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports both -04 and -13 content-types, also support DoT"
+    },
+    {
+      "id": "5cf6e60d73e7",
+      "name": "Cloudflare",
+      "base_url": [
+        "https://security.cloudflare-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports both -04 and -13 content-types, also support DoT"
+    },
+    {
+      "id": "bad5856c7f17",
+      "name": "Cloudflare",
+      "base_url": [
+        "https://family.cloudflare-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports both -04 and -13 content-types, also support DoT"
+    },
+    {
+      "id": "ec1a0e9d333d",
+      "name": "Cloudflare",
+      "base_url": [
+        "https://dns64.cloudflare-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports both -04 and -13 content-types, also support DoT"
+    },
+    {
+      "id": "37ba190ba0bf",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/p0"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "42c8df0dcf2e",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/p1"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "1d81f96fbad0",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/p2"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "367da9f4eaca",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/p3"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "6bfece67c6ef",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/family"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "9e1b8ae64359",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/uncensored"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "89dabf540432",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-oisd"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "323f6e534e44",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-oisd-basic"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "c8b077bb88e7",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-stevenblack"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "c324b17f2369",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-devdan"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "e78d5e14fddc",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-1hosts-mini"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "5585d6c21072",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-1hosts-lite"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "c2c77f66fb97",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-1hosts-pro"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "687de1f38e61",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-light"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "fc54dea4995c",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-normal"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "d67ff8d45d1e",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-pro"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "5b5b870a980a",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-proplus"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "9ada2ea9f595",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-ultimate"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "2316d0c3c011",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-hagezi-tif"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "4632c7fdc569",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-goodbyeads"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "0fb0bd3b4b6a",
+      "name": "Control D",
+      "base_url": [
+        "https://freedns.controld.com/x-adguard"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+    },
+    {
+      "id": "4440076d552f",
+      "name": "CynthiaLabs",
+      "base_url": [
+        "https://dns.cynthialabs.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking"
+    },
+    {
+      "id": "0794bf2d38f4",
+      "name": "CZ.NIC",
+      "base_url": [
+        "https://odvr.nic.cz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Runs on Knot Resolver (doh2), supports DNSSEC, provided by .cz TLD operator, support DoT"
+    },
+    {
+      "id": "362274cc28d3",
+      "name": "datenquark.de",
+      "base_url": [
+        "https://dns.datenquark.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT"
+    },
+    {
+      "id": "20e723042edf",
+      "name": "dev-umbrellagov",
+      "base_url": [
+        "https://dns.dev-umbrellagov.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "0b65bff71ab6",
+      "name": "Digitale Gesellschaft",
+      "base_url": [
+        "https://dns.digitale-gesellschaft.ch/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No query/IP logging, no filtering, QNAME minimization, TLS 1.3, DNSSEC, DoT; https://www.digitale-gesellschaft.ch/dns/"
+    },
+    {
+      "id": "0b71500eade7",
+      "name": "Disconnect.app",
+      "base_url": [
+        "https://doh.disconnect.app/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Use Cloudflare upstream"
+    },
+    {
+      "id": "0d1ef362db98",
+      "name": "dns.digitalsize.net",
+      "base_url": [
+        "https://dns.digitalsize.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "A public, non-tracking, non-filtering DNS resolver with DNSSEC enabled, QNAME minimization and no EDNS client subnet. Supports DoT. Hosted in Germany."
+    },
+    {
+      "id": "1b755744da34",
+      "name": "DNSGuard",
+      "base_url": [
+        "https://dns.dnsguard.pub/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, support DoT"
+    },
+    {
+      "id": "b1b737736879",
+      "name": "DNS.SB",
+      "base_url": [
+        "https://doh.dns.sb/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC & QNAME minimization enabled, no logging, also support DoT"
+    },
+    {
+      "id": "33513ddcb094",
+      "name": "DNS4all",
+      "base_url": [
+        "https://doh.dns4all.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Non-logging, support DoT & DoQ"
+    },
+    {
+      "id": "7c8ca23a956d",
+      "name": "DNS4EU",
+      "base_url": [
+        "https://protective.joindns4.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
+    },
+    {
+      "id": "494c0b2066e8",
+      "name": "DNS4EU",
+      "base_url": [
+        "https://child.joindns4.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
+    },
+    {
+      "id": "7d31d4bb108a",
+      "name": "DNS4EU",
+      "base_url": [
+        "https://noads.joindns4.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
+    },
+    {
+      "id": "269ce33ac037",
+      "name": "DNS4EU",
+      "base_url": [
+        "https://child-noads.joindns4.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
+    },
+    {
+      "id": "09f464ff06e3",
+      "name": "DNS4EU",
+      "base_url": [
+        "https://unfiltered.joindns4.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
+    },
+    {
+      "id": "b591eac41ed8",
+      "name": "dns4me",
+      "base_url": [
+        "https://ca01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "f81eb2fa324b",
+      "name": "dns4me",
+      "base_url": [
+        "https://ca02.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "2e4a737ba37f",
+      "name": "dns4me",
+      "base_url": [
+        "https://us01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "ba24b36a2dce",
+      "name": "dns4me",
+      "base_url": [
+        "https://us02.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "74c41802c1b4",
+      "name": "dns4me",
+      "base_url": [
+        "https://sg01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "a88a880d5f30",
+      "name": "dns4me",
+      "base_url": [
+        "https://sa01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "6b4a4abbc7fa",
+      "name": "dns4me",
+      "base_url": [
+        "https://au01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "216a081cb232",
+      "name": "dns4me",
+      "base_url": [
+        "https://uk01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "02c01a442359",
+      "name": "dns4me",
+      "base_url": [
+        "https://nz01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "6f1e62066d0e",
+      "name": "dns4me",
+      "base_url": [
+        "https://ie01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "500a982cc07d",
+      "name": "dns4me",
+      "base_url": [
+        "https://de01.dns4me.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "959b8ab561c9",
+      "name": "dnsforge.de",
+      "base_url": [
+        "https://dnsforge.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "No logging. Support DNSSEC. Hosted in Germany, support DoT & DoQ"
+    },
+    {
+      "id": "8a1c048722d8",
+      "name": "dnsforge.de",
+      "base_url": [
+        "https://clean.dnsforge.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "No logging. Support DNSSEC. Hosted in Germany, support DoT & DoQ"
+    },
+    {
+      "id": "15ad4bccdb2b",
+      "name": "dnsforge.de",
+      "base_url": [
+        "https://hard.dnsforge.de/dns-query"
+      ],
+      "working": null,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "No logging. Support DNSSEC. Hosted in Germany, support DoT & DoQ"
+    },
+    {
+      "id": "a90ba34205b4",
+      "name": "dnsHome.de",
+      "base_url": [
+        "https://dns.dnshome.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Supports DoH/DoH3 DoT/DoQ and DNSCrypt, No logging, No blocking"
+    },
+    {
+      "id": "cb2a86906b16",
+      "name": "dnslow.me",
+      "base_url": [
+        "https://dnslow.me/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "A protective DNS that blocks Ads, Malware, Trackers, Phishing and Newly Registered Domains. Randomly forward requests to different upstreams for enhanced privacy. Support DoT"
+    },
+    {
+      "id": "16ef265267c1",
+      "name": "DNS over Tor",
+      "base_url": [
+        "https://japan.dnsovertor.cc/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "df94fc57a54d",
+      "name": "DNS over Tor",
+      "base_url": [
+        "https://chuncheon.dnsovertor.cc/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "8860bf2b5b98",
+      "name": "DNS over Tor",
+      "base_url": [
+        "https://seoul.dnsovertor.cc/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "b2a9f2308d48",
+      "name": "DNSDOH",
+      "base_url": [
+        "https://dnsdoh.art/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "A public resolver on 194.180.189.33. It filters ads, trackers, malware and phishing with four public blocklists, and answers over four encrypted transports."
+    },
+    {
+      "id": "e8c83aa579d1",
+      "name": "DNSPod",
+      "base_url": [
+        "https://dns.pub/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Operated by Tencent Cloud, support DoT"
+    },
+    {
+      "id": "67009c9dac4f",
+      "name": "doh.beauty",
+      "base_url": [
+        "https://doh.beauty"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "ef656ad873de",
+      "name": "doh.buzz",
+      "base_url": [
+        "https://doh.buzz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "2f9804565e8e",
+      "name": "domreg.lt",
+      "base_url": [
+        "https://doh.domreg.lt/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block porn & gambling, support DoT"
+    },
+    {
+      "id": "fd9b8cfb72eb",
+      "name": "dshubham.xyz",
+      "base_url": [
+        "https://agh.dshubham.xyz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT & DoQ"
+    },
+    {
+      "id": "d925df810512",
+      "name": "Dukun.de",
+      "base_url": [
+        "https://dukun.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "0bdd1b79aadb",
+      "name": "duröhre.de",
+      "base_url": [
+        "https://xn--durhre-yxa.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "d9a1f57e7007",
+      "name": "d94.xyz",
+      "base_url": [
+        "https://dns.d94.xyz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "99a915b4c2db",
+      "name": "Easy HNS",
+      "base_url": [
+        "https://dns.easyhns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT, also resolve Handshake domains"
+    },
+    {
+      "id": "fba97ca2f058",
+      "name": "Ekinao",
+      "base_url": [
+        "https://dns.ekinao.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No logging, DNSSEC, no filter"
+    },
+    {
+      "id": "20b8540514c0",
+      "name": "Elemental Software",
+      "base_url": [
+        "https://dns.elemental.software/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "6496d1b14dda",
+      "name": "envs.net",
+      "base_url": [
+        "https://dns.envs.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "c81b19163390",
+      "name": "faked.org",
+      "base_url": [
+        "https://dns.faked.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT & DoQ"
+    },
+    {
+      "id": "092878f00941",
+      "name": "familiamv.net",
+      "base_url": [
+        "https://dnsvps.familiamv.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "fe9ecc251d37",
+      "name": "farshidhakimy.de",
+      "base_url": [
+        "https://dns.farshidhakimy.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use AdGuard browsing security web service, support DoT"
+    },
+    {
+      "id": "5153d3bb8abf",
+      "name": "FDN - French Data Network",
+      "base_url": [
+        "https://ns0.fdn.fr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No log, no filter, DNSSEC, DoT … (more informations in French)"
+    },
+    {
+      "id": "62d72f6f4240",
+      "name": "FDN - French Data Network",
+      "base_url": [
+        "https://ns1.fdn.fr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No log, no filter, DNSSEC, DoT … (more informations in French)"
+    },
+    {
+      "id": "6984c28a404b",
+      "name": "Feroz",
+      "base_url": [
+        "https://doh.li/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Use Cloudflare upstream"
+    },
+    {
+      "id": "abb2f0ed67d6",
+      "name": "ffmuc.net",
+      "base_url": [
+        "https://doh.ffmuc.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "DoH & DoT Server of Freifunk München. No logging, no filter, DNSSEC, OpenNIC, own recursion. More in our wiki"
+    },
+    {
+      "id": "e5f859afc4b5",
+      "name": "floriantinney.de",
+      "base_url": [
+        "https://dns.floriantinney.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Use AdGuard browsing security web service, support DoT"
+    },
+    {
+      "id": "80eb354a4144",
+      "name": "Foundation for Applied Privacy",
+      "base_url": [
+        "https://doh.applied-privacy.net/query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No query/IP logging, no filtering, QNAME minimization, no EDNS client subnet, TLS 1.3, DNSSEC, RFC7706, RFC8198, DoT"
+    },
+    {
+      "id": "1d5c3e25613a",
+      "name": "FurrIX vIX",
+      "base_url": [
+        "https://dns.furrix.zone/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "OpenNIC compatible with support for DoT and DoH. Small community project providing two name servers over IPv4/IPv6. Hosted in Kansas City, MO, US. Used to be operated by Marbled Fennec Networks."
+    },
+    {
+      "id": "757159b2df59",
+      "name": "FutaDNS",
+      "base_url": [
+        "https://doh.futa.gg/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT through dot.futa.gg"
+    },
+    {
+      "id": "d34b565c6ec3",
+      "name": "Gamban",
+      "base_url": [
+        "https://dns.gamban.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "b8f334f0e0a1",
+      "name": "Google",
+      "base_url": [
+        "https://dns.google/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT"
+    },
+    {
+      "id": "239c6fcd6c60",
+      "name": "Google",
+      "base_url": [
+        "https://dns64.dns.google/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT"
+    },
+    {
+      "id": "28158749b4bc",
+      "name": "Google",
+      "base_url": [
+        "https://8888.google/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT"
+    },
+    {
+      "id": "a99ceb35e771",
+      "name": "Guardio",
+      "base_url": [
+        "https://dns.guard.io/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "84b576fd6e5b",
+      "name": "Hafnova",
+      "base_url": [
+        "https://secure.hafnova.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "5f57486c85b7",
+      "name": "HaGeZi DNS",
+      "base_url": [
+        "https://root.hagezi.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Free, non-commercial EU public DNS servers with security filtering"
+    },
+    {
+      "id": "e7ea2d1445d9",
+      "name": "HaGeZi DNS",
+      "base_url": [
+        "https://wurzn.hagezi.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Free, non-commercial EU public DNS servers with security filtering"
+    },
+    {
+      "id": "45698028d75f",
+      "name": "HaGeZi DNS",
+      "base_url": [
+        "https://juuri.hagezi.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Free, non-commercial EU public DNS servers with security filtering"
+    },
+    {
+      "id": "af881257963f",
+      "name": "HaGeZi DNS",
+      "base_url": [
+        "https://ctif.hagezi.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Free, non-commercial EU public DNS servers with security filtering"
+    },
+    {
+      "id": "bde2086311f2",
+      "name": "Hakase",
+      "base_url": [
+        "https://dns.haka.se/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads"
+    },
+    {
+      "id": "bc64d775071f",
+      "name": "HNS DoH",
+      "base_url": [
+        "https://hnsdoh.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT, also resolve Handshake domain"
+    },
+    {
+      "id": "cc29932bfc5c",
+      "name": "HostuxDNS",
+      "base_url": [
+        "https://dns.hostux.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
+    },
+    {
+      "id": "e44961aa59b6",
+      "name": "HostuxDNS",
+      "base_url": [
+        "https://dns.hostux.net/ads"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
+    },
+    {
+      "id": "c3fe9ca6b11d",
+      "name": "HostuxDNS",
+      "base_url": [
+        "https://dns.hostux.net/family"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
+    },
+    {
+      "id": "6fa63776a945",
+      "name": "HostuxDNS",
+      "base_url": [
+        "https://dns.hostux.net/strict"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
+    },
+    {
+      "id": "1e2e80d0a4d2",
+      "name": "Huque",
+      "base_url": [
+        "https://doth.huque.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "8d89063445f2",
+      "name": "In-Berlin",
+      "base_url": [
+        "https://dns1.in-berlin.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "fafd4ee6a3fe",
+      "name": "In-Berlin",
+      "base_url": [
+        "https://dns2.in-berlin.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "9792371bfbfe",
+      "name": "Inforlogia",
+      "base_url": [
+        "https://dns.inforlogia.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT & DoQ"
+    },
+    {
+      "id": "e720716ea24e",
+      "name": "Internet Initiative Japan",
+      "base_url": [
+        "https://public.dns.iij.jp/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Planned to run until March 2027, support DoT"
+    },
+    {
+      "id": "93166c490ff1",
+      "name": "kapite.in",
+      "base_url": [
+        "https://dns.kapite.in/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & gambling, use Cloudflare upstream with malware filtering and AdGuard browsing security web service, support DoT & DoQ"
+    },
+    {
+      "id": "16f71f065076",
+      "name": "Kernel Error",
+      "base_url": [
+        "https://dns.kernel-error.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC-validating, support DoT & DoQ, Privacy-Policy"
+    },
+    {
+      "id": "12b81056e506",
+      "name": "kescher",
+      "base_url": [
+        "https://dns.kescher.at/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC-validating, support DoT & DoQ"
+    },
+    {
+      "id": "8100f02880aa",
+      "name": "Koala",
+      "base_url": [
+        "https://dns.koala.us.to/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, support DoT"
+    },
+    {
+      "id": "ce11c98dc1d7",
+      "name": "Kosan",
+      "base_url": [
+        "https://dns.kosan.moe/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads"
+    },
+    {
+      "id": "f774c640657e",
+      "name": "krctech.dev",
+      "base_url": [
+        "https://adblock.krctech.dev/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT & DoQ"
+    },
+    {
+      "id": "e4809db745c1",
+      "name": "La Contre-Voie",
+      "base_url": [
+        "https://doh.lacontrevoie.fr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Supports DNSSEC and IPv6, not logging queries' content, uses unbound. Commits for net neutrality, hosted in France."
+    },
+    {
+      "id": "2d6486a5ef00",
+      "name": "ledns",
+      "base_url": [
+        "https://ledns.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT & DoQ"
+    },
+    {
+      "id": "a9cdd359ff7a",
+      "name": "Liberador.net",
+      "base_url": [
+        "https://dns.liberador.net"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "d45e5485ac29",
+      "name": "LibreDNS",
+      "base_url": [
+        "https://doh.libredns.gr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Non-logging, OpenNIC, support DoT"
+    },
+    {
+      "id": "8f722cba5fed",
+      "name": "LibreDNS",
+      "base_url": [
+        "https://doh.libredns.gr/noads"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Non-logging, OpenNIC, support DoT"
+    },
+    {
+      "id": "a9d49f3283dd",
+      "name": "loadlow.me",
+      "base_url": [
+        "https://loadlow.me/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "3f021d01938f",
+      "name": "LobbyGod",
+      "base_url": [
+        "https://dns.lobbygod.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "ad1c3e84a317",
+      "name": "LuMa Medien",
+      "base_url": [
+        "https://dns.luma-medien.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use AdGuard browsing security web service, support DoT & DoQ"
+    },
+    {
+      "id": "cbdffc99ae07",
+      "name": "l337.site",
+      "base_url": [
+        "https://dns.l337.site/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT & DoQ"
+    },
+    {
+      "id": "88190dba8838",
+      "name": "marasov.id",
+      "base_url": [
+        "https://dns.marasov.id/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream"
+    },
+    {
+      "id": "498ba28a8c33",
+      "name": "Masters of Cloud",
+      "base_url": [
+        "https://masters-of-cloud.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "OpenNIC, support DoT"
+    },
+    {
+      "id": "05f8fcbae204",
+      "name": "mateo.ovh",
+      "base_url": [
+        "https://dns.mateo.ovh/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & porn, use Cloudflare upstream, AdGuard browsing security web service, support DoT & DoQ"
+    },
+    {
+      "id": "c0414ed4af1d",
+      "name": "Mayx",
+      "base_url": [
+        "https://dns.mayx.eu.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "578793ec9a1f",
+      "name": "meddy94.de",
+      "base_url": [
+        "https://adguard.meddy94.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, support DoT"
+    },
+    {
+      "id": "fbbc082dc762",
+      "name": "mh4ckt3mh4ckt1c4s.xyz",
+      "base_url": [
+        "https://dns.mh4ckt3mh4ckt1c4s.xyz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT"
+    },
+    {
+      "id": "d77ff6ea46c4",
+      "name": "m-it.ro",
+      "base_url": [
+        "https://addns1.m-it.ro/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream and AdGuard browsing security web service"
+    },
+    {
+      "id": "18657e083aa3",
+      "name": "mmmalia.com",
+      "base_url": [
+        "https://doh.mmmalia.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & porn, use AdGuard parental control web service"
+    },
+    {
+      "id": "c1046319ca8d",
+      "name": "mydns.network",
+      "base_url": [
+        "https://freedom.mydns.network/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
+    },
+    {
+      "id": "ccbe6836e749",
+      "name": "mydns.network",
+      "base_url": [
+        "https://paranoia.mydns.network/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
+    },
+    {
+      "id": "1e6cfc126569",
+      "name": "mydns.network",
+      "base_url": [
+        "https://adblock.mydns.network/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
+    },
+    {
+      "id": "8ce80d78176e",
+      "name": "mydns.network",
+      "base_url": [
+        "https://family.mydns.network/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
+    },
+    {
+      "id": "86a13ab367d6",
+      "name": "MZJ Technology",
+      "base_url": [
+        "https://dns.mzjtechnology.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "2ad178c47461",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://ae-fuj-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "c6cb3dbb510f",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://ae-fuj-w-p-2.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "e0225f48d999",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://ae-fuj-w-p-3.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "93a8729c968a",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://au-syd-w-f-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "2ae86aea431d",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://gb-lon-w-p-2.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "5a03658173fa",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://ro-buc-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "d2d225d86586",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://sg-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "d133bced0970",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://us-chi-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "4d958726d45a",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://us-jac-w-f-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "22899c086ce7",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://us-jac-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "f8d1eb098968",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://us-kan-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "4896cd10cfe5",
+      "name": "nashkan.net",
+      "base_url": [
+        "https://us-nyc-w-p-1.nashkan.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "e75013182dc5",
+      "name": "neeb.it",
+      "base_url": [
+        "https://dns.neeb.it/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "b560bbaafa10",
+      "name": "NextDNS",
+      "base_url": [
+        "https://dns.nextdns.io"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "The first cloud-based private DNS service that gives you full control over what is allowed and what is blocked on the Internet. 300,000 domain resolution per month is free with non-filtering afterward until the end of the month. Granular dashboard, Each account can create multiple configurations, which can be used for multiple devices with prefixes to track activities on the dashboard. Create a config ID, support DoT & DoQ"
+    },
+    {
+      "id": "841f72a97af5",
+      "name": "Nick Slowinski",
+      "base_url": [
+        "https://dns.nick-slowinski.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads"
+    },
+    {
+      "id": "204bf9cc81f5",
+      "name": "Nicolas Dorriere",
+      "base_url": [
+        "https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Dilution Upstreams adguard home - dilution 10 upstreams - load-balancing mode - self-hosted in France - adblock (5 lists) - DNSSEC - no filter - no logging - cache - dns request ~90ms"
+    },
+    {
+      "id": "cc29f21b9400",
+      "name": "NiYaWe",
+      "base_url": [
+        "https://doh.niyawe.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT through dot.niyawe.de"
+    },
+    {
+      "id": "ef392e77d3a8",
+      "name": "Njalla",
+      "base_url": [
+        "https://dns.njal.la/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Non logging, based in Sweden"
+    },
+    {
+      "id": "10500085154b",
+      "name": "novg.net",
+      "base_url": [
+        "https://dns.novg.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "982beff41641",
+      "name": "Omada",
+      "base_url": [
+        "https://dns.omada.cafe/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, also support DoT"
+    },
+    {
+      "id": "c7a9121b7809",
+      "name": "OpenBLD.net",
+      "base_url": [
+        "https://ada.openbld.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, malicious. Support DoT, DoH - HTTP/2, TLSv1.3. Without DNS leaks. Use own upstreams and update services."
+    },
+    {
+      "id": "6a78ae29fcfd",
+      "name": "OpenLoop",
+      "base_url": [
+        "https://ag.apollohct.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "95415b112e14",
+      "name": "PaesaDNS",
+      "base_url": [
+        "https://dns.paesa.es/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, non-logging, use Cloudflare upstream with malware filtering"
+    },
+    {
+      "id": "160af8aa7c17",
+      "name": "Paulo",
+      "base_url": [
+        "https://dns.paulo.nom.za/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "17f62bf00d4a",
+      "name": "Pavol Decky",
+      "base_url": [
+        "https://dns.decky.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "d4314c2e18a0",
+      "name": "plan9-dns",
+      "base_url": [
+        "https://kronos.plan9-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "3ed0f38368f3",
+      "name": "plan9-dns",
+      "base_url": [
+        "https://helios.plan9-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "18ffbb9e9577",
+      "name": "PlumeDNS",
+      "base_url": [
+        "https://privacy.plumedns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT & DoQ"
+    },
+    {
+      "id": "58c5522553b3",
+      "name": "Practically Unhackable",
+      "base_url": [
+        "https://dns.practicallyunhackable.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Also support DoT"
+    },
+    {
+      "id": "ccd6c9ebc887",
+      "name": "Quad9",
+      "base_url": [
+        "https://dns.quad9.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "32dede6a9cd5",
+      "name": "Quad9",
+      "base_url": [
+        "https://dns9.quad9.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "66e7c3ce9c8a",
+      "name": "Quad9",
+      "base_url": [
+        "https://dns10.quad9.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "1710c13b6199",
+      "name": "Quad9",
+      "base_url": [
+        "https://dns11.quad9.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "c75d6a2e8364",
+      "name": "Quad9",
+      "base_url": [
+        "https://dns12.quad9.net/dns-query"
+      ],
+      "working": null,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "7b6e24069943",
+      "name": "Quiet Rocks",
+      "base_url": [
+        "https://dns.quiet.rocks/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "13a5d81c62dd",
+      "name": "QWER DNS",
+      "base_url": [
+        "https://dog.dns.qwer.pw/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT on port 853 and DoQ on port 784"
+    },
+    {
+      "id": "47f7f45339be",
+      "name": "QWER DNS",
+      "base_url": [
+        "https://tiger.dns.qwer.pw/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT on port 853 and DoQ on port 784"
+    },
+    {
+      "id": "f1e63a91c4f4",
+      "name": "redhosting.com.ar",
+      "base_url": [
+        "https://dns.redhosting.com.ar/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & gambling, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "bd35b4ebae16",
+      "name": "regiopolis.cloud",
+      "base_url": [
+        "https://regiopolis.cloud/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "92441a45de3f",
+      "name": "Restena",
+      "base_url": [
+        "https://dnspub.restena.lu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "DNSSEC validation, support DoT"
+    },
+    {
+      "id": "51b1796a2454",
+      "name": "RetakeCS",
+      "base_url": [
+        "https://dns.retakecs.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, use AdGuard browsing security web service, support DoT & DoQ"
+    },
+    {
+      "id": "82ec6d963e1d",
+      "name": "RethinkDNS",
+      "base_url": [
+        "https://sky.rethinkdns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "An open-source stub resolver running in 200+ locations world-wide on Cloudfare's network. Fast, secure, private, transparent, configurable DNS resolver. No ECS. Implements CNAME Cloaking. No-logs. code. Configure custom blocklists with DoH and DoT option"
+    },
+    {
+      "id": "25e8ab303e71",
+      "name": "RethinkDNS",
+      "base_url": [
+        "https://sky.rethinkdns.com/1:IAAgAA=="
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "An open-source stub resolver running in 200+ locations world-wide on Cloudfare's network. Fast, secure, private, transparent, configurable DNS resolver. No ECS. Implements CNAME Cloaking. No-logs. code. Configure custom blocklists with DoH and DoT option"
+    },
+    {
+      "id": "220a4e4d42b2",
+      "name": "RobinGroppe.de",
+      "base_url": [
+        "https://dns.rbn.gr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Malware blocking, DNSSEC validation, support DoT"
+    },
+    {
+      "id": "e4f7ce44808f",
+      "name": "roedel.cloud",
+      "base_url": [
+        "https://dns.roedel.cloud/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT & DoQ"
+    },
+    {
+      "id": "42e5f94c748b",
+      "name": "SafeServe",
+      "base_url": [
+        "https://safeservedns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Operated by Namecheap, support DoT"
+    },
+    {
+      "id": "62dcdc3c7c92",
+      "name": "shoupperuser.com",
+      "base_url": [
+        "https://adguard.shoupperuser.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Ad & porn blocking, use AdGuard browsing security and parental control web service, support DoT"
+    },
+    {
+      "id": "32323a56f2f6",
+      "name": "silen.org",
+      "base_url": [
+        "https://dns.silen.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads"
+    },
+    {
+      "id": "f10c36fd59a7",
+      "name": "simplylinux.ch",
+      "base_url": [
+        "https://dns.simplylinux.ch/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "support DoT & DoQ"
+    },
+    {
+      "id": "1dcbdac3c45b",
+      "name": "skrep.eu",
+      "base_url": [
+        "https://dns.skrep.eu/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "OpenNIC, block ads, support DoT & DoQ"
+    },
+    {
+      "id": "c6878f074a6b",
+      "name": "Sktr",
+      "base_url": [
+        "https://dns.sktr.com.tr/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking"
+    },
+    {
+      "id": "2e9d601c68bb",
+      "name": "Slinkyman.net",
+      "base_url": [
+        "https://dns.slinkyman.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adblocking, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "ed0e0f66981a",
+      "name": "SmartGuard",
+      "base_url": [
+        "https://dns.smartguard.io/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Customizable policy and filtering, support DoT"
+    },
+    {
+      "id": "13154d695cb7",
+      "name": "Startup Stack",
+      "base_url": [
+        "https://dns.startupstack.tech/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "3bf3e3e5c99f",
+      "name": "SZ DNS",
+      "base_url": [
+        "https://doh.sz-dns.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, Support DoT & DoQ"
+    },
+    {
+      "id": "2865dd06ccb5",
+      "name": "stirringphoto.com",
+      "base_url": [
+        "https://dns.stirringphoto.com/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "99ad5f82f55e",
+      "name": "Sunet DNS",
+      "base_url": [
+        "https://resolver.sunet.se/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "9c539428f79c",
+      "name": "Switch",
+      "base_url": [
+        "https://dns.switch.ch/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block porn & gambling, support DoT"
+    },
+    {
+      "id": "98253ef1db88",
+      "name": "Telekom Deutschland",
+      "base_url": [
+        "https://dns.telekom.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "3d010a55edba",
+      "name": "TipsyCoffee",
+      "base_url": [
+        "https://dns.tipsy.coffee/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads & gambling, support DoT"
+    },
+    {
+      "id": "a781088ec131",
+      "name": "Tls-data.de",
+      "base_url": [
+        "https://dns.tls-data.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "91045084d97c",
+      "name": "Tiarap",
+      "base_url": [
+        "https://doh.tiar.app/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, tracking, malware, scam and phising domains. No Logging, dns0x20, No ECS, DNSSEC Validation"
+    },
+    {
+      "id": "9ab18b5f623e",
+      "name": "UncensoredDNS",
+      "base_url": [
+        "https://anycast.uncensoreddns.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT & DoQ"
+    },
+    {
+      "id": "987e19e62c9c",
+      "name": "unx.io",
+      "base_url": [
+        "https://dns.unx.io/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "04f47a38f9c0",
+      "name": "Usable Privacy",
+      "base_url": [
+        "https://adfree.usableprivacy.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT"
+    },
+    {
+      "id": "b3193003da7e",
+      "name": "v.recipes",
+      "base_url": [
+        "https://v.recipes/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
+    },
+    {
+      "id": "4fad62193a67",
+      "name": "v.recipes",
+      "base_url": [
+        "https://v.recipes/dns-adblock"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
+    },
+    {
+      "id": "a44e7804afab",
+      "name": "v.recipes",
+      "base_url": [
+        "https://v.recipes/dns-ecs"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
+    },
+    {
+      "id": "eb10c427d581",
+      "name": "vaioswolke.xyz",
+      "base_url": [
+        "https://dns.vaioswolke.xyz/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "1f84a6cae4b3",
+      "name": "v0dka.ru",
+      "base_url": [
+        "https://v0dka.ru/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Russia, no logging, no filtering, Unbound recursive resolver"
+    },
+    {
+      "id": "9a6727516366",
+      "name": "waringer-atg.de",
+      "base_url": [
+        "https://abel.waringer-atg.de/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "90b4e4713ea5",
+      "name": "Wikimedia DNS",
+      "base_url": [
+        "https://wikimedia-dns.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No filtering, no ECS except for Wikimedia-run servers, QNAME minimization enabled, DNSSEC validation enforced. Requests are served by the nearest Wikimedia data center, support DoT"
+    },
+    {
+      "id": "5d766b94508c",
+      "name": "W3C TAG",
+      "base_url": [
+        "https://dns.w3ctag.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Support DoT"
+    },
+    {
+      "id": "8129b2c2fa8d",
+      "name": "YunZheng LAB DNS",
+      "base_url": [
+        "https://dns.yunzheng.space/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921)"
+    },
+    {
+      "id": "666044ebe27d",
+      "name": "YunZheng LAB DNS",
+      "base_url": [
+        "https://filter.dns.yunzheng.space/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921)"
+    },
+    {
+      "id": "030e96064c8b",
+      "name": "zdn.ro",
+      "base_url": [
+        "https://zdn.ro/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, use Cloudflare upstream and AdGuard browsing security web service, support DoT & DoQ"
+    },
+    {
+      "id": "d3dde8637e31",
+      "name": "4NetGuides",
+      "base_url": [
+        "https://ns2.4netguides.org/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads, support DoT"
+    },
+    {
+      "id": "57a150af69c2",
+      "name": "@null31",
+      "base_url": [
+        "https://ibuki.cgnat.net/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Based in Brazil / doh-server (nginx - unbound) / dot-server (unbound) / DNSSEC / QNAME minimization / Uncensored / no logging, no ECS, hosted on Oracle Cloud VPS by null31, support DoT"
+    },
+    {
+      "id": "0a4c60c85fed",
+      "name": "@publicarray dns.seby.io",
+      "base_url": [
+        "https://doh.seby.io/dns-query"
+      ],
+      "working": true,
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Australian server that runs @m13253's Go implementation, OpenNIC, Unbound with DNSSEC, No ECS, and No logs. Support DoT : Cloudflare/ControlD upstream means Cloudflare/ControlD can see the queries' content and the DoH's IP, but usually not the client's IP unless the DoH server forwards it. False positives or negatives from Cloudflare filtering can be reported through Cloudflare Radar. AdGuard's web service receives hash prefixes of the requested domain. DoT is the primary protocol for Android's Private DNS. DoQ send raw DNS query through QUIC stream, skipping HTTP overhead of DoH3 # Private DNS Server with DoH setup examples Base Source Comment Docker https://github.com/satishweb/docker-doh Complete Docker stack using Star Brilliant's dns-over-https and Docker Flow Proxy Docker https://github.com/coolquasar/dnsproxy Complete DoH, DoT, and DoQ stack in docker based on Adguard home dnsproxy project. Could host DoH, DoT and DoQ quickly in a cloud server, and run respective clients in local Docker env. It has been tested in Raspberry PI as well # Supported in browsers and clients Name Version Comments Firefox 62 Firefox DNS-over-HTTPS Bromite 67.0.3396.88 How to enable DoH curl 7.62.0 See DOH-implementation OkHttp 3.11 See Providers curl-doh n/a basic stand-alone DoH client that uses curl Chrome 66 https://support.google.com/chrome/answer/10468685#zippy=%2Cuse-a-secure-connection-to-look-up-sites-ip-addresses Windows 11 https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support iOS & macOS iOS 14 & macOS 11 https://dns.notjakob.com/ Android Intra & Nebulo # DOH Tools Name Author/Organization Comments AdGuardHome AdGuard Network-wide ads & trackers blocking DNS server that can call and provide DoT, DoH & DoQ service bulldohzer Commonshost Benchmark DoH and Do53 servers coredns Cloudflare CoreDNS is a DNS server/forwarder, written in Go from the Cloud Native Computing Foundation. dealdoh Maxime Elomari a middleware to proxy DoH requests to different DNS upstreams, written in PHP. dns-over-https Star Brilliant server-side and client-side implementation, written in Golang dns2doh Daniel tool for generating DOH responses and questions. dnsproxy AdGuard A simple DNS proxy server written in Go that can forward and serve DoT, DoH & DoQ. dnscrypt-proxy Frank Denis dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. dnsdist PowerDNS supports doh, see <https://dnsdist.org/guides/dns-over-https.html> dnss Alberto Bertogli daemon written in Go which acts as a proxy (the most common use case), and as a server (in case you want end-to-end control). doh-cf-workers tina-hello A single JS file to forward DoH to DoH on Cloudflare Workers doh-gcf tina-hello A single C# file to forward DoH to DoH/Do53 on Google Cloud Function doh-js-client Peter Lai client-side implementation of DoH, can be used in nodejs backend. doh-php-client Daniel Cid can be used to test and run DoH requests via PHP applications. doh-proxy Facebook tools for DoH doh-proxy Frank Denis server-side proxy in rust DOHD Dyne.org Very fast and lightweight daemon written in C functioning as a simple proxy for DNS queries over HTTPS using the HTTP/2 protocol and WolfSSL. dohjs BYU IMAAL Client DoH JavaScript library for accessing DNS information from web applications. Can be tested at dohjs.org DoH NotMikeDEV A single PHP file to add DoH forwarder on any PHP-capable server EasyDoH ElevenPaths a simple add-on for Firefox that allows one to easily activate DNS over HTTPS and its working mode with just one click. Encrypted DNS Server Frank Denis can serve DNSCrypt and DoH traffic simultaneously, written in Rust. Encrypted-DNS Siujoeng Lau DNS-over-HTTPS forwarder written in Python FDNS netblue30 Firejail DNS-over-HTTPS Proxy Server godnsbench Andrey Meshkov Benchmark DoH, Do53, DoT and DoQ servers. h2odoh Max Kostikov an implementation with H2O HTTP/2 server using embedded mruby. Intra Jigsaw DoH client for Android jDnsProxy Travis Burtrum DNS proxy and cache, implementing DNS-over-TLS, DNS-over-HTTPS, and Serve-Stale kdig CZ.NIC Utility that sends one or more DNS queries to a nameserver. Each query can have individual settings, or it can be specified globally via common settings, which must precede query specification. This utility supports DoH. Nebulo Daniel Wolf DoH client for Android nss-tls Dima Krasner a daemon that makes gethostbyname(), getaddrinfo(), etc. happen through DoH, without any change to applications, thus transparently migrating all applications that don't use their own resolver (like some browsers) from DNS to DoH. quart-doh Matthieu Treussart HTTP/2 server who serves a DOH proxy written in Python, with Quart Python web microframework. RouteDNS Frank Olbricht a flexible stub resolver, proxy, and router with support for DoH, DoT, and plain DNS written in Go. serverless-dns RethinkDNS Host your own RethinkDNS instance on Cloudflare Worker, support customizable filter from URL parameter Technitium DNS Server Technitium A FOSS, cross-platform DNS Server written in C# that can consume as well as host DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT) services. # Other Script to parse DoH provider URLs from this wiki page DNSCrypt.info: Interactive list of public DNS servers:"
+    }
+  ]
+}
