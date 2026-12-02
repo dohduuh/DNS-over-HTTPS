@@ -1,6 +1,3 @@
-
-# scripts/update_doh_servers.py
-
 import hashlib
 import json
 import re
@@ -9,7 +6,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-WIKI_URL = "https://github.com/curl/curl/wiki/DNS-over-HTTPS"
+WIKI_URL = "https://raw.githubusercontent.com/wiki/curl/curl/DNS-over-HTTPS.md"
 OUTPUT = Path("data/doh-servers.json")
 
 
