@@ -1,7 +1,9 @@
 # DNS-over-HTTPS
 This repository host files generated from [DNS-over-HTTPS wiki](https://github.com/curl/curl/wiki/DNS-over-HTTPS).
 
-### [doh-servers.json](data/doh-servers.hson): Server list as JSON format
+---
+
+### [doh-servers.json](data/doh-servers.json): Server list as JSON format
 
 - `id`: hash value of base_url
 - `name`: DOH server name
@@ -20,3 +22,7 @@ This repository host files generated from [DNS-over-HTTPS wiki](https://github.c
       "comment": "Adblocking, aggregated statistics kept for 30 days. Also support DoT"
     },
 ```
+
+### [doh-servers.md](data/doh-servers.md): Server list as DNSStamp
+
+For `dnscrypt-proxy` clients.
