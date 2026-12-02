@@ -21,6 +21,10 @@ WIKI_URL = "https://raw.githubusercontent.com/wiki/curl/curl/DNS-over-HTTPS.md"
 OUTPUT = Path("data/doh-servers.json")
 MARKDOWN_OUTPUT = Path("data/doh-servers.md")
 
+# Replace this with the public key from your own Minisign key pair.
+# Do not use the DNSCrypt project key unless you own its matching secret key.
+MINISIGN_PUBLIC_KEY = "RWQQuGTFlbyESiBw2gVvPycVzihrST2VmkIX2Tx45dao0BrVMblytZSA"
+
 
 def make_id(base_url: str) -> str:
     """Create a stable 12-character SHA-256 ID from the normalized URL."""
@@ -433,14 +437,28 @@ def markdown_slug(value: str) -> str:
 
 def render_markdown(servers: list[dict]) -> str:
     """Render DoH resolver sections with DNS stamps, like public-resolvers.md."""
+    if not MINISIGN_PUBLIC_KEY or MINISIGN_PUBLIC_KEY.startswith("REPLACE_"):
+        raise RuntimeError(
+            "Set MINISIGN_PUBLIC_KEY in scripts/update_doh_servers.py "
+            "to the public key from your own Minisign key pair."
+        )
+
     lines = [
-        "# public-resolvers",
+        "# doh-wiki-servers",
         "",
-        "This is a list of public DNS-over-HTTPS resolvers.",
+        "Public DNS-over-HTTPS resolvers",
+        "https://github.com/DNSStamp/DNS-over-HTTPS",
         "",
-        "Each resolver entry includes an `sdns://` DNS stamp for DNS-over-HTTPS.",
-        "Stamps include a resolved server IP and a pin for the TLS issuing CA.",
-        "Only properties explicitly marked true in the source list are enabled.",
+        "Adjust the `require_*` options in dnscrypt-proxy to filter that list",
+        "according to your needs.",
+        "",
+        "To use that list, add this to the `[sources]` section of your",
+        "`dnscrypt-proxy.toml` configuration file:",
+        "",
+        "    [sources.'doh-wiki-servers']",
+        "    urls = ['https://raw.githubusercontent.com/DNSStamp/DNS-over-HTTPS/refs/heads/main/data/doh-servers.md']",
+        f"    minisign_key = '{MINISIGN_PUBLIC_KEY}'",
+        "    cache_file = 'doh-wiki-servers.md'",
         "",
         "--",
         "",
