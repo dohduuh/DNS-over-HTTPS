@@ -144,7 +144,7 @@ def is_separator_row(cells: list[str]) -> bool:
 
 
 def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
-    """Parse the current seven-column public DoH server table."""
+    """Parse the DoH server table, with or without the legacy Working column."""
     lines = markdown.splitlines()
     header_index = None
     headers = None
@@ -156,12 +156,11 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
         cells = split_markdown_row(line)
         normalized = [clean_text(cell).lower().rstrip("?") for cell in cells]
 
-        # Current wiki header: Name | DOH URL | Working | No Logging? |
-        # No Filter? | DNSSEC? | Comment
+        # The wiki no longer publishes a Working column. Keep parsing older
+        # snapshots too, but never require or emit that legacy field.
         if (
             "name" in normalized
             and any(header in ("doh url", "dohurl") for header in normalized)
-            and "working" in normalized
             and "no logging" in normalized
             and "no filter" in normalized
             and "dnssec" in normalized
@@ -173,9 +172,8 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
 
     if header_index is None or headers is None:
         raise RuntimeError(
-            "Could not find the current seven-column DoH table header. "
-            "Expected: Name, DOH URL, Working, No Logging?, No Filter?, "
-            "DNSSEC?, Comment. Check the source wiki format."
+            "Could not find the DoH table header. Expected: Name, DOH URL, "
+            "No Logging?, No Filter?, DNSSEC?, Comment."
         )
 
     def column_index(name: str) -> int:
@@ -187,7 +185,6 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
     columns = {
         "name": column_index("name"),
         "url_cell": column_index("doh url") if "doh url" in headers else column_index("dohurl"),
-        "working_cell": column_index("working"),
         "nolog_cell": column_index("no logging"),
         "nofilter_cell": column_index("no filter"),
         "dnssec_cell": column_index("dnssec"),
@@ -228,20 +225,6 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
         raise RuntimeError("Found the DoH table header, but parsed no data rows.")
 
     return rows
-
-
-def working_for_endpoint(values: list[bool | None], endpoint_index: int,
-                          endpoint_count: int) -> bool | None:
-    if not values:
-        return None
-    if len(values) == 1:
-        return values[0]
-    if len(values) == endpoint_count:
-        return values[endpoint_index]
-    if endpoint_index < len(values):
-        return values[endpoint_index]
-    return None
-
 
 
 def flag_text(value: bool | None) -> str:
@@ -525,7 +508,6 @@ def main() -> None:
         if not urls:
             continue
 
-        working_values = parse_flag_values(row["working_cell"])
         flag_nolog = parse_single_flag(row["nolog_cell"])
         flag_nofilter = parse_single_flag(row["nofilter_cell"])
         flag_dnssec = parse_single_flag(row["dnssec_cell"])
@@ -543,9 +525,6 @@ def main() -> None:
                 "id": server_id,
                 "name": name,
                 "base_url": url,
-                "working": working_for_endpoint(
-                    working_values, endpoint_index, len(urls)
-                ),
                 "flag_nolog": flag_nolog,
                 "flag_nofilter": flag_nofilter,
                 "flag_dnssec": flag_dnssec,
