@@ -198,6 +198,13 @@ def parse_markdown_table(markdown: str) -> list[dict[str, str]]:
         if not stripped:
             continue
 
+        # The curl wiki places explanatory notes and several other Markdown
+        # tables after the resolver table. Some of those lines look like
+        # continuation text or valid table rows, so stop at its explicit
+        # terminator instead of consuming unrelated sections as resolver data.
+        if stripped.lower() == "<!-- end of table -->":
+            break
+
         if "|" not in stripped:
             # Physical continuation lines belong to the preceding comment.
             if rows:
