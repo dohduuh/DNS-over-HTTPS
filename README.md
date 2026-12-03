@@ -25,7 +25,7 @@ Example {
     },
 ```
 
-### [doh-servers.md](data/doh-servers.md): Server list as DNSStamp
+### [doh-servers.md](data/doh-servers.md): Server list as DNS Stamp
 
 For `dnscrypt-proxy` clients.
 Add this to the [sources] section of your `dnscrypt-proxy.toml` configuration file like this:
