@@ -1,4 +1,7 @@
 # DNS-over-HTTPS
+
+[![Update DoH server list](https://github.com/DNSStamp/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml/badge.svg?branch=main)](https://github.com/DNSStamp/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml)
+
 This repository host files generated from [DNS-over-HTTPS wiki](https://github.com/curl/curl/wiki/DNS-over-HTTPS).
 
 ---
