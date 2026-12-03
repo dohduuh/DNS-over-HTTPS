@@ -7,15 +7,14 @@ This repository host files generated from [DNS-over-HTTPS wiki](https://github.c
 
 - `id`: hash value of base_url
 - `name`: DOH server name
-- `working/flag_*`: boolean
+- `flag_*`: boolean
 - `comment`: comment
 
 ```
-    {
+Example {
       "id": "9bc3c7affa7c",
       "name": "AdFilter",
       "base_url":"https://per.adfilter.net/dns-query",
-      "working": true,
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
