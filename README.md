@@ -1,6 +1,6 @@
 # DNS-over-HTTPS
 
-[![Update DoH server list](https://github.com/DNSStamp/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml/badge.svg?branch=main)](https://github.com/DNSStamp/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml)
+[![Update DoH server list](https://github.com/dohduuh/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml/badge.svg?branch=main)](https://github.com/dohduuh/DNS-over-HTTPS/actions/workflows/update-doh-servers.yml)
 
 This repository host files generated from [DNS-over-HTTPS wiki](https://github.com/curl/curl/wiki/DNS-over-HTTPS).
 
@@ -33,7 +33,7 @@ Add this to the [sources] section of your `dnscrypt-proxy.toml` configuration fi
 ```
 [sources]
     [sources.'doh-wiki-servers']
-    urls = ['https://raw.githubusercontent.com/DNSStamp/DNS-over-HTTPS/refs/heads/main/data/doh-servers.md']
-    minisign_key = 'RWQQuGTFlbyESiBw2gVvPycVzihrST2VmkIX2Tx45dao0BrVMblytZSA'
+    urls = ['https://raw.githubusercontent.com/dohduuh/DNS-over-HTTPS/refs/heads/main/data/doh-servers.md']
+    minisign_key = 'RWRB6dGlvqOeI2Dx9yiNxgpcl2HoKwGgiT4ro2jA+h0rIY4lP8Gg5MZK'
     cache_file = 'doh-wiki-servers.md'
 ```
