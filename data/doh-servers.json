@@ -31,7 +31,7 @@
       "id": "b00d491890ef",
       "name": "AdGuard",
       "base_url": "https://dns.adguard-dns.com/dns-query",
-      "flag_nolog": false,
+      "flag_nolog": true,
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
@@ -40,19 +40,19 @@
       "id": "12c661ef8146",
       "name": "AdGuard",
       "base_url": "https://family.adguard-dns.com/dns-query",
-      "flag_nolog": false,
+      "flag_nolog": true,
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
     },
     {
       "id": "610914c7252b",
-      "name": "AdGuard",
+      "name": "AdGuard Uncensored",
       "base_url": "https://unfiltered.adguard-dns.com/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
+      "flag_nolog": true,
+      "flag_nofilter": true,
       "flag_dnssec": true,
-      "comment": "Default provides ad-blocking at DNS level, while Family protection adds adult site blocking. DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
+      "comment": "DNSSEC enabled and TLS 1.3. Also support DoT & DoQ"
     },
     {
       "id": "f69124aa7682",
@@ -272,30 +272,30 @@
     },
     {
       "id": "98e0f17b0b61",
-      "name": "CIRA Canadian Shield",
+      "name": "CIRA Canadian Shield Private",
       "base_url": "https://private.canadianshield.cira.ca/dns-query",
       "flag_nolog": false,
-      "flag_nofilter": false,
+      "flag_nofilter": true,
       "flag_dnssec": true,
-      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. DNS resolution service that keeps your DNS data private from third-parties."
     },
     {
       "id": "bdc77da24ca7",
-      "name": "CIRA Canadian Shield",
+      "name": "CIRA Canadian Shield Protected",
       "base_url": "https://protected.canadianshield.cira.ca/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Includes Private features and adds malware and phishing blocking."
     },
     {
       "id": "6858e81051bf",
-      "name": "CIRA Canadian Shield",
+      "name": "CIRA Canadian Shield Family",
       "base_url": "https://family.canadianshield.cira.ca/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Private: DNS resolution service that keeps your DNS data private from third-parties. Protected: Includes Private features and adds malware and phishing blocking. Family: Includes Protected and Private features and blocks pornographic content."
+      "comment": "Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Includes Protected and Private features and blocks pornographic content."
     },
     {
       "id": "89857f00bd24",
@@ -407,12 +407,12 @@
     },
     {
       "id": "37ba190ba0bf",
-      "name": "Control D",
+      "name": "Control D Unfiltered",
       "base_url": "https://freedns.controld.com/p0",
       "flag_nolog": false,
-      "flag_nofilter": false,
+      "flag_nofilter": true,
       "flag_dnssec": true,
-      "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
+      "comment": "ControlD is a fully customizable anycast DNS service, support DoT & DoQ"
     },
     {
       "id": "42c8df0dcf2e",
@@ -722,10 +722,10 @@
     },
     {
       "id": "09f464ff06e3",
-      "name": "DNS4EU",
+      "name": "DNS4EU Unfiltered",
       "base_url": "https://unfiltered.joindns4.eu/dns-query",
       "flag_nolog": false,
-      "flag_nofilter": false,
+      "flag_nofilter": true,
       "flag_dnssec": true,
       "comment": "Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated logging."
     },
@@ -991,6 +991,15 @@
       "comment": "Support DoT, also resolve Handshake domains"
     },
     {
+      "id": "fba97ca2f058",
+      "name": "Ekinao",
+      "base_url": "https://dns.ekinao.com/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "No logging, DNSSEC, no filter"
+    },
+    {
       "id": "20b8540514c0",
       "name": "Elemental Software",
       "base_url": "https://dns.elemental.software/dns-query",
@@ -1144,6 +1153,15 @@
       "comment": "Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT"
     },
     {
+      "id": "b9082e6d7145",
+      "name": "Google",
+      "base_url": "https://8.8.8.8/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Full RFC 8484 support, EDNS, DNSSEC, no filtering, support DoT"
+    },
+    {
       "id": "a99ceb35e771",
       "name": "Guardio",
       "base_url": "https://dns.guard.io/dns-query",
@@ -1207,15 +1225,6 @@
       "comment": "Block ads"
     },
     {
-      "id": "cc29932bfc5c",
-      "name": "HostuxDNS",
-      "base_url": "https://dns.hostux.net/dns-query",
-      "flag_nolog": true,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
-    },
-    {
       "id": "e44961aa59b6",
       "name": "HostuxDNS",
       "base_url": "https://dns.hostux.net/ads",
@@ -1241,6 +1250,15 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, custom profiles from 30 blocklists, hosted in Luxembourg."
+    },
+    {
+      "id": "cc29932bfc5c",
+      "name": "HostuxDNS Standard",
+      "base_url": "https://dns.hostux.net/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk, HTTP/2 and HTTP/3, also DoT and DoQ, hosted in Luxembourg."
     },
     {
       "id": "1e2e80d0a4d2",
@@ -1369,20 +1387,20 @@
       "comment": "Support DoT"
     },
     {
-      "id": "d45e5485ac29",
+      "id": "8f722cba5fed",
       "name": "LibreDNS",
-      "base_url": "https://doh.libredns.gr/dns-query",
+      "base_url": "https://doh.libredns.gr/noads",
       "flag_nolog": true,
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Non-logging, OpenNIC, support DoT"
     },
     {
-      "id": "8f722cba5fed",
-      "name": "LibreDNS",
-      "base_url": "https://doh.libredns.gr/noads",
+      "id": "d45e5485ac29",
+      "name": "LibreDNS Non-filtering",
+      "base_url": "https://doh.libredns.gr/dns-query",
       "flag_nolog": true,
-      "flag_nofilter": false,
+      "flag_nofilter": true,
       "flag_dnssec": true,
       "comment": "Non-logging, OpenNIC, support DoT"
     },
@@ -1477,15 +1495,6 @@
       "comment": "Block ads & porn, use AdGuard parental control web service"
     },
     {
-      "id": "c1046319ca8d",
-      "name": "mydns.network",
-      "base_url": "https://freedom.mydns.network/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
-    },
-    {
       "id": "ccbe6836e749",
       "name": "mydns.network",
       "base_url": "https://paranoia.mydns.network/dns-query",
@@ -1511,6 +1520,15 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information. Open source, deploy your own instance at any time! Also support DoT"
+    },
+    {
+      "id": "c1046319ca8d",
+      "name": "mydns.network Uncensored",
+      "base_url": "https://freedom.mydns.network/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Public DoH server powered by Cloudflare Workers. Uniquely disguises your queries by relaying queries your behalf to upstream DoH servers with no IP address information."
     },
     {
       "id": "86a13ab367d6",
@@ -1780,7 +1798,7 @@
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
     },
     {
       "id": "32dede6a9cd5",
@@ -1789,16 +1807,7 @@
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
-    },
-    {
-      "id": "66e7c3ce9c8a",
-      "name": "Quad9",
-      "base_url": "https://dns10.quad9.net/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
     },
     {
       "id": "1710c13b6199",
@@ -1807,7 +1816,7 @@
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
     },
     {
       "id": "c75d6a2e8364",
@@ -1816,7 +1825,16 @@
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.10 - No malware blocking, no DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+      "comment": "dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/blog/doh-with-quad9-dns-servers 9.9.9.9 - Malware blocking, DNSSEC validation 9.9.9.11 - Malware blocking, DNSSEC validation, ECS enabled 9.9.9.12 - No malware blocking, no DNSSEC validation, ECS enabled, support DoT"
+    },
+    {
+      "id": "66e7c3ce9c8a",
+      "name": "Quad9 No Filter",
+      "base_url": "https://dns10.quad9.net/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "9.9.9.10 - No malware blocking, no DNSSEC validation"
     },
     {
       "id": "7b6e24069943",
@@ -2098,15 +2116,6 @@
       "comment": "Block ads, support DoT"
     },
     {
-      "id": "b3193003da7e",
-      "name": "v.recipes",
-      "base_url": "https://v.recipes/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
-    },
-    {
       "id": "4fad62193a67",
       "name": "v.recipes",
       "base_url": "https://v.recipes/dns-adblock",
@@ -2121,6 +2130,15 @@
       "base_url": "https://v.recipes/dns-ecs",
       "flag_nolog": false,
       "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
+    },
+    {
+      "id": "b3193003da7e",
+      "name": "v.recipes Unfiltered",
+      "base_url": "https://v.recipes/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": true,
       "flag_dnssec": true,
       "comment": "All variants benefit from anycast network, per-request pacing, and some more optimizations (DoH3, caching, etc.). See the real-time DNS metrics and performance data for information such as Cache Hit Rate, Requests Over Time, and more. Check the page directly for other information such as notes and technical details."
     },
@@ -2161,6 +2179,24 @@
       "comment": "Support DoT"
     },
     {
+      "id": "666044ebe27d",
+      "name": "YunZheng LAB DNS",
+      "base_url": "https://filter.dns.yunzheng.space/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921)"
+    },
+    {
+      "id": "8129b2c2fa8d",
+      "name": "YunZheng LAB DNS Unfiltered",
+      "base_url": "https://dns.yunzheng.space/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Anycast, DNSSEC validation, no logging, support DoT & DoQ. Run by a non-profit research lab (AS204921)"
+    },
+    {
       "id": "030e96064c8b",
       "name": "zdn.ro",
       "base_url": "https://zdn.ro/dns-query",
@@ -2176,7 +2212,7 @@
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "Block ads, support DoT --- : Cloudflare/ControlD upstream means Cloudflare/ControlD can see the queries' content and the DoH's IP, but usually not the client's IP unless the DoH server forwards it. False positives or negatives from Cloudflare filtering can be reported through Cloudflare Radar. AdGuard's web service receives hash prefixes of the requested domain. DoT is the primary protocol for Android's Private DNS. DoQ send raw DNS query through QUIC stream, skipping HTTP overhead of DoH3 # Private DNS Server with DoH setup examples Base Source Comment Docker https://github.com/satishweb/docker-doh Complete Docker stack using Star Brilliant's dns-over-https and Docker Flow Proxy Docker https://github.com/coolquasar/dnsproxy Complete DoH, DoT, and DoQ stack in docker based on Adguard home dnsproxy project. Could host DoH, DoT and DoQ quickly in a cloud server, and run respective clients in local Docker env. It has been tested in Raspberry PI as well # Supported in browsers and clients Name Version Comments Firefox 62 Firefox DNS-over-HTTPS Bromite 67.0.3396.88 How to enable DoH curl 7.62.0 See DOH-implementation OkHttp 3.11 See Providers curl-doh n/a basic stand-alone DoH client that uses curl Chrome 66 https://support.google.com/chrome/answer/10468685#zippy=%2Cuse-a-secure-connection-to-look-up-sites-ip-addresses Windows 11 https://learn.microsoft.com/en-us/windows-server/networking/dns/doh-client-support iOS & macOS iOS 14 & macOS 11 https://dns.notjakob.com/ Android Intra & Nebulo # DOH Tools Name Author/Organization Comments AdGuardHome AdGuard Network-wide ads & trackers blocking DNS server that can call and provide DoT, DoH & DoQ service bulldohzer Commonshost Benchmark DoH and Do53 servers coredns Cloudflare CoreDNS is a DNS server/forwarder, written in Go from the Cloud Native Computing Foundation. dealdoh Maxime Elomari a middleware to proxy DoH requests to different DNS upstreams, written in PHP. dns-over-https Star Brilliant server-side and client-side implementation, written in Golang dns2doh Daniel tool for generating DOH responses and questions. dnsproxy AdGuard A simple DNS proxy server written in Go that can forward and serve DoT, DoH & DoQ. dnscrypt-proxy Frank Denis dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols. dnsdist PowerDNS supports doh, see <https://dnsdist.org/guides/dns-over-https.html> dnss Alberto Bertogli daemon written in Go which acts as a proxy (the most common use case), and as a server (in case you want end-to-end control). doh-cf-workers tina-hello A single JS file to forward DoH to DoH on Cloudflare Workers doh-gcf tina-hello A single C# file to forward DoH to DoH/Do53 on Google Cloud Function doh-js-client Peter Lai client-side implementation of DoH, can be used in nodejs backend. doh-php-client Daniel Cid can be used to test and run DoH requests via PHP applications. doh-proxy Facebook tools for DoH doh-proxy Frank Denis server-side proxy in rust DOHD Dyne.org Very fast and lightweight daemon written in C functioning as a simple proxy for DNS queries over HTTPS using the HTTP/2 protocol and WolfSSL. dohjs BYU IMAAL Client DoH JavaScript library for accessing DNS information from web applications. Can be tested at dohjs.org DoH NotMikeDEV A single PHP file to add DoH forwarder on any PHP-capable server EasyDoH ElevenPaths a simple add-on for Firefox that allows one to easily activate DNS over HTTPS and its working mode with just one click. Encrypted DNS Server Frank Denis can serve DNSCrypt and DoH traffic simultaneously, written in Rust. Encrypted-DNS Siujoeng Lau DNS-over-HTTPS forwarder written in Python FDNS netblue30 Firejail DNS-over-HTTPS Proxy Server godnsbench Andrey Meshkov Benchmark DoH, Do53, DoT and DoQ servers. h2odoh Max Kostikov an implementation with H2O HTTP/2 server using embedded mruby. Intra Jigsaw DoH client for Android jDnsProxy Travis Burtrum DNS proxy and cache, implementing DNS-over-TLS, DNS-over-HTTPS, and Serve-Stale kdig CZ.NIC Utility that sends one or more DNS queries to a nameserver. Each query can have individual settings, or it can be specified globally via common settings, which must precede query specification. This utility supports DoH. Nebulo Daniel Wolf DoH client for Android nss-tls Dima Krasner a daemon that makes gethostbyname(), getaddrinfo(), etc. happen through DoH, without any change to applications, thus transparently migrating all applications that don't use their own resolver (like some browsers) from DNS to DoH. quart-doh Matthieu Treussart HTTP/2 server who serves a DOH proxy written in Python, with Quart Python web microframework. RouteDNS Frank Olbricht a flexible stub resolver, proxy, and router with support for DoH, DoT, and plain DNS written in Go. serverless-dns RethinkDNS Host your own RethinkDNS instance on Cloudflare Worker, support customizable filter from URL parameter Technitium DNS Server Technitium A FOSS, cross-platform DNS Server written in C# that can consume as well as host DNS-over-HTTPS (DoH) and DNS-over-TLS (DoT) services. # Other Script to parse DoH provider URLs from this wiki page DNSCrypt.info: Interactive list of public DNS servers:"
+      "comment": "Block ads, support DoT"
     }
   ]
 }
