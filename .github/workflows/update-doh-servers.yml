@@ -3,7 +3,7 @@ name: Update DoH server list
 on:
   workflow_dispatch:
   schedule:
-    - cron: "20 */6 * * *"
+    - cron: "40 */12 * * *"
 
 permissions:
   contents: write
