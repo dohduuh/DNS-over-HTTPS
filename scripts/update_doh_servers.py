@@ -23,7 +23,7 @@ MARKDOWN_OUTPUT = Path("data/doh-servers.md")
 
 # Replace this with the public key from your own Minisign key pair.
 # Do not use the DNSCrypt project key unless you own its matching secret key.
-MINISIGN_PUBLIC_KEY = "RWQQuGTFlbyESiBw2gVvPycVzihrST2VmkIX2Tx45dao0BrVMblytZSA"
+MINISIGN_PUBLIC_KEY = "RWRB6dGlvqOeI2Dx9yiNxgpcl2HoKwGgiT4ro2jA+h0rIY4lP8Gg5MZK"
 
 
 def make_id(base_url: str) -> str:
