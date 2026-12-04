@@ -461,11 +461,23 @@ def render_markdown(servers: list[dict]) -> str:
         comment = server.get("comment") or "No additional information provided."
         try:
             stamp = make_doh_stamp(server)
-        except Exception as exc:
-            # Skip this endpoint in Markdown if DNS resolution or TLS pin
-            # retrieval fails. It remains in the JSON output.
-            print(f"Skipping {server.get('base_url', '')} in Markdown: {exc}")
-            continue
+        except Exception as first_error:
+            # Retry once after a short delay before excluding the endpoint
+            # from Markdown. The endpoint remains in the JSON output.
+            print(
+                f"Retrying {server.get('base_url', '')} in 1 second: "
+                f"{first_error}"
+            )
+            time.sleep(1)
+
+            try:
+                stamp = make_doh_stamp(server)
+            except Exception as second_error:
+                print(
+                    f"Skipping {server.get('base_url', '')} in Markdown "
+                    f"after retry: {second_error}"
+                )
+                continue
 
         properties = []
         if server.get("flag_nolog") is True:
