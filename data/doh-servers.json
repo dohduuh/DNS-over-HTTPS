@@ -595,6 +595,15 @@
       "comment": "ControlD is a fully customizable anycast DNS service that allows you to not only block annoyances like malware, tracking, ads, IoT telemetry, and more but also unblock over 180 services through a network of proxies in over 100 cities, support DoT & DoQ"
     },
     {
+      "id": "f7334dd39b88",
+      "name": "conversoempire",
+      "base_url": "https://dns.conversoempire.tech/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Converso Public DNS is presented as an encrypted, zero-log resolver with filtering built in."
+    },
+    {
       "id": "4440076d552f",
       "name": "CynthiaLabs",
       "base_url": "https://dns.cynthialabs.net/dns-query",
@@ -928,9 +937,36 @@
       "comment": ""
     },
     {
+      "id": "31a377b09872",
+      "name": "doh.best",
+      "base_url": "https://doh.best/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
       "id": "ef656ad873de",
       "name": "doh.buzz",
       "base_url": "https://doh.buzz/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "4eeb48e077f7",
+      "name": "doh.haus",
+      "base_url": "https://doh.haus/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "9136f7ef871b",
+      "name": "doh.lv",
+      "base_url": "https://doh.lv/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
