@@ -109,6 +109,15 @@
       "comment": "Non profit ISP DIY in France. Support IPv4+IPv6, DoT, uncensored, unfiltered, encrypted, DNSSEC"
     },
     {
+      "id": "3319a16c2095",
+      "name": "alekberg",
+      "base_url": "https://dnsnl.alekberg.net/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
       "id": "fcd0b7c0fe75",
       "name": "arnor.org",
       "base_url": "https://nsec.arnor.org/dns-query",
@@ -166,6 +175,15 @@
       "id": "40e18c550385",
       "name": "Ben Hocking",
       "base_url": "https://dns.bmwhocking.com/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": ""
+    },
+    {
+      "id": "a108b00a59bd",
+      "name": "bezmezhau",
+      "base_url": "https://dns.bezmezhau.com/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
@@ -604,6 +622,24 @@
       "comment": "Converso Public DNS is presented as an encrypted, zero-log resolver with filtering built in."
     },
     {
+      "id": "4be09aa11227",
+      "name": "cooldns",
+      "base_url": "https://dns.cooldns.one/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "They filter ads, trackers and known malicious domains using the HaGeZi lists. We do not offer DoH3 or DoQ. It does not block YouTube ads and is not a VPN."
+    },
+    {
+      "id": "e9901ec173e1",
+      "name": "cooldns USA",
+      "base_url": "https://us.dns.cooldns.one/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "They filter ads, trackers and known malicious domains using the HaGeZi lists. We do not offer DoH3 or DoQ. It does not block YouTube ads and is not a VPN."
+    },
+    {
       "id": "4440076d552f",
       "name": "CynthiaLabs",
       "base_url": "https://dns.cynthialabs.net/dns-query",
@@ -982,6 +1018,24 @@
       "comment": "Block porn & gambling, support DoT"
     },
     {
+      "id": "bbec782ba7eb",
+      "name": "dremaxx",
+      "base_url": "https://open.dns.dremaxx.com/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Non-filtering"
+    },
+    {
+      "id": "e2bc73b62efc",
+      "name": "dremaxx No-Adult",
+      "base_url": "https://family.dns.dremaxx.com/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Adult content blocking"
+    },
+    {
       "id": "fd9b8cfb72eb",
       "name": "dshubham.xyz",
       "base_url": "https://agh.dshubham.xyz/dns-query",
@@ -1070,6 +1124,15 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Adblocking, use Cloudflare upstream, support DoT"
+    },
+    {
+      "id": "d6280dd1bc5b",
+      "name": "fancyorg.at",
+      "base_url": "https://dns.fancyorg.at/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Block ads"
     },
     {
       "id": "fe9ecc251d37",
@@ -2114,6 +2177,15 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "Block ads, tracking, malware, scam and phising domains. No Logging, dns0x20, No ECS, DNSSEC Validation"
+    },
+    {
+      "id": "e96337c6b950",
+      "name": "TheGreatAzizi All",
+      "base_url": "https://dns.theazizi.ir/dns-query",
+      "flag_nolog": false,
+      "flag_nofilter": false,
+      "flag_dnssec": true,
+      "comment": "Full mixed resolver pool."
     },
     {
       "id": "9ab18b5f623e",
