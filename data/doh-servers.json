@@ -1666,15 +1666,6 @@
       "comment": "Block ads, use Cloudflare upstream with malware filtering"
     },
     {
-      "id": "93a8729c968a",
-      "name": "nashkan.net",
-      "base_url": "https://au-syd-w-f-1.nashkan.net/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "Block ads, use Cloudflare upstream with malware filtering"
-    },
-    {
       "id": "2ae86aea431d",
       "name": "nashkan.net",
       "base_url": "https://gb-lon-w-p-2.nashkan.net/dns-query",
@@ -1696,15 +1687,6 @@
       "id": "d2d225d86586",
       "name": "nashkan.net",
       "base_url": "https://sg-w-p-1.nashkan.net/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "Block ads, use Cloudflare upstream with malware filtering"
-    },
-    {
-      "id": "d133bced0970",
-      "name": "nashkan.net",
-      "base_url": "https://us-chi-w-p-1.nashkan.net/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
@@ -1754,15 +1736,6 @@
       "flag_nofilter": true,
       "flag_dnssec": true,
       "comment": "Dilution Upstreams adguard home - dilution 10 upstreams - load-balancing mode - self-hosted in France - adblock (5 lists) - DNSSEC - no filter - no logging - cache - dns request ~90ms"
-    },
-    {
-      "id": "cc29f21b9400",
-      "name": "NiYaWe",
-      "base_url": "https://doh.niyawe.de/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "Support DoT through dot.niyawe.de"
     },
     {
       "id": "ef392e77d3a8",
