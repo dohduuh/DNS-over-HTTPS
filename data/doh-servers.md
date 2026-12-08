@@ -59,7 +59,7 @@ Default provides ad-blocking at DNS level, while Family protection adds adult si
 No logging, DNSSEC validation.
 DoH URL: https://family.adguard-dns.com/dns-query
 
-sdns://AgMAAAAAAAAADDk0LjE0MC4xNC4xNSCbNPrD425-Kx_uSEenN2Yi1M4shzeMLqLUYEcj3T_2KRZmYW1pbHkuYWRndWFyZC1kbnMuY29tCi9kbnMtcXVlcnk
+sdns://AgMAAAAAAAAADDk0LjE0MC4xNS4xNiCbNPrD425-Kx_uSEenN2Yi1M4shzeMLqLUYEcj3T_2KRZmYW1pbHkuYWRndWFyZC1kbnMuY29tCi9kbnMtcXVlcnk
 
 ## adguard-uncensored-610914c7252b
 
@@ -68,7 +68,7 @@ DNSSEC enabled and TLS 1.3. Also support DoT & DoQ
 No logging, No filtering, DNSSEC validation.
 DoH URL: https://unfiltered.adguard-dns.com/dns-query
 
-sdns://AgcAAAAAAAAADTk0LjE0MC4xNC4xNDEgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikadW5maWx0ZXJlZC5hZGd1YXJkLWRucy5jb20KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADTk0LjE0MC4xNC4xNDAgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikadW5maWx0ZXJlZC5hZGd1YXJkLWRucy5jb20KL2Rucy1xdWVyeQ
 
 ## alidns-f69124aa7682
 
@@ -77,7 +77,7 @@ Also support DoT & DoQ
 DNSSEC validation.
 DoH URL: https://dns.alidns.com/dns-query
 
-sdns://AgEAAAAAAAAACTIyMy42LjYuNiCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMA5kbnMuYWxpZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACTIyMy41LjUuNSCY49XlNq8pWM0vfxT3BO9KJ20l4zzWXy5l9eTycnwTMA5kbnMuYWxpZG5zLmNvbQovZG5zLXF1ZXJ5
 
 ## andrews-arnold-5a7cf20d792e
 
@@ -86,7 +86,7 @@ no logging (see DNS Disclaimer), also support DoT
 No logging, No filtering, DNSSEC validation.
 DoH URL: https://dns.aa.net.uk/dns-query
 
-sdns://AgcAAAAAAAAADTIxNy4xNjkuMjAuMjKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zLmFhLm5ldC51awovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAADTIxNy4xNjkuMjAuMjOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zLmFhLm5ldC51awovZG5zLXF1ZXJ5
 
 ## angry-im-92b63ebac4c9
 
@@ -104,7 +104,7 @@ Block ads, use AdGuard browsing security web service, also support DoT & DoQ
 DNSSEC validation.
 DoH URL: https://dns.anon.no/dns-query
 
-sdns://AgEAAAAAAAAADTE5NS4zNS4xMTMuNzOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLmFub24ubm8KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDY1LjEwOC41NC4xN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuYW5vbi5ubwovZG5zLXF1ZXJ5
 
 ## applewebkit-dev-baa673f6e9a6
 
@@ -140,7 +140,7 @@ Block ads, malware, phishing. support DoT, DoQ & DoH3. Only logs filtered URLs. 
 DNSSEC validation.
 DoH URL: https://nsec.arnor.org/dns-query
 
-sdns://AgEAAAAAAAAADjE3OC4yMDkuNTEuMjQyIEydboY_AxgW5rpxxxCKnA0JnDTBwlr3xNhUQUqdbFC3Dm5zZWMuYXJub3Iub3JnCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE3Ni4xMC4xMjUuNDcgTJ1uhj8DGBbmunHHEIqcDQmcNMHCWvfE2FRBSp1sULcObnNlYy5hcm5vci5vcmcKL2Rucy1xdWVyeQ
 
 ## asteri-moon-d04f8d9e03af
 
@@ -169,6 +169,15 @@ DoH URL: https://bazooki-infra.dev/dns-query
 
 sdns://AgEAAAAAAAAADDEwNC4yMS45My44MCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxFiYXpvb2tpLWluZnJhLmRldgovZG5zLXF1ZXJ5
 
+## beatquantum-e67b9c1ee81f
+
+BeatQuantum.
+No logging, unfiltered, DNSSEC validated, UK. Also support DoH3, DoT & DoQ. Classical, hybrid (X25519MLKEM768) and pure ML-KEM key exchange
+No logging, No filtering, DNSSEC validation.
+DoH URL: https://beatquantum.com/dns-query
+
+sdns://AgcAAAAAAAAADDIwNy4yLjEyMS4zNaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9iZWF0cXVhbnR1bS5jb20KL2Rucy1xdWVyeQ
+
 ## belnet-b5644b851b51
 
 Belnet.
@@ -176,7 +185,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://dns.belnet.be/dns-query
 
-sdns://AgEAAAAAAAAADjE5My4xOTAuMTgyLjUzIJC8jgsqvR1R5mHwRlhw4ZzrZ2yc7afUyCXBQWGOJFtODWRucy5iZWxuZXQuYmUKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE5My4xOTAuMTk4LjE2IJC8jgsqvR1R5mHwRlhw4ZzrZ2yc7afUyCXBQWGOJFtODWRucy5iZWxuZXQuYmUKL2Rucy1xdWVyeQ
 
 ## ben-hocking-40e18c550385
 
@@ -185,7 +194,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://dns.bmwhocking.com/dns-query
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4yMTcuNTYgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MSZG5zLmJtd2hvY2tpbmcuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDEwNC4yMS43NS43NiBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkbnMuYm13aG9ja2luZy5jb20KL2Rucy1xdWVyeQ
 
 ## bezmezhau-a108b00a59bd
 
@@ -248,7 +257,7 @@ Use Cloudflare upstream
 DNSSEC validation.
 DoH URL: https://doh.aaaab3n.moe/dns-query-114514
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xMzEuNjEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MPZG9oLmFhYWFiM24ubW9lES9kbnMtcXVlcnktMTE0NTE0
+sdns://AgEAAAAAAAAADDEwNC4yMS4xMC41MyBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcw9kb2guYWFhYWIzbi5tb2URL2Rucy1xdWVyeS0xMTQ1MTQ
 
 ## caspervk-net-f31ef5753226
 
@@ -266,7 +275,7 @@ Block phishing, malware, porn & gambling, support DoT
 DNSSEC validation.
 DoH URL: https://dns.cert.ee/dns-query
 
-sdns://AgEAAAAAAAAADjE5NS44MC4xMTkuMTAxIJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpC2Rucy5jZXJ0LmVlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE5NS44MC4xMTkuOTkgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikLZG5zLmNlcnQuZWUKL2Rucy1xdWVyeQ
 
 ## chenu-ch-af577a36df97
 
@@ -302,7 +311,7 @@ Supports DNSSEC, DoT, keeps DNS traffic inside Canada. DNS resolution service th
 No filtering, DNSSEC validation.
 DoH URL: https://private.canadianshield.cira.ca/dns-query
 
-sdns://AgUAAAAAAAAADjE0OS4xMTIuMTIyLjEwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHnByaXZhdGUuY2FuYWRpYW5zaGllbGQuY2lyYS5jYQovZG5zLXF1ZXJ5
+sdns://AgUAAAAAAAAADjE0OS4xMTIuMTIxLjEwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHnByaXZhdGUuY2FuYWRpYW5zaGllbGQuY2lyYS5jYQovZG5zLXF1ZXJ5
 
 ## cira-canadian-shield-protected-bdc77da24ca7
 
@@ -320,7 +329,7 @@ Supports DNSSEC, DoT, keeps DNS traffic inside Canada. Includes Protected and Pr
 DNSSEC validation.
 DoH URL: https://family.canadianshield.cira.ca/dns-query
 
-sdns://AgEAAAAAAAAADjE0OS4xMTIuMTIyLjMwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHWZhbWlseS5jYW5hZGlhbnNoaWVsZC5jaXJhLmNhCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjE0OS4xMTIuMTIxLjMwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHWZhbWlseS5jYW5hZGlhbnNoaWVsZC5jaXJhLmNhCi9kbnMtcXVlcnk
 
 ## cisco-umbrella-opendns-89857f00bd24
 
@@ -356,7 +365,7 @@ anycast DoH server with parental control (restricts access to adult content + en
 DNSSEC validation.
 DoH URL: https://doh.cleanbrowsing.org/doh/family-filter/
 
-sdns://AgEAAAAAAAAADjE4NS4yMjguMTY4LjEwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFWRvaC5jbGVhbmJyb3dzaW5nLm9yZxMvZG9oL2ZhbWlseS1maWx0ZXIv
+sdns://AgEAAAAAAAAADzE4NS4yMjguMTY4LjE2OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVkb2guY2xlYW5icm93c2luZy5vcmcTL2RvaC9mYW1pbHktZmlsdGVyLw
 
 ## cleanbrowsing-206067726e83
 
@@ -365,7 +374,7 @@ anycast DoH server with parental control (restricts access to adult content + en
 DNSSEC validation.
 DoH URL: https://doh.cleanbrowsing.org/doh/adult-filter/
 
-sdns://AgEAAAAAAAAADzE4NS4yMjguMTY4LjE2OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVkb2guY2xlYW5icm93c2luZy5vcmcSL2RvaC9hZHVsdC1maWx0ZXIv
+sdns://AgEAAAAAAAAADjE4NS4yMjguMTY4LjEwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFWRvaC5jbGVhbmJyb3dzaW5nLm9yZxIvZG9oL2FkdWx0LWZpbHRlci8
 
 ## cleanbrowsing-fdb1b26222d8
 
@@ -392,7 +401,7 @@ Supports both -04 and -13 content-types, also support DoT
 DNSSEC validation.
 DoH URL: https://cloudflare-dns.com/dns-query
 
-sdns://AgEAAAAAAAAADjEwNC4xNi4yNDkuMjQ5IA6nlK-P6hX4XP7rn7wfZUocsonR6CZ8SCt094BCVQUUEmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjEwNC4xNi4yNDguMjQ5IA6nlK-P6hX4XP7rn7wfZUocsonR6CZ8SCt094BCVQUUEmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
 
 ## cloudflare-7e78fadac684
 
@@ -401,7 +410,7 @@ Supports both -04 and -13 content-types, also support DoT
 DNSSEC validation.
 DoH URL: https://mozilla.cloudflare-dns.com/dns-query
 
-sdns://AgEAAAAAAAAADDE2Mi4xNTkuNjEuNCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcxptb3ppbGxhLmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzE3Mi42NC40MS40IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zGm1vemlsbGEuY2xvdWRmbGFyZS1kbnMuY29tCi9kbnMtcXVlcnk
 
 ## cloudflare-5cf6e60d73e7
 
@@ -653,7 +662,7 @@ Runs on Knot Resolver (doh2), supports DNSSEC, provided by .cz TLD operator, sup
 DNSSEC validation.
 DoH URL: https://odvr.nic.cz/dns-query
 
-sdns://AgEAAAAAAAAACzE5My4xNy40Ny4xoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC29kdnIubmljLmN6Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDE4NS40My4xMzUuMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtvZHZyLm5pYy5jegovZG5zLXF1ZXJ5
 
 ## datenquark-de-362274cc28d3
 
@@ -671,7 +680,7 @@ Support DoT
 DNSSEC validation.
 DoH URL: https://dns.dev-umbrellagov.com/dns-query
 
-sdns://AgEAAAAAAAAADTE4LjI1NC45Ni4xNjcgHP-JjNavbigx81o3DRquVmqh3cpZEVDUa9bmskWQaXYXZG5zLmRldi11bWJyZWxsYWdvdi5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDE4LjI1Mi4xNTYuMSAc_4mM1q9uKDHzWjcNGq5WaqHdylkRUNRr1uayRZBpdhdkbnMuZGV2LXVtYnJlbGxhZ292LmNvbQovZG5zLXF1ZXJ5
 
 ## digitale-gesellschaft-0b65bff71ab6
 
@@ -680,7 +689,7 @@ No query/IP logging, no filtering, QNAME minimization, TLS 1.3, DNSSEC, DoT; htt
 No logging, No filtering, DNSSEC validation.
 DoH URL: https://dns.digitale-gesellschaft.ch/dns-query
 
-sdns://AgcAAAAAAAAADTE4NS45NS4yMTguNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4cZG5zLmRpZ2l0YWxlLWdlc2VsbHNjaGFmdC5jaAovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAADTE4NS45NS4yMTguNDKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4cZG5zLmRpZ2l0YWxlLWdlc2VsbHNjaGFmdC5jaAovZG5zLXF1ZXJ5
 
 ## disconnect-app-0b71500eade7
 
@@ -689,7 +698,7 @@ Use Cloudflare upstream
 DNSSEC validation.
 DoH URL: https://doh.disconnect.app/dns-query
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNDAuMTcxIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEmRvaC5kaXNjb25uZWN0LmFwcAovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDEwNC4yMS42NS41MiBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkb2guZGlzY29ubmVjdC5hcHAKL2Rucy1xdWVyeQ
 
 ## dns-digitalsize-net-0d1ef362db98
 
@@ -716,7 +725,7 @@ DNSSEC & QNAME minimization enabled, no logging, also support DoT
 No logging, DNSSEC validation.
 DoH URL: https://doh.dns.sb/dns-query
 
-sdns://AgMAAAAAAAAADjEwNC4xMjguNjIuMTczIGpQYrDReNVW8WOxOxsPGUNdAliCkcx1WJ3-5usRyNXDCmRvaC5kbnMuc2IKL2Rucy1xdWVyeQ
+sdns://AgMAAAAAAAAACzE4NS42NC43OS41IGpQYrDReNVW8WOxOxsPGUNdAliCkcx1WJ3-5usRyNXDCmRvaC5kbnMuc2IKL2Rucy1xdWVyeQ
 
 ## dns4all-33513ddcb094
 
@@ -734,7 +743,7 @@ Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated
 DNSSEC validation.
 DoH URL: https://protective.joindns4.eu/dns-query
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIwMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZwcm90ZWN0aXZlLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACjg2LjU0LjExLjGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WcHJvdGVjdGl2ZS5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
 
 ## dns4eu-494c0b2066e8
 
@@ -743,7 +752,7 @@ Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated
 DNSSEC validation.
 DoH URL: https://child.joindns4.eu/dns-query
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIxMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFjaGlsZC5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzg2LjU0LjExLjEyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWNoaWxkLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
 
 ## dns4eu-7d31d4bb108a
 
@@ -752,7 +761,7 @@ Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated
 DNSSEC validation.
 DoH URL: https://noads.joindns4.eu/dns-query
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIxM6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFub2Fkcy5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzg2LjU0LjExLjEzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEW5vYWRzLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
 
 ## dns4eu-269ce33ac037
 
@@ -761,7 +770,7 @@ Co-funded by EU, run by consortium of companies in EU, anonymized and aggregated
 DNSSEC validation.
 DoH URL: https://child-noads.joindns4.eu/dns-query
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIxMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhdjaGlsZC1ub2Fkcy5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzg2LjU0LjExLjExoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuF2NoaWxkLW5vYWRzLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
 
 ## dns4eu-unfiltered-09f464ff06e3
 
@@ -887,7 +896,7 @@ No logging. Support DNSSEC. Hosted in Germany, support DoT & DoQ
 No logging, DNSSEC validation.
 DoH URL: https://clean.dnsforge.de/dns-query
 
-sdns://AgMAAAAAAAAACzQ5LjEyLjIyMy4yoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWNsZWFuLmRuc2ZvcmdlLmRlCi9kbnMtcXVlcnk
+sdns://AgMAAAAAAAAADDQ5LjEyLjQzLjIwOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFjbGVhbi5kbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
 
 ## dnsforge-de-15ad4bccdb2b
 
@@ -896,7 +905,7 @@ No logging. Support DNSSEC. Hosted in Germany, support DoT & DoQ
 No logging, DNSSEC validation.
 DoH URL: https://hard.dnsforge.de/dns-query
 
-sdns://AgMAAAAAAAAADTQ5LjEyLjIyMi4yMTOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QaGFyZC5kbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAADjg4LjE5OC4xMjIuMTU0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGhhcmQuZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
 
 ## dnshome-de-a90ba34205b4
 
@@ -923,7 +932,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://japan.dnsovertor.cc/dns-query
 
-sdns://AgEAAAAAAAAADDEwNC4yMS4zLjIyMSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxNqYXBhbi5kbnNvdmVydG9yLmNjCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTMuMTU4IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE2phcGFuLmRuc292ZXJ0b3IuY2MKL2Rucy1xdWVyeQ
 
 ## dns-over-tor-df94fc57a54d
 
@@ -941,7 +950,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://seoul.dnsovertor.cc/dns-query
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTMuMTU4IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE3Nlb3VsLmRuc292ZXJ0b3IuY2MKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDEwNC4yMS4zLjIyMSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxNzZW91bC5kbnNvdmVydG9yLmNjCi9kbnMtcXVlcnk
 
 ## dnsdoh-b2a9f2308d48
 
@@ -959,7 +968,7 @@ Operated by Tencent Cloud, support DoT
 DNSSEC validation.
 DoH URL: https://dns.pub/dns-query
 
-sdns://AgEAAAAAAAAACjEuMTIuMTIuMTIg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8HZG5zLnB1YgovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDEyMC41My41My41MyDvRfYTApyfg7A_gOTXsHdlIMIcNS6G18pfZiPnoWACvwdkbnMucHViCi9kbnMtcXVlcnk
 
 ## doh-beauty-67009c9dac4f
 
@@ -995,7 +1004,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://doh.haus/dns-query
 
-sdns://AgEAAAAAAAAADDEwNC4yMS45NS4zOSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcwhkb2guaGF1cwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNDIuMTk2IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCGRvaC5oYXVzCi9kbnMtcXVlcnk
 
 ## doh-lv-9136f7ef871b
 
@@ -1013,7 +1022,7 @@ Block porn & gambling, support DoT
 DNSSEC validation.
 DoH URL: https://doh.domreg.lt/dns-query
 
-sdns://AgEAAAAAAAAADDkxLjIwNy4xNTUuMSCQvI4LKr0dUeZh8EZYcOGc62dsnO2n1MglwUFhjiRbTg1kb2guZG9tcmVnLmx0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDkxLjIwNy4xNTQuMSCQvI4LKr0dUeZh8EZYcOGc62dsnO2n1MglwUFhjiRbTg1kb2guZG9tcmVnLmx0Ci9kbnMtcXVlcnk
 
 ## dremaxx-bbec782ba7eb
 
@@ -1031,7 +1040,7 @@ Adult content blocking
 DNSSEC validation.
 DoH URL: https://family.dns.dremaxx.com/dns-query
 
-sdns://AgEAAAAAAAAADjE4NS4xMjEuMTY5LjQ1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmZhbWlseS5kbnMuZHJlbWF4eC5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAACjYyLjMuNTAuNDKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WZmFtaWx5LmRucy5kcmVtYXh4LmNvbQovZG5zLXF1ZXJ5
 
 ## dshubham-xyz-fd9b8cfb72eb
 
@@ -1058,7 +1067,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://xn--durhre-yxa.de/dns-query
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTIuMTAyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEXhuLS1kdXJocmUteXhhLmRlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDEwNC4yMS4xLjIyNaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhF4bi0tZHVyaHJlLXl4YS5kZQovZG5zLXF1ZXJ5
 
 ## d94-xyz-d9a1f57e7007
 
@@ -1077,6 +1086,15 @@ DNSSEC validation.
 DoH URL: https://dns.easyhns.com/dns-query
 
 sdns://AgEAAAAAAAAACTUxLjI0LjcuMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9kbnMuZWFzeWhucy5jb20KL2Rucy1xdWVyeQ
+
+## ekinao-fba97ca2f058
+
+Ekinao.
+No logging, DNSSEC, no filter
+No logging, No filtering, DNSSEC validation.
+DoH URL: https://dns.ekinao.com/dns-query
+
+sdns://AgcAAAAAAAAADTE2NC43MC4xMTQuNTGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmVraW5hby5jb20KL2Rucy1xdWVyeQ
 
 ## elemental-software-20b8540514c0
 
@@ -1177,6 +1195,15 @@ DoH URL: https://dns.floriantinney.de/dns-query
 
 sdns://AgEAAAAAAAAADTE5NC45Ny4xNTcuMjKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4UZG5zLmZsb3JpYW50aW5uZXkuZGUKL2Rucy1xdWVyeQ
 
+## foundation-for-applied-privacy-80eb354a4144
+
+Foundation for Applied Privacy.
+No query/IP logging, no filtering, QNAME minimization, no EDNS client subnet, TLS 1.3, DNSSEC, RFC7706, RFC8198, DoT
+No logging, No filtering, DNSSEC validation.
+DoH URL: https://doh.applied-privacy.net/query
+
+sdns://AgcAAAAAAAAADTE0Ni4yNTUuNTYuOTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4XZG9oLmFwcGxpZWQtcHJpdmFjeS5uZXQGL3F1ZXJ5
+
 ## furrix-vix-1d5c3e25613a
 
 FurrIX vIX.
@@ -1184,7 +1211,7 @@ OpenNIC compatible with support for DoT and DoH. Small community project providi
 DNSSEC validation.
 DoH URL: https://dns.furrix.zone/dns-query
 
-sdns://AgEAAAAAAAAADjIwNC4xMi4yMzcuMTk3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5mdXJyaXguem9uZQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADzE3My4yMDguMjEyLjIwNaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9kbnMuZnVycml4LnpvbmUKL2Rucy1xdWVyeQ
 
 ## futadns-757159b2df59
 
@@ -1193,7 +1220,7 @@ Block ads, support DoT through dot.futa.gg
 DNSSEC validation.
 DoH URL: https://doh.futa.gg/dns-query
 
-sdns://AgEAAAAAAAAADTEwNC4xOC4yMS4xMzUgalBisNF41VbxY7E7Gw8ZQ10CWIKRzHVYnf7m6xHI1cMLZG9oLmZ1dGEuZ2cKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTEwNC4xOC4yMC4xMzUgalBisNF41VbxY7E7Gw8ZQ10CWIKRzHVYnf7m6xHI1cMLZG9oLmZ1dGEuZ2cKL2Rucy1xdWVyeQ
 
 ## gamban-d34b565c6ec3
 
@@ -1202,7 +1229,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://dns.gamban.com/dns-query
 
-sdns://AgEAAAAAAAAADDEwNC4xOC45LjE5M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZ2FtYmFuLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDEwNC4xOC44LjE5M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZ2FtYmFuLmNvbQovZG5zLXF1ZXJ5
 
 ## google-b8f334f0e0a1
 
@@ -1247,7 +1274,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://secure.hafnova.com/dns-query
 
-sdns://AgEAAAAAAAAACzUuMTM1Ljk2LjM1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnNlY3VyZS5oYWZub3ZhLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzUuMTM1Ljk2LjM2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnNlY3VyZS5oYWZub3ZhLmNvbQovZG5zLXF1ZXJ5
 
 ## hagezi-dns-5f57486c85b7
 
@@ -1301,7 +1328,7 @@ Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk,
 No logging, DNSSEC validation.
 DoH URL: https://dns.hostux.net/ads
 
-sdns://AgMAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQEL2Fkcw
+sdns://AgMAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0BC9hZHM
 
 ## hostuxdns-c3fe9ca6b11d
 
@@ -1310,7 +1337,7 @@ Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk,
 No logging, DNSSEC validation.
 DoH URL: https://dns.hostux.net/family
 
-sdns://AgMAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9mYW1pbHk
+sdns://AgMAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
 
 ## hostuxdns-6fa63776a945
 
@@ -1319,7 +1346,7 @@ Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk,
 No logging, DNSSEC validation.
 DoH URL: https://dns.hostux.net/strict
 
-sdns://AgMAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+sdns://AgMAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9zdHJpY3Q
 
 ## hostuxdns-standard-cc29932bfc5c
 
@@ -1328,7 +1355,7 @@ Run by Hostux. DNSSEC, no EDNS Client-Subnet, DNS queries never written to disk,
 No logging, No filtering, DNSSEC validation.
 DoH URL: https://dns.hostux.net/dns-query
 
-sdns://AgcAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQKL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0Ci9kbnMtcXVlcnk
 
 ## huque-1e2e80d0a4d2
 
@@ -1400,7 +1427,7 @@ DNSSEC-validating, support DoT & DoQ
 DNSSEC validation.
 DoH URL: https://dns.kescher.at/dns-query
 
-sdns://AgEAAAAAAAAACzg5LjU4LjE4Ljg1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5rZXNjaGVyLmF0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjQ1LjEyOS4xODEuMTY0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5rZXNjaGVyLmF0Ci9kbnMtcXVlcnk
 
 ## koala-8100f02880aa
 
@@ -1418,7 +1445,7 @@ Block ads
 DNSSEC validation.
 DoH URL: https://dns.kosan.moe/dns-query
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xODQuNzYgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLmtvc2FuLm1vZQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTEwNC4yMS40My4xODggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLmtvc2FuLm1vZQovZG5zLXF1ZXJ5
 
 ## krctech-dev-f774c640657e
 
@@ -1454,7 +1481,7 @@ Support DoT
 DNSSEC validation.
 DoH URL: https://dns.liberador.net
 
-sdns://AgEAAAAAAAAADTQ1LjYzLjEwNS4yMzagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG5zLmxpYmVyYWRvci5uZXQBLw
+sdns://AgEAAAAAAAAADTUxLjkxLjE5Mi4yNTGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG5zLmxpYmVyYWRvci5uZXQBLw
 
 ## libredns-8f722cba5fed
 
@@ -1481,7 +1508,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://loadlow.me/dns-query
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xODguMjQ0IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCmxvYWRsb3cubWUKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDEwNC4yMS42NS41OCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcwpsb2FkbG93Lm1lCi9kbnMtcXVlcnk
 
 ## lobbygod-3f021d01938f
 
@@ -1490,7 +1517,7 @@ Support DoT
 DNSSEC validation.
 DoH URL: https://dns.lobbygod.com/dns-query
 
-sdns://AgEAAAAAAAAADDMuMzMuMjQyLjE5OaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMubG9iYnlnb2QuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE1LjE5Ny4yMzguNjCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG5zLmxvYmJ5Z29kLmNvbQovZG5zLXF1ZXJ5
 
 ## luma-medien-ad1c3e84a317
 
@@ -1544,7 +1571,16 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://dns.mayx.eu.org/dns-query
 
-sdns://AgEAAAAAAAAADTEwNC4yMS42MS4yNTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLm1heXguZXUub3JnCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjE3Mi42Ny4yMTcuMTE5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5tYXl4LmV1Lm9yZwovZG5zLXF1ZXJ5
+
+## meddy94-de-578793ec9a1f
+
+meddy94.de.
+Adblocking, support DoT
+DNSSEC validation.
+DoH URL: https://adguard.meddy94.de/dns-query
+
+sdns://AgEAAAAAAAAADTEzMC42MS4yNC4xNjCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SYWRndWFyZC5tZWRkeTk0LmRlCi9kbnMtcXVlcnk
 
 ## mmmalia-com-18657e083aa3
 
@@ -1627,15 +1663,6 @@ DoH URL: https://ae-fuj-w-p-3.nashkan.net/dns-query
 
 sdns://AgEAAAAAAAAADDk1LjE3NC42OC43M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhhhZS1mdWotdy1wLTMubmFzaGthbi5uZXQKL2Rucy1xdWVyeQ
 
-## nashkan-net-93a8729c968a
-
-nashkan.net.
-Block ads, use Cloudflare upstream with malware filtering
-DNSSEC validation.
-DoH URL: https://au-syd-w-f-1.nashkan.net/dns-query
-
-sdns://AgEAAAAAAAAADDEwMy43My42NS4zM6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhhhdS1zeWQtdy1mLTEubmFzaGthbi5uZXQKL2Rucy1xdWVyeQ
-
 ## nashkan-net-2ae86aea431d
 
 nashkan.net.
@@ -1663,15 +1690,6 @@ DoH URL: https://sg-w-p-1.nashkan.net/dns-query
 
 sdns://AgEAAAAAAAAADjEwNC4yMzQuMTY3LjY2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFHNnLXctcC0xLm5hc2hrYW4ubmV0Ci9kbnMtcXVlcnk
 
-## nashkan-net-d133bced0970
-
-nashkan.net.
-Block ads, use Cloudflare upstream with malware filtering
-DNSSEC validation.
-DoH URL: https://us-chi-w-p-1.nashkan.net/dns-query
-
-sdns://AgEAAAAAAAAADTEzNC4xOTUuODguMTOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4YdXMtY2hpLXctcC0xLm5hc2hrYW4ubmV0Ci9kbnMtcXVlcnk
-
 ## nashkan-net-4896cd10cfe5
 
 nashkan.net.
@@ -1688,7 +1706,7 @@ Block ads, use Cloudflare upstream, support DoT
 DNSSEC validation.
 DoH URL: https://dns.neeb.it/dns-query
 
-sdns://AgEAAAAAAAAADTM3LjIyMS4xOTQuOTWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLm5lZWIuaXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE4NS4xNTYuMjA1LjIwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC2Rucy5uZWViLml0Ci9kbnMtcXVlcnk
 
 ## nextdns-b560bbaafa10
 
@@ -1697,7 +1715,7 @@ The first cloud-based private DNS service that gives you full control over what 
 No filtering, DNSSEC validation.
 DoH URL: https://dns.nextdns.io
 
-sdns://AgUAAAAAAAAADjE0OS4yNDguMzYuMjM0IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpDmRucy5uZXh0ZG5zLmlvAS8
+sdns://AgUAAAAAAAAADjEwNC4yMzguMTgxLjI4IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpDmRucy5uZXh0ZG5zLmlvAS8
 
 ## nick-slowinski-841f72a97af5
 
@@ -1787,7 +1805,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://dns.paulo.nom.za/dns-query
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xNTcuNTQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MQZG5zLnBhdWxvLm5vbS56YQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDEwNC4yMS43My4zMCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxBkbnMucGF1bG8ubm9tLnphCi9kbnMtcXVlcnk
 
 ## pavol-decky-17f62bf00d4a
 
@@ -1859,7 +1877,7 @@ dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/b
 DNSSEC validation.
 DoH URL: https://dns9.quad9.net/dns-query
 
-sdns://AgEAAAAAAAAADTE0OS4xMTIuMTEyLjkgsBkgdEu7dsmrBT4B4Ht-BQ5HPSD3n3vqQ1-v5DydJC8OZG5zOS5xdWFkOS5uZXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAABzkuOS45LjkgsBkgdEu7dsmrBT4B4Ht-BQ5HPSD3n3vqQ1-v5DydJC8OZG5zOS5xdWFkOS5uZXQKL2Rucy1xdWVyeQ
 
 ## quad9-1710c13b6199
 
@@ -1868,7 +1886,7 @@ dns9.quad9.net is another alias for dns.quad9.net, see: https://quad9.net/news/b
 DNSSEC validation.
 DoH URL: https://dns11.quad9.net/dns-query
 
-sdns://AgEAAAAAAAAADjE0OS4xMTIuMTEyLjExILAZIHRLu3bJqwU-AeB7fgUORz0g95976kNfr-Q8nSQvD2RuczExLnF1YWQ5Lm5ldAovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACDkuOS45LjExILAZIHRLu3bJqwU-AeB7fgUORz0g95976kNfr-Q8nSQvD2RuczExLnF1YWQ5Lm5ldAovZG5zLXF1ZXJ5
 
 ## quad9-c75d6a2e8364
 
@@ -1931,7 +1949,7 @@ No additional information provided.
 DNSSEC validation.
 DoH URL: https://regiopolis.cloud/dns-query
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xNzIuMTIgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MQcmVnaW9wb2xpcy5jbG91ZAovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTEwNC4yMS42My4yMTcgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MQcmVnaW9wb2xpcy5jbG91ZAovZG5zLXF1ZXJ5
 
 ## restena-92441a45de3f
 
@@ -1958,7 +1976,7 @@ An open-source stub resolver running in 200+ locations world-wide on Cloudfare's
 DNSSEC validation.
 DoH URL: https://sky.rethinkdns.com/dns-query
 
-sdns://AgEAAAAAAAAADDEwNC4yNi4xNS4zMCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJza3kucmV0aGlua2Rucy5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTE3Mi42Ny43MC4yNTQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MSc2t5LnJldGhpbmtkbnMuY29tCi9kbnMtcXVlcnk
 
 ## rethinkdns-25e8ab303e71
 
@@ -2102,7 +2120,7 @@ Support DoT
 DNSSEC validation.
 DoH URL: https://dns.telekom.de/dns-query
 
-sdns://AgEAAAAAAAAACzIxNy4wLjQzLjUwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy50ZWxla29tLmRlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACjIxNy4wLjQzLjKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLnRlbGVrb20uZGUKL2Rucy1xdWVyeQ
 
 ## tipsycoffee-3d010a55edba
 
@@ -2138,7 +2156,7 @@ Full mixed resolver pool.
 DNSSEC validation.
 DoH URL: https://dns.theazizi.ir/dns-query
 
-sdns://AgEAAAAAAAAADTEwNC4yMS42OC4yNTAgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MPZG5zLnRoZWF6aXppLmlyCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjE3Mi42Ny4yMDAuMTM0IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zD2Rucy50aGVheml6aS5pcgovZG5zLXF1ZXJ5
 
 ## uncensoreddns-9ab18b5f623e
 
@@ -2192,7 +2210,7 @@ All variants benefit from anycast network, per-request pacing, and some more opt
 DNSSEC validation.
 DoH URL: https://v.recipes/dns-ecs
 
-sdns://AgEAAAAAAAAACzEwNC4yNi41LjY3IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCXYucmVjaXBlcwgvZG5zLWVjcw
+sdns://AgEAAAAAAAAACzEwNC4yNi40LjY3IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCXYucmVjaXBlcwgvZG5zLWVjcw
 
 ## v-recipes-unfiltered-b3193003da7e
 
