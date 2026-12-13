@@ -494,7 +494,6 @@ def render_markdown(servers: list[dict]) -> str:
             f"{name}.",
             comment,
             f"{property_text}.",
-            f"DoH URL: {server.get('base_url', '')}",
             "",
         ])
         lines.append(stamp)
