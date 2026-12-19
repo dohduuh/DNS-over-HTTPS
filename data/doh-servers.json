@@ -4331,7 +4331,7 @@
     },
     {
       "id": "abb2f0ed67d6",
-      "name": "ffmuc.net",
+      "name": "Freie Netze München e.V.",
       "base_url": "https://doh.ffmuc.net/dns-query",
       "flag_nolog": true,
       "flag_nofilter": true,
@@ -5924,7 +5924,7 @@
     },
     {
       "id": "cdc4efd95a93",
-      "name": "kekew.info",
+      "name": "Keke OpenNIC",
       "base_url": "https://doh.kekew.info/dns-query",
       "flag_nolog": false,
       "flag_nofilter": false,
