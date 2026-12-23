@@ -8218,15 +8218,6 @@
       "comment": ""
     },
     {
-      "id": "58c5522553b3",
-      "name": "practically unhackable",
-      "base_url": "https://dns.practicallyunhackable.com/dns-query",
-      "flag_nolog": false,
-      "flag_nofilter": false,
-      "flag_dnssec": true,
-      "comment": "also support dot"
-    },
-    {
       "id": "bcc2c63404fa",
       "name": "prajwolbikramadhikari.com.np",
       "base_url": "https://dns.prajwolbikramadhikari.com.np/dns-query",
