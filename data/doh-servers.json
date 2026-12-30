@@ -7372,13 +7372,13 @@
       "comment": "block ads"
     },
     {
-      "id": "204bf9cc81f5",
+      "id": "2d1f79c02b95",
       "name": "nicolas dorriere",
-      "base_url": "https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query",
+      "base_url": "https://dns.nicolas-dorriere.fr/dns-query",
       "flag_nolog": true,
-      "flag_nofilter": true,
+      "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "dilution upstreams adguard home - dilution 10 upstreams - load-balancing mode - self-hosted in france - adblock (5 lists) - dnssec - no filter - no logging - cache - dns request ~90ms"
+      "comment": "dilution upstreams each request goes to one of 7 european resolvers, so none of them sees all the traffic. no google, no cloudflare. blocks ads, trackers and malware. no query logs, dnssec, no edns client-subnet. adguard home, self-hosted in france"
     },
     {
       "id": "f6983a5949de",
