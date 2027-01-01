@@ -10,7 +10,7 @@ This repository host files generated from [DNS-over-HTTPS wiki](https://github.c
 
 - `id`: hash value of base_url
 - `name`: DOH server name
-- `flag_*`: boolean
+- `flag_*`,`active`: boolean
 - `comment`: comment
 
 ```
@@ -21,7 +21,8 @@ Example {
       "flag_nolog": false,
       "flag_nofilter": false,
       "flag_dnssec": true,
-      "comment": "Adblocking, aggregated statistics kept for 30 days. Also support DoT"
+      "comment": "Adblocking, aggregated statistics kept for 30 days. Also support DoT",
+      "active": true
     },
 ```
 
