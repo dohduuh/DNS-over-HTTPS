@@ -30,7 +30,7 @@ sdns://AgEAAAAAAAAADzEwNC4yMzYuMTE2LjE0OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS42OC4yMDQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MOYWRnLjA0MTMxMi54eXoKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xOTguMTE2IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zDmFkZy4wNDEzMTIueHl6Ci9kbnMtcXVlcnk
 
 ## 075555-xyz-36c19e3ef30e
 
@@ -134,7 +134,7 @@ sdns://AgEAAAAAAAAADDIuMjYuMTM4LjE5MqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1Od
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE1MS4xMDEuMjMuNTIg21IhPxlt4d7ePZLYR89zzsQAJUDyMjH3FvssqxCl-RsOZG5zLjMyMDg4OC54eXoKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE5OS4yMzIuMTU1LjUyINtSIT8ZbeHe3j2S2EfPc87EACVA8jIx9xb7LKsQpfkbDmRucy4zMjA4ODgueHl6Ci9kbnMtcXVlcnk
 
 ## 330k-biz-aaba586e0148
 
@@ -150,7 +150,7 @@ sdns://AgEAAAAAAAAADzEzMi4xNDUuMTEzLjIzN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS43OS4yNDEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MOZG5zLjMzMTM3Ni54eXoKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDE3Mi42Ny4xNzIuNSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcw5kbnMuMzMxMzc2Lnh5egovZG5zLXF1ZXJ5
 
 ## 3456-kr-8dc36baf4d48
 
@@ -198,7 +198,7 @@ sdns://AgEAAAAAAAAADDEwNC4yMS44MS4yMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1Od
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzQ2LjQuOTQuMjQ5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCmRucy4zd3YuZGUKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTkyLjIwNS4yMS4xNzigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4KZG5zLjN3di5kZQovZG5zLXF1ZXJ5
 
 ## 42l-fr-aa2c35695ff2
 
@@ -224,22 +224,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEwNy4xNzIuODMuMjE3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDGFkaC41MXN0LnRvcAovZG5zLXF1ZXJ5
 
-## 5201344-xyz-7ff236a79d9f
-
-5201344.xyz.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE1Mi42OS4xOTcuNjUgWVj42xl4zKln8jH52BCNOfF5NqyPZlRVR76jzuMfKV8Nbi41MjAxMzQ0Lnh5egovZG5zLXF1ZXJ5
-
-## 546413-xyz-21ca468bc5d2
-
-546413.xyz.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS40OS4zOSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxNhZGd1YXJkMi41NDY0MTMueHl6Ci9kbnMtcXVlcnk
-
 ## 652476-xyz-2a8bd09ebc20
 
 652476.xyz.
@@ -254,7 +238,7 @@ sdns://AgEAAAAAAAAADjk0LjE4My4xODQuMTc1IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzcyLjU2LjI5Ljc5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC2Ftcy43MHg0LnJ1Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDIwMS41MS4yNy43N6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgthbXMuNzB4NC5ydQovZG5zLXF1ZXJ5
 
 ## 70x4-ru-5f65f3dd2722
 
@@ -262,7 +246,7 @@ sdns://AgEAAAAAAAAACzcyLjU2LjI5Ljc5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50o
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDIwMS41MS4yNy41NaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuNzB4NC5ydQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDIwMS41MS4yNy43N6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuNzB4NC5ydQovZG5zLXF1ZXJ5
 
 ## 78e281a9-ru-e503b379f937
 
@@ -271,14 +255,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDg1LjE5Mi4zMS40OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgs3OGUyODFhOS5ydQovZG5zLXF1ZXJ5
-
-## 7sec-com-br-12c0de79c93b
-
-7sec.com.br.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xNjAuNDIgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MPZG5zLjdzZWMuY29tLmJyCi9kbnMtcXVlcnk
 
 ## 7vpn-com-4bd34c99e44e
 
@@ -368,14 +344,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEzLjExNC4xOTguMTg0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy45ODU5MDAueHl6Ci9kbnMtcXVlcnk
 
-## a1i3nx-dev-991de4ed0c10
-
-a1i3nx.dev.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACzgyLjc5LjE5LjM0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCmExaTNueC5kZXYKL2Rucy1xdWVyeQ
-
 ## a47-me-82f51eefeae4
 
 a47.me.
@@ -399,14 +367,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE0Mi45My42Mi4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4YZG5zLmFhcm9ucGxheXpnYW1pbmcuY29tCi9kbnMtcXVlcnk
-
-## abcvoltarioltd-com-cf0700e1ea33
-
-abcvoltarioltd.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE1Ny4yMzAuMTIuMjE1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGWFndWFyZC5hYmN2b2x0YXJpb2x0ZC5jb20KL2Rucy1xdWVyeQ
 
 ## abd-ong-81efe66cd116
 
@@ -446,7 +406,7 @@ abpvn.org.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE5My4xMjIuMTAxLjE0M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLglhYnB2bi5vcmcKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTE0OS4yOC4xNDguNjGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4JYWJwdm4ub3JnCi9kbnMtcXVlcnk
 
 ## absolight-net-1336d43bcf05
 
@@ -568,14 +528,6 @@ No logging, No filtering, DNSSEC validation.
 
 sdns://AgcAAAAAAAAADTk0LjE0MC4xNC4xNDEgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikadW5maWx0ZXJlZC5hZGd1YXJkLWRucy5jb20KL2Rucy1xdWVyeQ
 
-## adguardaaron-com-30f7a2ee840b
-
-adguardaaron.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xODguMTY5IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEGFkZ3VhcmRhYXJvbi5jb20KL2Rucy1xdWVyeQ
-
 ## adnull-com-d51d2c6531a0
 
 adnull.com.
@@ -670,7 +622,7 @@ alidns.
 also support dot & doq
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACTIyMy41LjUuNSCtoJlZGfzb5ZKmnioYWldBkbO3es4aFmsYVDlpW5wltg5kbnMuYWxpZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACTIyMy42LjYuNiCtoJlZGfzb5ZKmnioYWldBkbO3es4aFmsYVDlpW5wltg5kbnMuYWxpZG5zLmNvbQovZG5zLXF1ZXJ5
 
 ## alleesph-online-0df60cdf2d6d
 
@@ -679,14 +631,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEzMy4xNjcuMjEyLjIxoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2FsbGVlc3BoLm9ubGluZQovZG5zLXF1ZXJ5
-
-## almanasports-com-ffb775a6f9ad
-
-almanasports.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xODkuMjAzIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zGGFkZ3VhcmQuYWxtYW5hc3BvcnRzLmNvbQovZG5zLXF1ZXJ5
 
 ## almir1904-eu-06620401355b
 
@@ -703,14 +647,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDYyLjEwOS41LjEyOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5saW5rLmFsdGFwby5ydQovZG5zLXF1ZXJ5
-
-## altgr-xyz-ecc90f850d0c
-
-altgr.xyz.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNzUuMTI2IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEWFkZ3VhcmQuYWx0Z3IueHl6Ci9kbnMtcXVlcnk
 
 ## alu-dog-0c3ebe473a8c
 
@@ -790,7 +726,7 @@ andreykiv.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS4xNS4xNDEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MRZG5zLmFuZHJleWtpdi5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjIuMTk3IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEWRucy5hbmRyZXlraXYuY29tCi9kbnMtcXVlcnk
 
 ## angry-im-92b63ebac4c9
 
@@ -798,7 +734,7 @@ angry.im.
 block ads, use cloudflare upstream, opennic
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS40MS4xOTQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MMZG9oLmFuZ3J5LmltCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjYuMjEyIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zDGRvaC5hbmdyeS5pbQovZG5zLXF1ZXJ5
 
 ## angry-pp-ua-1c176ea87be3
 
@@ -830,7 +766,7 @@ anon.no.
 block ads, use adguard browsing security web service, also support dot & doq
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE4NS4yMzEuMTAwLjEwOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuYW5vbi5ubwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDY1LjEwOC41NC4xN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuYW5vbi5ubwovZG5zLXF1ZXJ5
 
 ## antrekot-name-9889762af947
 
@@ -863,22 +799,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADzEwMy4xODEuMTQzLjExMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFkLmFwZW1sZWdpdC5teS5pZAovZG5zLXF1ZXJ5
-
-## apexhost-net-0010b5ad6585
-
-apexhost.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwMy4xNDQuOTkuNKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZhZGd1YXJkMDEuYXBleGhvc3QubmV0Ci9kbnMtcXVlcnk
-
-## apigw-online-a86489fc1605
-
-apigw.online.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjEwMy4zMS4yNTAuMTc4oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmRucy1zZWhhdC5hcGlndy5vbmxpbmUKL2Rucy1xdWVyeQ
 
 ## apple-com-a9d7475fb6a6
 
@@ -918,7 +838,7 @@ arashi.net.eu.org.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDY2LjMzLjYwLjEyOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFhcmFzaGkubmV0LmV1Lm9yZwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDY2LjMzLjYwLjEzMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFhcmFzaGkubmV0LmV1Lm9yZwovZG5zLXF1ZXJ5
 
 ## archuser-org-c4bd38de8d7b
 
@@ -966,7 +886,7 @@ arnor.org.
 block ads, malware, phishing. support dot, doq & doh3. only logs filtered urls. redirects some urls for privacy. dnssec is enforced. (see dns disclaimer)
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE3Ni4xMC4xMjUuNDcgTJ1uhj8DGBbmunHHEIqcDQmcNMHCWvfE2FRBSp1sULcObnNlYy5hcm5vci5vcmcKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjEwOC42MS4yMDguMTM5IEydboY_AxgW5rpxxxCKnA0JnDTBwlr3xNhUQUqdbFC3Dm5zZWMuYXJub3Iub3JnCi9kbnMtcXVlcnk
 
 ## artikel10-org-6e3d63777c68
 
@@ -990,7 +910,7 @@ as212683.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDg3LjgyLjIyNS4yMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMuYXMyMTI2ODMubmV0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDg3LjgyLjIyNS4yMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMuYXMyMTI2ODMubmV0Ci9kbnMtcXVlcnk
 
 ## asli-id-de396faec25c
 
@@ -1080,22 +1000,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzgzLjM4LjM5LjU0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2hvbWUuYXphZ3JhLmRldgovZG5zLXF1ZXJ5
 
-## azatmutq-com-757efb17290a
-
-azatmutq.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTk0LjEwMy45NC4xODagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WdmRzbi1ubC0yLmF6YXRtdXRxLmNvbQovZG5zLXF1ZXJ5
-
-## azfar-my-d00922643036
-
-azfar.my.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS4yLjExNyBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcwxkbnMuYXpmYXIubXkKL2Rucy1xdWVyeQ
-
 ## azure-com-3d3f954e083e
 
 azure.com.
@@ -1110,15 +1014,7 @@ b-cdn.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjIxMi4xMDIuNDYuMTE4IC65-DQ03BYzaxwrbQS7SZpzj7cixS3Up4xeqeI_NSR4DmRvaDEuYi1jZG4ubmV0Ci9kbnMtcXVlcnk
-
-## b-cdn-net-640924d12945
-
-b-cdn.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjc5LjEyNy4yMjEuMTQ2IC65-DQ03BYzaxwrbQS7SZpzj7cixS3Up4xeqeI_NSR4DmRvaDIuYi1jZG4ubmV0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDM4LjMyLjExMC41OCAuufg0NNwWM2scK20Eu0mac4-3IsUt1KeMXqniPzUkeA5kb2gxLmItY2RuLm5ldAovZG5zLXF1ZXJ5
 
 ## b612-me-54ef580ec560
 
@@ -1126,7 +1022,7 @@ b612.me.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNi41NS40NC43OaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMuYjYxMi5tZQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjEzOS4xOTkuMTYzLjY1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC2Rucy5iNjEyLm1lCi9kbnMtcXVlcnk
 
 ## b72-com-5ea8e1d9d1cc
 
@@ -1240,29 +1136,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTM0Ljg1LjEyOC4yNDkgCERAWDu5itnIqpCGWdkiALZqQVAKir_hFcj-XmIkM9MTZG5zLmJpdGRlZmVuZGVyLm5ldAovZG5zLXF1ZXJ5
 
-## bitdefender-net-eb5ef0e09b67
-
-bitdefender.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjM0LjE1OS4yMzIuMTM0IAhEQFg7uYrZyKqQhlnZIgC2akFQCoq_4RXI_l5iJDPTF2ZyYS1kbnMuYml0ZGVmZW5kZXIubmV0Ci9kbnMtcXVlcnk
-
-## bitdefender-net-8be9326f583a
-
-bitdefender.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM1LjE5Mi45OC4yMDggCERAWDu5itnIqpCGWdkiALZqQVAKir_hFcj-XmIkM9MXaW93LWRucy5iaXRkZWZlbmRlci5uZXQKL2Rucy1xdWVyeQ
-
 ## bitservices-4044b8374cbd
 
 bitservices.
 adblocking, use cloudflare upstream, also support dot & doq
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTYzLjMyLjIxMi4xNzKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zLmJpdHNlcnZpY2VzLmlvCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE4LjIwMC43MC4yMjCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zLmJpdHNlcnZpY2VzLmlvCi9kbnMtcXVlcnk
 
 ## bitup-de-1922c203b7cb
 
@@ -1278,7 +1158,7 @@ biuwk.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTQzLjE3NC4yNDcuMjQgDNjUXTF5CRpvt9g2omC_pPimGoUJORV33hHtokgQHzoSc2dwMS5kbnMuYml1d2suY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTQzLjE3NC4yNDYuMjQgDNjUXTF5CRpvt9g2omC_pPimGoUJORV33hHtokgQHzoSc2dwMS5kbnMuYml1d2suY29tCi9kbnMtcXVlcnk
 
 ## blackaeros-ru-d4b3c989f180
 
@@ -1295,22 +1175,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDUuMjUyLjIyNi4zN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNuaWNrLmJsYWRlZm9yZ2UuY29tCi9kbnMtcXVlcnk
-
-## blahdns-com-00bd276e1aa0
-
-blahdns.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS4yNC4zNSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkb2gtZGUuYmxhaGRucy5jb20KL2Rucy1xdWVyeQ
-
-## blahdns-com-d37379ed9110
-
-blahdns.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS4yNC4zNSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkb2gtc2cuYmxhaGRucy5jb20KL2Rucy1xdWVyeQ
 
 ## blissdns-net-3abdb7e52cc8
 
@@ -1486,7 +1350,7 @@ caksono.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjQuMjQ1IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEmFkdWhhaS5jYWtzb25vLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTEwNC4yMS40OS4xNjEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MSYWR1aGFpLmNha3Nvbm8uY29tCi9kbnMtcXVlcnk
 
 ## caliph-dev-687f219ded70
 
@@ -1536,14 +1400,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE1Mi42OS4yMjMuNjOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zMi5jYmlvLnRvcAovZG5zLXF1ZXJ5
 
-## ccb-net-it-5b4579a3a292
-
-ccb-net.it.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTEwNC4yMS41Ny4yMzQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MOZG9oLmNjYi1uZXQuaXQKL2Rucy1xdWVyeQ
-
 ## censurfridns-dk-aaa13bca9a9d
 
 censurfridns.dk.
@@ -1582,7 +1438,7 @@ cert estonia.
 block phishing, malware, porn & gambling, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE5NS44MC4xMTkuMTAxIJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpC2Rucy5jZXJ0LmVlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTQ2LjIyNi4xNDMuODYgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikLZG5zLmNlcnQuZWUKL2Rucy1xdWVyeQ
 
 ## chadeyron-fr-ae1e0dd2728b
 
@@ -1702,7 +1558,7 @@ cira canadian shield private.
 supports dnssec, dot, keeps dns traffic inside canada. dns resolution service that keeps your dns data private from third-parties.
 No filtering, DNSSEC validation.
 
-sdns://AgUAAAAAAAAADjE0OS4xMTIuMTIyLjEwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHnByaXZhdGUuY2FuYWRpYW5zaGllbGQuY2lyYS5jYQovZG5zLXF1ZXJ5
+sdns://AgUAAAAAAAAADjE0OS4xMTIuMTIxLjEwIMlfeyD2_NOf06B6LkQlJCO2NP2-NeHgRdlk3upiYRXLHnByaXZhdGUuY2FuYWRpYW5zaGllbGQuY2lyYS5jYQovZG5zLXF1ZXJ5
 
 ## cira-canadian-shield-protected-bdc77da24ca7
 
@@ -1774,7 +1630,7 @@ cleanbrowsing.
 anycast doh server with parental control (restricts access to adult content + enforces safe search), support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE4NS4yMjguMTY4LjE2OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVkb2guY2xlYW5icm93c2luZy5vcmcTL2RvaC9mYW1pbHktZmlsdGVyLw
+sdns://AgEAAAAAAAAADjE4NS4yMjguMTY4LjEwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFWRvaC5jbGVhbmJyb3dzaW5nLm9yZxMvZG9oL2ZhbWlseS1maWx0ZXIv
 
 ## cleanbrowsing-206067726e83
 
@@ -1814,7 +1670,7 @@ cloudflare.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzE3Mi42NC40MS44IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEmRucy5jbG91ZGZsYXJlLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDE2Mi4xNTkuNjEuOCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkbnMuY2xvdWRmbGFyZS5jb20KL2Rucy1xdWVyeQ
 
 ## cloudflare-4b148f5270d8
 
@@ -1822,7 +1678,7 @@ cloudflare.
 supports both -04 and -13 content-types, also support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjEwNC4xNi4yNDkuMjQ5IEydboY_AxgW5rpxxxCKnA0JnDTBwlr3xNhUQUqdbFC3EmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjEwNC4xNi4yNDguMjQ5IEydboY_AxgW5rpxxxCKnA0JnDTBwlr3xNhUQUqdbFC3EmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
 
 ## cloudflare-7e78fadac684
 
@@ -1830,7 +1686,7 @@ cloudflare.
 supports both -04 and -13 content-types, also support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDE2Mi4xNTkuNjEuNCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9Govcxptb3ppbGxhLmNsb3VkZmxhcmUtZG5zLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzE3Mi42NC40MS40IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zGm1vemlsbGEuY2xvdWRmbGFyZS1kbnMuY29tCi9kbnMtcXVlcnk
 
 ## cloudflare-5cf6e60d73e7
 
@@ -1838,7 +1694,7 @@ cloudflare.
 supports both -04 and -13 content-types, also support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAABzEuMS4xLjIgzu7tgeBmqgfkpk3A2PJkJX_qUHoSls4jIPe6RPoOqGcbc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAABzEuMC4wLjIgzu7tgeBmqgfkpk3A2PJkJX_qUHoSls4jIPe6RPoOqGcbc2VjdXJpdHkuY2xvdWRmbGFyZS1kbnMuY29tCi9kbnMtcXVlcnk
 
 ## cloudflare-bad5856c7f17
 
@@ -1872,22 +1728,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTUuMTYxLjIyMi4yMDagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4ZYWRndWFyZC11czEuY2xvdWRtaW5pLm5ldAovZG5zLXF1ZXJ5
 
-## cloudmini-net-e32a57cf4ad2
-
-cloudmini.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjIwMi4xNTguMjQ2LjQ3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGWFkZ3VhcmQtdm4yLmNsb3VkbWluaS5uZXQKL2Rucy1xdWVyeQ
-
-## cloudtrust-solutions-a3236d863917
-
-cloudtrust.solutions.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzIwNy4xNTQuMjM4LjE1NKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhhkbnMuY2xvdWR0cnVzdC5zb2x1dGlvbnMKL2Rucy1xdWVyeQ
-
 ## cloudveil-org-76e683058737
 
 cloudveil.org.
@@ -1919,14 +1759,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEzMy4xNjcuMjEyLjIxoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEmRvaC5jbmV0d29yay5jbG91ZAovZG5zLXF1ZXJ5
-
-## codarbyte-de-00ec132a0c83
-
-codarbyte.de.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzEzMC4xNjIuMjIyLjEwMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMuY29kYXJieXRlLmRlCi9kbnMtcXVlcnk
 
 ## coderoria-com-f7ca2c26ec55
 
@@ -2216,29 +2048,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTg5LjM0LjIyNy4yMDQgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikUd2ViZGF2LmN1YmVjbG91ZC53aW4KL2Rucy1xdWVyeQ
 
-## cybergroove-net-95af2eb1fa06
-
-cybergroove.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTIwOS4zOC42My4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WbmFub3BpLmN5YmVyZ3Jvb3ZlLm5ldAovZG5zLXF1ZXJ5
-
-## cynthialabs-4440076d552f
-
-cynthialabs.
-adblocking
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACzEwNC4yMS4xNi4xIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE2Rucy5jeW50aGlhbGFicy5uZXQKL2Rucy1xdWVyeQ
-
 ## cz-nic-0794bf2d38f4
 
 cz.nic.
 runs on knot resolver (doh2), supports dnssec, provided by .cz tld operator, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDE4NS40My4xMzUuMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtvZHZyLm5pYy5jegovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzE5My4xNy40Ny4xoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC29kdnIubmljLmN6Ci9kbnMtcXVlcnk
 
 ## d94-xyz-d9a1f57e7007
 
@@ -2280,14 +2096,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTYuMjIzIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE2Rucy5kYWxsaW5icnljZS5jb20KL2Rucy1xdWVyeQ
 
-## danielfreyr-com-b680cb911f46
-
-danielfreyr.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE5NC4yNi4yMTMuMzKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4TaXJlLmRhbmllbGZyZXlyLmNvbQovZG5zLXF1ZXJ5
-
 ## daryllswer-net-393fc8a607df
 
 daryllswer.net.
@@ -2295,14 +2103,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTEzOS44NC4xMzIuMjigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WZG5zLWJsci5kYXJ5bGxzd2VyLm5ldAovZG5zLXF1ZXJ5
-
-## data-haus-4ab996bffb8d
-
-data.haus.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE1OS42OS4xMjMuMjM5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDm1haWwuZGF0YS5oYXVzCi9kbnMtcXVlcnk
 
 ## datahata-by-0d6ca907fe52
 
@@ -2326,7 +2126,7 @@ dbankcloud.cn.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjQ5LjQuNDYuNDkgklh0LUIE3ET_XfKGn-HSptzT4OA1FgN9b8C0dGMjwXImaHR0cGRucy1icm93c2VyLnBsYXRmb3JtLmRiYW5rY2xvdWQuY24KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAACjQ5LjQuMTguOTEgklh0LUIE3ET_XfKGn-HSptzT4OA1FgN9b8C0dGMjwXImaHR0cGRucy1icm93c2VyLnBsYXRmb3JtLmRiYW5rY2xvdWQuY24KL2Rucy1xdWVyeQ
 
 ## dbankcloud-cn-56ac9c615a91
 
@@ -2334,7 +2134,7 @@ dbankcloud.cn.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjQ5LjQuNDIuOTYgklh0LUIE3ET_XfKGn-HSptzT4OA1FgN9b8C0dGMjwXIeaHR0cGRucy5wbGF0Zm9ybS5kYmFua2Nsb3VkLmNuCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACjQ5LjQuNDYuNDkgklh0LUIE3ET_XfKGn-HSptzT4OA1FgN9b8C0dGMjwXIeaHR0cGRucy5wbGF0Zm9ybS5kYmFua2Nsb3VkLmNuCi9kbnMtcXVlcnk
 
 ## dbankcloud-com-61a6e26f95df
 
@@ -2342,7 +2142,7 @@ dbankcloud.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTgwLjE1OC4zNC4yMzggklh0LUIE3ET_XfKGn-HSptzT4OA1FgN9b8C0dGMjwXIfaHR0cGRucy5wbGF0Zm9ybS5kYmFua2Nsb3VkLmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjgwLjE1OC4xMTEuMjM1IJJYdC1CBNxE_13yhp_h0qbc0-DgNRYDfW_AtHRjI8FyH2h0dHBkbnMucGxhdGZvcm0uZGJhbmtjbG91ZC5jb20KL2Rucy1xdWVyeQ
 
 ## dbase-in-rs-d3da44fa4fba
 
@@ -2416,14 +2216,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDY0LjExMC45Ny4xOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVhbmR5Y2hhbi1kbnMuZGVkeW4uaW8KL2Rucy1xdWVyeQ
 
-## deekshith-in-ecf2af79786e
-
-deekshith.in.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE1MC4yMzAuMzguMTA5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGRucy5kZWVrc2hpdGguaW4KL2Rucy1xdWVyeQ
-
 ## deflectordns-com-4258048cbef5
 
 deflectordns.com.
@@ -2470,7 +2262,7 @@ delton.site.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xMzcuNTYgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MPYWRnLmRlbHRvbi5zaXRlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTEwNC4yMS45NC4xNDggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MPYWRnLmRlbHRvbi5zaXRlCi9kbnMtcXVlcnk
 
 ## demon-inc-tw-9266482c63b3
 
@@ -2502,7 +2294,7 @@ dev-umbrellagov.
 support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDE4LjI1Mi4xNTYuMSAc_4mM1q9uKDHzWjcNGq5WaqHdylkRUNRr1uayRZBpdhdkbnMuZGV2LXVtYnJlbGxhZ292LmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTE4LjI1NC45Ni4xNjcgHP-JjNavbigx81o3DRquVmqh3cpZEVDUa9bmskWQaXYXZG5zLmRldi11bWJyZWxsYWdvdi5jb20KL2Rucy1xdWVyeQ
 
 ## devel-win-4c563945f7fb
 
@@ -2550,7 +2342,7 @@ disconnect.app.
 use cloudflare upstream
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNC4yMS42NS41MiBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJkb2guZGlzY29ubmVjdC5hcHAKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNDAuMTcxIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEmRvaC5kaXNjb25uZWN0LmFwcAovZG5zLXF1ZXJ5
 
 ## dismail-de-f4e64c7496cd
 
@@ -2567,38 +2359,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE1OS42OS4xMTQuMTU3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGZkbnMyLmRpc21haWwuZGUKL2Rucy1xdWVyeQ
-
-## diylab-in-c40ce16dd0f4
-
-diylab.in.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE0MC4yNDUuMi4xNTWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RYWRndWFyZC5kaXlsYWIuaW4KL2Rucy1xdWVyeQ
-
-## dns-over-tor-16ef265267c1
-
-dns over tor.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTMuMTU4IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE2phcGFuLmRuc292ZXJ0b3IuY2MKL2Rucy1xdWVyeQ
-
-## dns-over-tor-df94fc57a54d
-
-dns over tor.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTMuMTU4IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zF2NodW5jaGVvbi5kbnNvdmVydG9yLmNjCi9kbnMtcXVlcnk
-
-## dns-over-tor-8860bf2b5b98
-
-dns over tor.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS4zLjIyMSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxNzZW91bC5kbnNvdmVydG9yLmNjCi9kbnMtcXVlcnk
 
 ## dns-53-com-c14b42293aca
 
@@ -2646,7 +2406,15 @@ dns.nic.in.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjEuMTAuMTAuMTCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4KZG5zLm5pYy5pbgovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzM2LjUwLjUwLjUwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCmRucy5uaWMuaW4KL2Rucy1xdWVyeQ
+
+## dns-sb-b1b737736879
+
+dns.sb.
+dnssec & qname minimization enabled, no logging, also support dot
+No logging, DNSSEC validation.
+
+sdns://AgMAAAAAAAAADjEwNC4xMjguNjIuMTczIGpQYrDReNVW8WOxOxsPGUNdAliCkcx1WJ3-5usRyNXDCmRvaC5kbnMuc2IKL2Rucy1xdWVyeQ
 
 ## dns4all-33513ddcb094
 
@@ -2662,7 +2430,7 @@ dns4eu unfiltered.
 co-funded by eu, run by consortium of companies in eu, anonymized and aggregated logging.
 No filtering, DNSSEC validation.
 
-sdns://AgUAAAAAAAAADDg2LjU0LjExLjIwMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZ1bmZpbHRlcmVkLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
+sdns://AgUAAAAAAAAADDg2LjU0LjExLjEwMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZ1bmZpbHRlcmVkLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
 
 ## dns4eu-7c8ca23a956d
 
@@ -2670,7 +2438,7 @@ dns4eu.
 co-funded by eu, run by consortium of companies in eu, anonymized and aggregated logging.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIwMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZwcm90ZWN0aXZlLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACjg2LjU0LjExLjGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WcHJvdGVjdGl2ZS5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
 
 ## dns4eu-494c0b2066e8
 
@@ -2678,7 +2446,7 @@ dns4eu.
 co-funded by eu, run by consortium of companies in eu, anonymized and aggregated logging.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDg2LjU0LjExLjIxMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFjaGlsZC5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAACzg2LjU0LjExLjEyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWNoaWxkLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
 
 ## dns4eu-7d31d4bb108a
 
@@ -2694,7 +2462,7 @@ dns4eu.
 co-funded by eu, run by consortium of companies in eu, anonymized and aggregated logging.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzg2LjU0LjExLjExoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuF2NoaWxkLW5vYWRzLmpvaW5kbnM0LmV1Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDg2LjU0LjExLjIxMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhdjaGlsZC1ub2Fkcy5qb2luZG5zNC5ldQovZG5zLXF1ZXJ5
 
 ## dns4me-b591eac41ed8
 
@@ -2886,7 +2654,7 @@ dnsforge.de.
 no logging. support dnssec. hosted in germany, support dot & doq
 No logging, DNSSEC validation.
 
-sdns://AgMAAAAAAAAADDQ5LjEyLjY3LjEyMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAADTkxLjk5LjE1NC4xNzWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
 
 ## dnsforge-de-8a1c048722d8
 
@@ -2894,7 +2662,7 @@ dnsforge.de.
 no logging. support dnssec. hosted in germany, support dot & doq
 No logging, DNSSEC validation.
 
-sdns://AgMAAAAAAAAADDQ5LjEyLjQzLjIwOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFjbGVhbi5kbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAACzQ5LjEyLjIyMy4yoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWNsZWFuLmRuc2ZvcmdlLmRlCi9kbnMtcXVlcnk
 
 ## dnsforge-de-15ad4bccdb2b
 
@@ -2902,7 +2670,7 @@ dnsforge.de.
 no logging. support dnssec. hosted in germany, support dot & doq
 No logging, DNSSEC validation.
 
-sdns://AgMAAAAAAAAADTQ5LjEyLjIyMi4yMTOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QaGFyZC5kbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
+sdns://AgMAAAAAAAAADjg4LjE5OC4xMjIuMTU0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGhhcmQuZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
 
 ## dnsguard-1b755744da34
 
@@ -2918,7 +2686,7 @@ dnshome.de.
 supports doh/doh3 dot/doq and dnscrypt, no logging, no blocking
 No logging, No filtering, DNSSEC validation.
 
-sdns://AgcAAAAAAAAADDQ1Ljg2LjEyNS41OaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZG5zaG9tZS5kZQovZG5zLXF1ZXJ5
+sdns://AgcAAAAAAAAADDQ1Ljg2LjEyNS41OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZG5zaG9tZS5kZQovZG5zLXF1ZXJ5
 
 ## dnslow-me-cb2a86906b16
 
@@ -2927,6 +2695,14 @@ a protective dns that blocks ads, malware, trackers, phishing and newly register
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTUyLjI0Ni4xODIuNTCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4JZG5zbG93Lm1lCi9kbnMtcXVlcnk
+
+## dnspod-e8c83aa579d1
+
+dnspod.
+operated by tencent cloud, support dot
+DNSSEC validation.
+
+sdns://AgEAAAAAAAAACjEuMTIuMTIuMTIg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8HZG5zLnB1YgovZG5zLXF1ZXJ5
 
 ## dnswebvsn-com-923300afec66
 
@@ -2992,14 +2768,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTkxLjE5OC4xNTYuMjAg-hWXjSnWbY4XkzNEeALNfOIOLk4ffFuYVTYLn8Ai3r4GZG9oLmx2Ci9kbnMtcXVlcnk
 
-## doh-pub-21359a8cd941
-
-doh.pub.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACjEuMTIuMTIuMTIg70X2EwKcn4OwP4Dk17B3ZSDCHDUuhtfKX2Yj56FgAr8HZG9oLnB1YgovZG5zLXF1ZXJ5
-
 ## doh-sb-d7c326cb23f7
 
 doh.sb.
@@ -3014,15 +2782,7 @@ domreg.lt.
 block porn & gambling, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDkxLjIwNy4xNTQuMSCQvI4LKr0dUeZh8EZYcOGc62dsnO2n1MglwUFhjiRbTg1kb2guZG9tcmVnLmx0Ci9kbnMtcXVlcnk
-
-## doranpierst-com-tr-3e4f93121806
-
-doranpierst.com.tr.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE1Mi43MC40OS4yMDigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4aYWRndWFyZC5kb3JhbnBpZXJzdC5jb20udHIKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDkxLjIwNy4xNTUuMSCQvI4LKr0dUeZh8EZYcOGc62dsnO2n1MglwUFhjiRbTg1kb2guZG9tcmVnLmx0Ci9kbnMtcXVlcnk
 
 ## doserver-top-e3688dc80221
 
@@ -3054,7 +2814,7 @@ dremaxx.de.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE4NS40NC44Mi4xNTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmRyZW1heHguZGUKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTE5NC4yOC45OS4yNDigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmRyZW1heHguZGUKL2Rucy1xdWVyeQ
 
 ## dremaxx-no-adult-e2bc73b62efc
 
@@ -3062,7 +2822,7 @@ dremaxx no-adult.
 adult content blocking
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjYyLjMuNTAuNDKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4WZmFtaWx5LmRucy5kcmVtYXh4LmNvbQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjE4NS4xMjEuMTY5LjQ1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFmZhbWlseS5kbnMuZHJlbWF4eC5jb20KL2Rucy1xdWVyeQ
 
 ## dremaxx-bbec782ba7eb
 
@@ -3070,7 +2830,7 @@ dremaxx.
 non-filtering
 No filtering, DNSSEC validation.
 
-sdns://AgUAAAAAAAAADjE4NS4xMjEuMTY5LjQ3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFG9wZW4uZG5zLmRyZW1heHguY29tCi9kbnMtcXVlcnk
+sdns://AgUAAAAAAAAADTE4NS40NC44Mi4xNTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Ub3Blbi5kbnMuZHJlbWF4eC5jb20KL2Rucy1xdWVyeQ
 
 ## dshubham-xyz-fd9b8cfb72eb
 
@@ -3192,14 +2952,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE5OC40NC4xMjMuNTGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4VaGFzaGVtaXMxLmR1Y2tkbnMub3JnCi9kbnMtcXVlcnk
 
-## duckdns-org-274a69b74956
-
-duckdns.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE0MC4yNDUuMzkuMTI3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEmhkbnN2bi5kdWNrZG5zLm9yZwovZG5zLXF1ZXJ5
-
 ## duckdns-org-ad473cab4ad3
 
 duckdns.org.
@@ -3224,14 +2976,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADzIxNy4yMjQuMTMzLjE0MaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNrdWJpbmV0LmR1Y2tkbnMub3JnCi9kbnMtcXVlcnk
 
-## duckdns-org-4559afc643fa
-
-duckdns.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE1Ny4xNTEuMjEuMjM0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFG15Y2FjdHVzLmR1Y2tkbnMub3JnCi9kbnMtcXVlcnk
-
 ## duckdns-org-beb14d9f586e
 
 duckdns.org.
@@ -3247,14 +2991,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzkyLjUuMTQ0LjU4oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD29zdS5kdWNrZG5zLm9yZwovZG5zLXF1ZXJ5
-
-## duckdns-org-b7d90e23da4d
-
-duckdns.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTEzOC4yLjE4OS4xNzmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4ccHJpdmF0ZS1wZXJzb25hbC5kdWNrZG5zLm9yZwovZG5zLXF1ZXJ5
 
 ## duckdns-org-d6ddf9427215
 
@@ -3342,23 +3078,7 @@ duvy.me.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEyOS4xNDguMzEuNDCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLmR1dnkubWUKL2Rucy1xdWVyeQ
-
-## duyyen-tk-e61bbe5b310d
-
-duyyen.tk.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xODIuNjSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4JZHV5eWVuLnRrCi9kbnMtcXVlcnk
-
-## dynu-net-e88a516055f9
-
-dynu.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDkyLjE0NS45Ny43OKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhhhZGd1YXJkLmVraG96aWUuZHludS5uZXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjEzNi4yNDguNzUuMTAzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC2Rucy5kdXZ5Lm1lCi9kbnMtcXVlcnk
 
 ## dynu-net-1488eba96523
 
@@ -3367,14 +3087,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE0MS4xNDguNzYuMjM2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEmNjYWRndWFyZC5keW51Lm5ldAovZG5zLXF1ZXJ5
-
-## dz-ax-9392d2fb78fd
-
-dz.ax.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzIxNi4yMzQuMTQwLjIwMiCbNPrD425-Kx_uSEenN2Yi1M4shzeMLqLUYEcj3T_2KQlhZGcuZHouYXgKL2Rucy1xdWVyeQ
 
 ## dzkji-cn-af7233a8edae
 
@@ -3488,14 +3200,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE0Ni4xOS4yMDcuMTI4oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuE2Rucy5lbmdpbmVlci1saWIucnUKL2Rucy1xdWVyeQ
 
-## enginyring-com-d579c4d56f3e
-
-enginyring.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzE3NC4xMzYuMjAwLjIwMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhlkbnNzZWMuZG5zLmVuZ2lueXJpbmcuY29tCi9kbnMtcXVlcnk
-
 ## envs-net-6496d1b14dda
 
 envs.net.
@@ -3503,22 +3207,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE1Ny4xODAuMTUuMjE0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDGRucy5lbnZzLm5ldAovZG5zLXF1ZXJ5
-
-## enzomtp-party-fce4b98a364f
-
-enzomtp.party.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4yMTMuMTUzIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEWRucy5lbnpvbXRwLnBhcnR5Ci9kbnMtcXVlcnk
-
-## eoghan-net-com-775ff5df1028
-
-eoghan-net.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xNTAuODkgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MWYWRndWFyZC5lb2doYW4tbmV0LmNvbQovZG5zLXF1ZXJ5
 
 ## eoghan-net-com-f089b9a8b220
 
@@ -3592,14 +3280,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADzIxNy4xNjAuMTE3LjE3MqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLh5kbnMuaW50ZXJuYWwuZXNwcmVzc28tdGFzc2UuZGUKL2Rucy1xdWVyeQ
 
-## eu-cc-2b8a16c9ec68
-
-eu.cc.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjQ4LjEwMy4yMDMuMTM4oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFzIxNzgxNjRiLnZwbi5vYmVkLmV1LmNjCi9kbnMtcXVlcnk
-
 ## extrawdw-net-66f260c23d94
 
 extrawdw.net.
@@ -3614,7 +3294,7 @@ f1tech.info.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE0MC44Mi4zNS4xODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLmYxdGVjaC5pbmZvCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE5My4xNjguMTQ3LjSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLmYxdGVjaC5pbmZvCi9kbnMtcXVlcnk
 
 ## f97-xyz-bcce79bab09a
 
@@ -3744,14 +3424,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTIzLjIzOS4xMC4xOTKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLmZpenouc3R1ZGlvCi9kbnMtcXVlcnk
 
-## fknw-de-d905f60c2981
-
-fknw.de.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjY2LjE3OS4yNTQuMTM2IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpD3Jlc29sdmUuZmtudy5kZQovZG5zLXF1ZXJ5
-
 ## flashstart-com-361ea9c09b0f
 
 flashstart.com.
@@ -3878,7 +3550,7 @@ furrix vix.
 opennic compatible with support for dot and doh. small community project providing two name servers over ipv4/ipv6. hosted in kansas city, mo, us. used to be operated by marbled fennec networks.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjIwNC4xMi4yMzcuMTk3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5mdXJyaXguem9uZQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADzE3My4yMDguMjEyLjIwNaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9kbnMuZnVycml4LnpvbmUKL2Rucy1xdWVyeQ
 
 ## futadns-757159b2df59
 
@@ -3918,39 +3590,7 @@ gamban.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNC4xOC45LjE5M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZ2FtYmFuLmNvbQovZG5zLXF1ZXJ5
-
-## gambini-org-105f183ffd7b
-
-gambini.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzEwOS4yMjMuMTkzLjE0N6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNhZGd1YXJkLmdhbWJpbmkub3JnCi9kbnMtcXVlcnk
-
-## garymarek-me-43d4befc3a41
-
-garymarek.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjIzLjIyNi4xMzAuMTMyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGRucy5nYXJ5bWFyZWsubWUKL2Rucy1xdWVyeQ
-
-## geili-me-fd32bcdaa414
-
-geili.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTY0LjExOC4xMzUuMjagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4MYWRnLmdlaWxpLm1lCi9kbnMtcXVlcnk
-
-## geohide-ru-5b6d1ead5b53
-
-geohide.ru.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDUuODMuMTU4LjIxMqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZ2VvaGlkZS5ydQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDEwNC4xOC44LjE5M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMuZ2FtYmFuLmNvbQovZG5zLXF1ZXJ5
 
 ## ginovs-nl-f0fc9165b35e
 
@@ -3998,7 +3638,7 @@ google.
 full rfc 8484 support, edns, dnssec, no filtering, support dot
 No filtering, DNSSEC validation.
 
-sdns://AgUAAAAAAAAABzguOC44LjggalBisNF41VbxY7E7Gw8ZQ10CWIKRzHVYnf7m6xHI1cMKZG5zLmdvb2dsZQovZG5zLXF1ZXJ5
+sdns://AgUAAAAAAAAABzguOC40LjQgalBisNF41VbxY7E7Gw8ZQ10CWIKRzHVYnf7m6xHI1cMKZG5zLmdvb2dsZQovZG5zLXF1ZXJ5
 
 ## google-28158749b4bc
 
@@ -4046,7 +3686,7 @@ green1052.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE2MS4xMTguMTQ4LjIwOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVhZGd1YXJkLmdyZWVuMTA1Mi5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTE1Mi43MC45NC4yNDigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4VYWRndWFyZC5ncmVlbjEwNTIuY29tCi9kbnMtcXVlcnk
 
 ## greenbridge-ai-264cf792ace5
 
@@ -4062,7 +3702,7 @@ greenwood.eu.org.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjUuMTc5IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zFGRvaC5ncmVlbndvb2QuZXUub3JnCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDEwNC4yMS4xMS45MCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxRkb2guZ3JlZW53b29kLmV1Lm9yZwovZG5zLXF1ZXJ5
 
 ## griffioen-me-fe8ed2eeab4a
 
@@ -4096,14 +3736,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE0Ni41Mi4xMTcuMjegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zMi5ndWlkb2Npb25pLml0Ci9kbnMtcXVlcnk
 
-## gumeniuk-com-4373e4961b42
-
-gumeniuk.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTMxLjE4NC4yNTQuOTKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4UaG9tZWRucy5ndW1lbml1ay5jb20KL2Rucy1xdWVyeQ
-
 ## gussguss-ovh-d1b083a36ec0
 
 gussguss.ovh.
@@ -4126,39 +3758,7 @@ hafnova.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzUuMTM1Ljk2LjM2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnNlY3VyZS5oYWZub3ZhLmNvbQovZG5zLXF1ZXJ5
-
-## hagezi-dns-5f57486c85b7
-
-hagezi dns.
-free, non-commercial eu public dns servers with security filtering
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE4OC4zNC4xNjEuMjEwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD3Jvb3QuaGFnZXppLm9yZwovZG5zLXF1ZXJ5
-
-## hagezi-dns-e7ea2d1445d9
-
-hagezi dns.
-free, non-commercial eu public dns servers with security filtering
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE1OS42OS4xNTUuOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Qd3Vyem4uaGFnZXppLm9yZwovZG5zLXF1ZXJ5
-
-## hagezi-dns-45698028d75f
-
-hagezi dns.
-free, non-commercial eu public dns servers with security filtering
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTk1LjIxNy4xNjMuMTegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QanV1cmkuaGFnZXppLm9yZwovZG5zLXF1ZXJ5
-
-## hagezi-dns-af881257963f
-
-hagezi dns.
-free, non-commercial eu public dns servers with security filtering
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDE2Mi41NS41OC40MKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9jdGlmLmhhZ2V6aS5vcmcKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAACzUuMTM1Ljk2LjM1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnNlY3VyZS5oYWZub3ZhLmNvbQovZG5zLXF1ZXJ5
 
 ## hahnjo-de-89fa32fa6ae0
 
@@ -4192,14 +3792,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE2MC4yNTAuOTUuMjigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zLmhha2ltLm9uZQovZG5zLXF1ZXJ5
 
-## hanahira-dev-bd37264e4856
-
-hanahira.dev.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNzQuMjEwIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEGRucy5oYW5haGlyYS5kZXYKL2Rucy1xdWVyeQ
-
 ## haneulo-com-3a2f65e36586
 
 haneulo.com.
@@ -4231,14 +3823,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEzNS4xODEuMjQ4LjQ4IPoVl40p1m2OF5MzRHgCzXziDi5OH3xbmFU2C5_AIt6-GnJlc29sdmVyLWV1LmhhcmluZ3N0YWQuY29tCi9kbnMtcXVlcnk
-
-## hashtable-io-4909ce146a8a
-
-hashtable.io.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS43LjIzMyBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxNjbi1kbnMuaGFzaHRhYmxlLmlvCi9kbnMtcXVlcnk
 
 ## hd440-de-55a366f9d479
 
@@ -4336,14 +3920,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEwMy4xNzkuNDUuMjMwIJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpDWpwZG5zLmhrZXIubWUKL2Rucy1xdWVyeQ
 
-## hoangcongchuc-com-d124c9fa259f
-
-hoangcongchuc.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xODcuMTEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MZYWRndWFyZC5ob2FuZ2NvbmdjaHVjLmNvbQovZG5zLXF1ZXJ5
-
 ## hocit-xyz-a7bf03b4e473
 
 hocit.xyz.
@@ -4391,14 +3967,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDkyLjQyLjQ1LjE0MaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZkbnM1LmhvbWUtYWxicmVjaHQuY29tCi9kbnMtcXVlcnk
-
-## homeanywhere-org-aa95f2ff3f86
-
-homeanywhere.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM0LjEyNy40Ny4xMDigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4TcGkuaG9tZWFueXdoZXJlLm9yZwovZG5zLXF1ZXJ5
 
 ## hopto-org-c5aa4d52a30b
 
@@ -4462,7 +4030,7 @@ hostuxdns.
 run by hostux. dnssec, no edns client-subnet, dns queries never written to disk, http/2 and http/3, also dot and doq, custom profiles from 30 blocklists, hosted in luxembourg.
 No logging, DNSSEC validation.
 
-sdns://AgMAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9mYW1pbHk
+sdns://AgMAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL2ZhbWlseQ
 
 ## hostuxdns-6fa63776a945
 
@@ -4470,7 +4038,7 @@ hostuxdns.
 run by hostux. dnssec, no edns client-subnet, dns queries never written to disk, http/2 and http/3, also dot and doq, custom profiles from 30 blocklists, hosted in luxembourg.
 No logging, DNSSEC validation.
 
-sdns://AgMAAAAAAAAADTQ2LjIyNi4xMDkuODKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLmhvc3R1eC5uZXQHL3N0cmljdA
+sdns://AgMAAAAAAAAADjQ2LjIyNi4xMDguMTczoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5ob3N0dXgubmV0By9zdHJpY3Q
 
 ## hpitto-com-ac2c52db3fdd
 
@@ -4487,14 +4055,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDIxOC43NS40LjEzMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLghoc2hoLm9yZwovZG5zLXF1ZXJ5
-
-## huaweicloud-com-3222c0d0bc1d
-
-huaweicloud.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTEyMS4zNi4xMTUuOTAgqBenFA9ncKraKzYveiNnt55Bz0iR9ZGt8W3ToJZjlZEXaHR0cGRucy5odWF3ZWljbG91ZC5jb20KL2Rucy1xdWVyeQ
 
 ## hugang8-cn-c1991aabc018
 
@@ -4664,21 +4224,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE1Mi43MC4yMTguNTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zLmluZm9ybG9naWEuY29tCi9kbnMtcXVlcnk
 
-## infracell-net-ea2c5ac1455b
-
-infracell.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM2LjY3LjEzMy4yMTagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG9oLmluZnJhY2VsbC5uZXQKL2Rucy1xdWVyeQ
-
 ## infrapod-nl-adguard-1c4d7d452ecd
 
 infrapod.nl adguard.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE4NS4yMjMuMTYzLjE1M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNhZGd1YXJkLmluZnJhcG9kLm5sCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADzE4NS4yMjMuMTYzLjE2M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNhZGd1YXJkLmluZnJhcG9kLm5sCi9kbnMtcXVlcnk
 
 ## innet-id-0693fe918111
 
@@ -4686,7 +4238,7 @@ innet.id.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xNjAuNDAgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MLYWQuaW5uZXQuaWQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTEwNC4yMS4xNC4xODggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MLYWQuaW5uZXQuaWQKL2Rucy1xdWVyeQ
 
 ## inpssh-online-6aed00f26d20
 
@@ -4726,15 +4278,7 @@ internet initiative japan.
 planned to run until march 2027, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjEwMy4yLjU3LjWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RcHVibGljLmRucy5paWouanAKL2Rucy1xdWVyeQ
-
-## irumatech-com-9c3842ddee33
-
-irumatech.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACjQ5LjAuMi4xODSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SZG5zMS5pcnVtYXRlY2guY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACjEwMy4yLjU3LjagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RcHVibGljLmRucy5paWouanAKL2Rucy1xdWVyeQ
 
 ## itclogic-cloud-0086f7da8f3f
 
@@ -4782,7 +4326,7 @@ jabertechnologies.ch.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNC4yMS41Ni44OSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxhhZGcuamFiZXJ0ZWNobm9sb2dpZXMuY2gKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDE3Mi42Ny4xODMuMiBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxhhZGcuamFiZXJ0ZWNobm9sb2dpZXMuY2gKL2Rucy1xdWVyeQ
 
 ## jabs-cloudarchitekt-de-96004718ccf2
 
@@ -4831,14 +4375,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjExOC4yNy4xMjUuMjM1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCWpjZG5zLmZ1bgovZG5zLXF1ZXJ5
-
-## jeroenvanoploo-nl-e42ffdac7438
-
-jeroenvanoploo.nl.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACzkzLjExOS40Ljc3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFWRucy5qZXJvZW52YW5vcGxvby5ubAovZG5zLXF1ZXJ5
 
 ## jeserga-es-6ec4e6a98fe9
 
@@ -4918,7 +4454,7 @@ johneldenring.lol.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjEyOS4yMTIuMTM0LjYzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWpvaG5lbGRlbnJpbmcubG9sCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjEyOS4yMTIuMTQ2LjUyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWpvaG5lbGRlbnJpbmcubG9sCi9kbnMtcXVlcnk
 
 ## joindns4-in-763ef770ced1
 
@@ -4950,7 +4486,7 @@ jstockley.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4yMDMuMTU2IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEWRucy5qc3RvY2tsZXkuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDEwNC4yMS42OS4zNSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxFkbnMuanN0b2NrbGV5LmNvbQovZG5zLXF1ZXJ5
 
 ## jujuland-net-ea675a15902d
 
@@ -4967,14 +4503,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTQ0LjIzMi45My4yMzmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4TYWQuanVzdGluY291bnRzLmNvbQovZG5zLXF1ZXJ5
-
-## jvpatel-com-be073e2e866b
-
-jvpatel.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4yMTIuMTI4IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zE2FkZ3VhcmQuanZwYXRlbC5jb20KL2Rucy1xdWVyeQ
 
 ## k3nny-fr-8f779eb2132e
 
@@ -5024,14 +4552,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE0MS4xNDcuODIuMTIyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5rYXJhZGFnLm1lCi9kbnMtcXVlcnk
 
-## karrie-software-5f22db13d138
-
-karrie.software.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3OC4xMDUuMTY3LjIyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuE2Rucy5rYXJyaWUuc29mdHdhcmUKL2Rucy1xdWVyeQ
-
 ## kasbot-net-c635ad734714
 
 kasbot.net.
@@ -5056,14 +4576,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTUxLjc3LjE0OS4xMzmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLmthd2EudGYKL2Rucy1xdWVyeQ
 
-## kazhdom-ir-0e38024778cd
-
-kazhdom.ir.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjg3LjEwNy4xMDkuMTA3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEmFkZ2F1cmQua2F6aGRvbS5pcgovZG5zLXF1ZXJ5
-
 ## kebree-fr-9bf3a21106bd
 
 kebree.fr.
@@ -5078,7 +4590,7 @@ Keke OpenNIC.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjgwLjE1My4xNDYuMTA1IB-hf85sMO1vDexLBqz0GmyMT_AyAidbKy0haHRNsfeYDmRvaC5rZWtldy5pbmZvCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTIxNy45MS4xNzkuNzIgH6F_zmww7W8N7EsGrPQabIxP8DICJ1srLSFodE2x95gOZG9oLmtla2V3LmluZm8KL2Rucy1xdWVyeQ
 
 ## kekew-racing-3d0c8ae46daf
 
@@ -5176,14 +4688,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEwOS4xMjAuMjM0Ljg0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDGtvbWJhaW5hLmNvbQovZG5zLXF1ZXJ5
 
-## komeho-info-7e44a7dadb69
-
-komeho.info.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzE2OC4xMzguMTk4LjEzN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhZsb3JjMTctZG5zLmtvbWVoby5pbmZvCi9kbnMtcXVlcnk
-
 ## kooman-org-227ff58888db
 
 kooman.org.
@@ -5214,7 +4718,7 @@ kosan.
 block ads
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS40My4xODggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLmtvc2FuLm1vZQovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTE3Mi42Ny4xODQuNzYgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLmtvc2FuLm1vZQovZG5zLXF1ZXJ5
 
 ## kosein-dev-26946223cb1d
 
@@ -5239,14 +4743,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE3Mi4xMDUuMTAxLjIxoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5rcm9sLmNsb3VkCi9kbnMtcXVlcnk
-
-## kuuhaku-moe-9864b1229522
-
-kuuhaku.moe.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjEwOS43NC4yMDUuMjUwILa8PblMBgzsSfIIfxfDX7SDk5xydOwYf29BRQfSeNG0D2Rucy5rdXVoYWt1Lm1vZQovZG5zLXF1ZXJ5
 
 ## kxy-ink-f5780dbd2500
 
@@ -5286,7 +4782,7 @@ ledns.
 support dot & doq
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzUxLjg5Ljk1LjMzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCGxlZG5zLmV1Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACzUxLjc1Ljk2LjgyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCGxlZG5zLmV1Ci9kbnMtcXVlcnk
 
 ## lekdijk-online-4f7f58572d1a
 
@@ -5382,7 +4878,7 @@ liberador.net.
 support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTUxLjkxLjE5Mi4yNTGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG5zLmxpYmVyYWRvci5uZXQBLw
+sdns://AgEAAAAAAAAADTQ1LjYzLjEwNS4yMzagjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG5zLmxpYmVyYWRvci5uZXQBLw
 
 ## libredns-non-filtering-d45e5485ac29
 
@@ -5472,14 +4968,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTgxLjMxLjIwOC4xNzKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLmxpdGh2aWsuY29tCi9kbnMtcXVlcnk
 
-## lmir-info-aece3e6f5d42
-
-lmir.info.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE1Mi42Ny41Ny4xNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zLmxtaXIuaW5mbwovZG5zLXF1ZXJ5
-
 ## loadlow-me-a9d49f3283dd
 
 loadlow.me.
@@ -5494,7 +4982,7 @@ lobbygod.
 support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDMuMzMuMjQyLjE5OaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMubG9iYnlnb2QuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE1LjE5Ny4yMzguNjCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG5zLmxvYmJ5Z29kLmNvbQovZG5zLXF1ZXJ5
 
 ## localhostaddr-biz-id-bc2cf428a1d5
 
@@ -5544,14 +5032,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDg4Ljk5LjE0Mi44N6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNkbnMubHVtYS1tZWRpZW4uY29tCi9kbnMtcXVlcnk
 
-## lumusimc-co-uk-859f716d152c
-
-lumusimc.co.uk.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzEzMC4xNjIuMTgyLjEzN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhRndWFyZC5sdW11c2ltYy5jby51awovZG5zLXF1ZXJ5
-
 ## lunar-dns-de-90204d43af64
 
 lunar-dns.de.
@@ -5559,14 +5039,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDYyLjIzOC42Mi44MqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgxsdW5hci1kbnMuZGUKL2Rucy1xdWVyeQ
-
-## lvolland-fr-af24193d81c1
-
-lvolland.fr.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjM3LjE4Ny4xNDkuMjM3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuD2Rucy5sdm9sbGFuZC5mcgovZG5zLXF1ZXJ5
 
 ## magicaobscura-de-00c8216336f3
 
@@ -5606,7 +5078,7 @@ maqgie.xyz.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjEyOS4yMTIuMTM0LjYzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCm1hcWdpZS54eXoKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTIwOS4zOC42My4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4KbWFxZ2llLnh5egovZG5zLXF1ZXJ5
 
 ## marasov-id-88190dba8838
 
@@ -5704,14 +5176,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE1Mi43MC4xNzQuNjmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG9oLm1jYXN2aXBlci5kZQovZG5zLXF1ZXJ5
 
-## mcfly-lol-a7c36c82bde7
-
-mcfly.lol.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTUxLjE1OC42NC4xNjSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Odm9pZC5tY2ZseS5sb2wKL2Rucy1xdWVyeQ
-
 ## meddy94-de-578793ec9a1f
 
 meddy94.de.
@@ -5743,14 +5207,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDg2Ljg5LjE5Mi40NaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhFkbnMubWVsdmluMjIwNC5ubAovZG5zLXF1ZXJ5
-
-## meshkov-info-b9c14cb56e59
-
-meshkov.info.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTkxLjIzOS4yNy4xOTkgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikXdGVzdGFnaG9tZS5tZXNoa292LmluZm8KL2Rucy1xdWVyeQ
 
 ## mfimail-eu-2a3302bc9620
 
@@ -5944,14 +5400,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDQ2LjM4LjIzNC42MKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgxkbnMubXVyZ2kuZGUKL2Rucy1xdWVyeQ
 
-## musikantit-fi-0858a71b610b
-
-musikantit.fi.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjY1LjEwOC4yNDYuMTMwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWRucy5tdXNpa2FudGl0LmZpCi9kbnMtcXVlcnk
-
 ## musor-tko-ru-59a9022469df
 
 musor-tko.ru.
@@ -5967,14 +5415,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADzE2Ny4yMzQuMjE0LjIwOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBkbnMubXV6bXgub25saW5lCi9kbnMtcXVlcnk
-
-## my-softwares-me-bf84096f50f0
-
-my-softwares.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDIwLjE5OC45NS43M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNkbnMubXktc29mdHdhcmVzLm1lCi9kbnMtcXVlcnk
 
 ## my1stps-ru-c08d1761a6bd
 
@@ -6072,14 +5512,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDUxLjE1LjEzNi43MKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1wZG5zMS5uMDBiLmZyCi9kbnMtcXVlcnk
 
-## naamva-ru-5b3d615dd11c
-
-naamva.ru.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzE3OS4yNTQuMTM0LjE4N6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1kbnMubmFhbXZhLnJ1Ci9kbnMtcXVlcnk
-
 ## najiakeji-top-bfaaa65cc277
 
 najiakeji.top.
@@ -6104,21 +5536,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADzEyOS4xNTkuMjIxLjIzNaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNhZGd1YXJkLm5hc2F1ZC5pbmZvCi9kbnMtcXVlcnk
 
-## nbivan-es-bb611a56f135
-
-nbivan.es.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzEyOS4xNTkuMjUwLjEyOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1kbnMubmJpdmFuLmVzCi9kbnMtcXVlcnk
-
 ## neeb-it-e75013182dc5
 
 neeb.it.
 block ads, use cloudflare upstream, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTM3LjIyMS4xOTQuOTWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLm5lZWIuaXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjE4NS4xNTYuMjA1LjIwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuC2Rucy5uZWViLml0Ci9kbnMtcXVlcnk
 
 ## neon0404-space-9cb208954784
 
@@ -6158,7 +5582,7 @@ nextdns.
 the first cloud-based private dns service that gives you full control over what is allowed and what is blocked on the internet. 300,000 domain resolution per month is free with non-filtering afterward until the end of the month. granular dashboard, each account can create multiple configurations, which can be used for multiple devices with prefixes to track activities on the dashboard. create a config id, support dot & doq
 No filtering, DNSSEC validation.
 
-sdns://AgUAAAAAAAAADjE0OS4yNDguMzYuMjM0IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpDmRucy5uZXh0ZG5zLmlvAS8
+sdns://AgUAAAAAAAAADjIwOS4yMDkuNTkuMjI3IJs0-sPjbn4rH-5IR6c3ZiLUziyHN4wuotRgRyPdP_YpDmRucy5uZXh0ZG5zLmlvAS8
 
 ## nguyendn-com-00221feae863
 
@@ -6238,7 +5662,7 @@ niyawe.de.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDQ2LjQuMTEyLjEwOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1kb2gubml5YXdlLmRlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADzIxMy4yMzkuMjIxLjE3M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1kb2gubml5YXdlLmRlCi9kbnMtcXVlcnk
 
 ## njalla-ef392e77d3a8
 
@@ -6384,14 +5808,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTc4LjEyLjE4MC4xNTCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG5zLm51YmVjaXRhLmJpegovZG5zLXF1ZXJ5
 
-## nukys-ca-bb5e32381ecc
-
-nukys.ca.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTIxNi4yMDkuMy4yMDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4MZG9oLm51a3lzLmNhCi9kbnMtcXVlcnk
-
 ## null31-57a150af69c2
 
 null31.
@@ -6424,14 +5840,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzE1OC4xMDEuNy4woIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy5vZmRvb20ubmV0Ci9kbnMtcXVlcnk
 
-## okgo4-net-24fe5743e694
-
-okgo4.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDE2NS4xNzMuMC41NqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5ob21lLm9rZ280Lm5ldAovZG5zLXF1ZXJ5
-
 ## oliverweinhold-de-82f25583d238
 
 oliverweinhold.de.
@@ -6463,14 +5871,6 @@ adblocking, also support dot
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTEwNC4yMDQuNjkuODSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4OZG5zLm9tYWRhLmNhZmUKL2Rucy1xdWVyeQ
-
-## omee4-ru-95e5ae01176c
-
-omee4.ru.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE5My4yMzMuMjIwLjg2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDGRucy5vbWVlNC5ydQovZG5zLXF1ZXJ5
 
 ## onedns-net-451130c53eb5
 
@@ -6526,7 +5926,7 @@ openbld.net.
 block ads, malicious. support dot, doh - http/2, tlsv1.3. without dns leaks. use own upstreams and update services.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTM4LjEwNy4yMzcuNDUgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikPYWRhLm9wZW5ibGQubmV0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADzEwNC4xNjcuMTk5LjEzNSCbNPrD425-Kx_uSEenN2Yi1M4shzeMLqLUYEcj3T_2KQ9hZGEub3BlbmJsZC5uZXQKL2Rucy1xdWVyeQ
 
 ## opendns-one-e60bee1f9403
 
@@ -6582,7 +5982,7 @@ oryxlabs.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjQ1LjE1Mi4xMzUuMTM1IBSVbFROCH8q_hwWnI2Lc3yDsDa5-Q9QNMSV6VQPSUUEEGRucy5vcnl4bGFicy5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjQ1LjE1Mi4xMzQuMTM0IBSVbFROCH8q_hwWnI2Lc3yDsDa5-Q9QNMSV6VQPSUUEEGRucy5vcnl4bGFicy5jb20KL2Rucy1xdWVyeQ
 
 ## osmenoga-com-723e2cf0cf98
 
@@ -6688,14 +6088,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTQ5LjIxMi4yMzUuMzSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4TcGFyYWRpc2UtaHVtYW4uc2hvcAovZG5zLXF1ZXJ5
 
-## pari-network-187de5d14dd8
-
-pari.network.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4yMjIuMTM5IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEGRucy5wYXJpLm5ldHdvcmsKL2Rucy1xdWVyeQ
-
 ## pastorov-ru-7e9c405cf56b
 
 pastorov.ru.
@@ -6759,14 +6151,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTQ5LjIxMi4yMzUuNDSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LcGVwZXRpby54eXoKL2Rucy1xdWVyeQ
-
-## persiannit-net-a7fb0b1af89c
-
-persiannit.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjMuMTcwIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zFGRhcnlhLnBlcnNpYW5uaXQubmV0Ci9kbnMtcXVlcnk
 
 ## pesaventofilippo-com-002de2955d79
 
@@ -6950,7 +6334,7 @@ privacy-dns.pw.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjEyOS4yMTIuMTM0LjYzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGGxhcy12ZWdhcy5wcml2YWN5LWRucy5wdwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTIwOS4zOC42My4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4YbGFzLXZlZ2FzLnByaXZhY3ktZG5zLnB3Ci9kbnMtcXVlcnk
 
 ## privacy-dns-pw-5c9114f5ca51
 
@@ -6966,7 +6350,7 @@ privacy-dns.pw.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjEyOS4yMTIuMTQ2LjUyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFnJvbWFuaWEucHJpdmFjeS1kbnMucHcKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTIwOS4zOC42My4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4Wcm9tYW5pYS5wcml2YWN5LWRucy5wdwovZG5zLXF1ZXJ5
 
 ## privacy-dns-pw-2b4ea6099c84
 
@@ -6991,14 +6375,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTEwNy4xNzAuMzEuMjmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PcHJpdmF0ZWJhcmQuY29tCi9kbnMtcXVlcnk
-
-## privatedns-org-b3f8fec6837f
-
-privatedns.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE5My41OC4xMjIuODOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4dZnJlZXdoaXRlbGlzdHMucHJpdmF0ZWRucy5vcmcKL2Rucy1xdWVyeQ
 
 ## privatenode-ru-ca25fe05c203
 
@@ -7095,30 +6471,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTg4LjExMi4zNC4yMDGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG9oLnB5cnkubWUKL2Rucy1xdWVyeQ
-
-## pzhg-me-8b72f97d20aa
-
-pzhg.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAACzQ1Ljc3LjMxLjY3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCmF0LnB6aGcubWUKL2Rucy1xdWVyeQ
-
-## pzhg-me-5e4f32f1606c
-
-pzhg.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjIxNi4xODkuMTQ3LjUwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDnZwc3VzMy5wemhnLm1lCi9kbnMtcXVlcnk
-
-## qpt-one-c9a7f5093222
-
-qpt.one.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS45MS4yMiBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcwxkbnMyLnFwdC5vbmUKL2Rucy1xdWVyeQ
 
 ## qqmcfw-tech-c91df4393d4a
 
@@ -7344,6 +6696,14 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzQzLjE1Ni4wLjc4oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEGRucy5yZXBpbmdlci5jb20KL2Rucy1xdWVyeQ
 
+## res-wang-adbe984a71fc
+
+res.wang.
+No additional information provided.
+DNSSEC validation.
+
+sdns://AgEAAAAAAAAADDQ1LjMyLjgyLjExOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgp4LnJlcy53YW5nCi9kbnMtcXVlcnk
+
 ## restena-92441a45de3f
 
 restena.
@@ -7366,7 +6726,7 @@ rethinkdns.
 an open-source stub resolver running in 200+ locations world-wide on cloudfare's network. fast, secure, private, transparent, configurable dns resolver. no ecs. implements cname cloaking. no-logs. code. configure custom blocklists with doh and dot option
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNC4yNi4xNS4zMCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJza3kucmV0aGlua2Rucy5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDEwNC4yNi4xNC4zMCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJza3kucmV0aGlua2Rucy5jb20KL2Rucy1xdWVyeQ
 
 ## rethinkdns-f7b11973066b
 
@@ -7374,7 +6734,7 @@ rethinkdns.
 an open-source stub resolver running in 200+ locations world-wide on cloudfare's network. fast, secure, private, transparent, configurable dns resolver. no ecs. implements cname cloaking. no-logs. code. configure custom blocklists with doh and dot option
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDEwNC4yNi4xNC4zMCBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxJza3kucmV0aGlua2Rucy5jb20LLzE6aWFhZ2FhPT0
+sdns://AgEAAAAAAAAADTE3Mi42Ny43MC4yNTQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MSc2t5LnJldGhpbmtkbnMuY29tCy8xOmlhYWdhYT09
 
 ## rewire-bd-cfe70d4fc630
 
@@ -7406,7 +6766,7 @@ rferee.dev.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDUuMjUzLjI0Ny40OaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhNyZXNvbHZlci5yZmVyZWUuZGV2Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTE1Mi42Ny45Mi4xMjegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4TcmVzb2x2ZXIucmZlcmVlLmRldgovZG5zLXF1ZXJ5
 
 ## rhscz-eu-68e76bb4ea51
 
@@ -7416,14 +6776,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDQ2LjM2LjM2LjE3MqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgxkbnMucmhzY3ouZXUKL2Rucy1xdWVyeQ
 
-## rin-sh-4707748403fc
-
-rin.sh.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjExNi4yMDMuNzIuMjM1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCmRucy5yaW4uc2gKL2Rucy1xdWVyeQ
-
 ## rinux-win-97dac36b8311
 
 rinux.win.
@@ -7431,14 +6783,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE0NC4yMS4zNy4yNDegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4NZG5zLnJpbnV4LndpbgovZG5zLXF1ZXJ5
-
-## rjls-me-5adf82e170d8
-
-rjls.me.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE2Mi4xOS42NS4xODSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LZG5zLnJqbHMubWUKL2Rucy1xdWVyeQ
 
 ## rl-analytix-de-cfdb2ba7f2b5
 
@@ -7455,14 +6799,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE0MS45NS42Ny4xMzSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QemV0bGFuZC5ybS1uaS51awovZG5zLXF1ZXJ5
-
-## rm-rf-cloud-598a7ea9b345
-
-rm-rf.cloud.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE3Mi42Ny4xMzkuNzAgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MQc3Vkby5ybS1yZi5jbG91ZAovZG5zLXF1ZXJ5
 
 ## robingroppe-de-220a4e4d42b2
 
@@ -7527,14 +6863,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjIxMy4yNTQuMTgyLjEzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCnJveWNvbS53aW4KL2Rucy1xdWVyeQ
-
-## rsaikat-com-1eb93f9ea432
-
-rsaikat.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzE1MC4xMzYuMTM4LjIyMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg1vLnJzYWlrYXQuY29tCi9kbnMtcXVlcnk
 
 ## rudolphdesigns-com-e54f652ea4a0
 
@@ -7624,21 +6952,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE2MC4xNi4xMzcuMjGgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4ddGsyLTQwNC00MzI2Ny52cy5zYWt1cmEubmUuanAKL2Rucy1xdWVyeQ
 
-## salamwarsi-com-5229f7785eea
-
-salamwarsi.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjEyOS4yMjUuMTEzLjg3oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnNoei5zYWxhbXdhcnNpLmNvbQovZG5zLXF1ZXJ5
-
 ## sarak-as-f4d01f023289
 
 sarak.as.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTcwLjI1My44MC4xNTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4MZG5zLnNhcmFrLmFzCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTcwLjI1My44MC4xNTegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4MZG5zLnNhcmFrLmFzCi9kbnMtcXVlcnk
 
 ## sarakas-net-b06eeb766989
 
@@ -7646,7 +6966,7 @@ sarakas.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTcwLjI1My44MC4xNTigjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLnNhcmFrYXMubmV0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADTcwLjI1My44MC4xNTegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLnNhcmFrYXMubmV0Ci9kbnMtcXVlcnk
 
 ## sarilouis-com-5aa4c57980fb
 
@@ -7743,14 +7063,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjQ2LjEwMi4xNTYuMTgwoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuGGtvcnJpZG9yLnNlbWlhLWluZnJhLm5ldAovZG5zLXF1ZXJ5
-
-## senthil-us-07b6fe13574a
-
-senthil.us.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjEyOS4yMTMuMTM4Ljk1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEmFkZ3VhcmQuc2VudGhpbC51cwovZG5zLXF1ZXJ5
 
 ## server-my-id-c0a1f0d643db
 
@@ -7886,7 +7198,7 @@ silen.org.
 block ads
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS42Mi4xNTggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLnNpbGVuLm9yZwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTE3Mi42Ny4xMzcuMTggbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNZG5zLnNpbGVuLm9yZwovZG5zLXF1ZXJ5
 
 ## simplylinux-ch-f10c36fd59a7
 
@@ -7936,14 +7248,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAACjkxLjk4Ljg2LjWgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG5zLnNrdHIuY29tLnRyCi9kbnMtcXVlcnk
 
-## sledge-cc-98e9f7990d94
-
-sledge.cc.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjIwNy4yMTEuMTgzLjI1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDWRucy5zbGVkZ2UuY2MKL2Rucy1xdWVyeQ
-
 ## sleziona-org-4732ef5cf89a
 
 sleziona.org.
@@ -7974,7 +7278,7 @@ smartguard.
 customizable policy and filtering, support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTUuMTYxLjE5MS4xMDQg-hWXjSnWbY4XkzNEeALNfOIOLk4ffFuYVTYLn8Ai3r4RZG5zLnNtYXJ0Z3VhcmQuaW8KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADjQ2LjE2NS4yNTIuMTQ3IPoVl40p1m2OF5MzRHgCzXziDi5OH3xbmFU2C5_AIt6-EWRucy5zbWFydGd1YXJkLmlvCi9kbnMtcXVlcnk
 
 ## sneakypanda-org-56d2feaa4a1a
 
@@ -7999,14 +7303,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAACjk1LjMxLjEuOTOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4LYWcuc25ya2EucnUKL2Rucy1xdWVyeQ
-
-## soeda-jp-b1983661c3c0
-
-soeda.jp.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM1LjIxMi4yNTAuNjmgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RbnMtY2hpbGQuc29lZGEuanAKL2Rucy1xdWVyeQ
 
 ## softcloud-pe-4ac38d8c8234
 
@@ -8096,14 +7392,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE5My4xMzguODEuODAgCxm98v6XCz_2h-COTzKB7wo9w_7yEGb1xTdGz_3DQYsScmVzb2x2ZS5zcnYtcHJvLmRlCi9kbnMtcXVlcnk
 
-## srv-pro-de-c6130ae90017
-
-srv-pro.de.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM3LjExNC40MC4xNDQgCxm98v6XCz_2h-COTzKB7wo9w_7yEGb1xTdGz_3DQYsUcmVzb2x2ZTAyLnNydi1wcm8uZGUKL2Rucy1xdWVyeQ
-
 ## ssrahul96-xyz-f934206897c1
 
 ssrahul96.xyz.
@@ -8143,14 +7431,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE4OC4xMjcuMjQ3LjQ1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFWFkZ3VhcmQyLnN0ZWFsYml0LmNvbQovZG5zLXF1ZXJ5
-
-## stelledge-com-5481ab960389
-
-stelledge.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE0Mi45MS4xMDIuNDMgmzT6w-Nufisf7khHpzdmItTOLIc3jC6i1GBHI90_9ikRc2cyLnN0ZWxsZWRnZS5jb20KL2Rucy1xdWVyeQ
 
 ## stirringphoto-com-2865dd06ccb5
 
@@ -8239,22 +7519,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTg4LjExNi4yMDAuMzCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4QZG5zLnN2LXphdW5lci5hdAovZG5zLXF1ZXJ5
-
-## swagatosikdar-in-fc7236606a69
-
-swagatosikdar.in.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNzUuMjM0IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEHN3YWdhdG9zaWtkYXIuaW4KL2Rucy1xdWVyeQ
-
-## sweethome-in-eu-org-9c8c7c3ceab3
-
-sweethome.in.eu.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjEyOS4xNTQuMzUuMTk5IJRq0Q0bVAt-COHOCim4PL_Nyl_hsJ6bi7sOV67HMIVpE3N3ZWV0aG9tZS5pbi5ldS5vcmcKL2Rucy1xdWVyeQ
 
 ## swhome-by-726e31f80e1d
 
@@ -8352,14 +7616,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE5NC4zOS4yMDQuMTI0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEXRhcnRhbmJhaG4uZXUub3JnCi9kbnMtcXVlcnk
 
-## teaminfo-fr-3bed06aec28c
-
-teaminfo.fr.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDUxLjE3OC4xNDEuMaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg9kbnMudGVhbWluZm8uZnIKL2Rucy1xdWVyeQ
-
 ## tebinulrich-de-38114dd36c48
 
 tebinulrich.de.
@@ -8382,7 +7638,7 @@ technostriker.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDE0Ny41Ljk3LjE5M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVkbnMudGVjaG5vc3RyaWtlci5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADTE5My4xMjMuNjQuNDegjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4VZG5zLnRlY2hub3N0cmlrZXIuY29tCi9kbnMtcXVlcnk
 
 ## techsakh-ru-fa9798c460f7
 
@@ -8398,7 +7654,7 @@ teej.xyz.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xODQuMjQxIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEXRoYWtrYWxpLnRlZWoueHl6Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDEwNC4yMS4xOS4zNSBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxF0aGFra2FsaS50ZWVqLnh5egovZG5zLXF1ZXJ5
 
 ## tehnopron-org-5cb1ed762e66
 
@@ -8414,7 +7670,7 @@ telekom deutschland.
 support dot
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzIxNy4wLjQzLjY2oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy50ZWxla29tLmRlCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDIxNy4wLjQzLjE0NqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg5kbnMudGVsZWtvbS5kZQovZG5zLXF1ZXJ5
 
 ## telesterion-de-0dab25cb8883
 
@@ -8423,14 +7679,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE1Ny45MC4xMjkuMTEyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuFGd1YXJkLnRlbGVzdGVyaW9uLmRlCi9kbnMtcXVlcnk
-
-## tenclubamst-ru-015249ab98e5
-
-tenclubamst.ru.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDIuMjYuMjU1LjExOKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLg50ZW5jbHViYW1zdC5ydQovZG5zLXF1ZXJ5
 
 ## terabit-net-id-10b9e4fb5684
 
@@ -8519,14 +7767,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjEzNC4xOTUuMTg3LjM5II0TmIHO-GzmuAoWSED0B5c7wawUxm7Yy71hKyGL3prQF2Jsb2NrZXIudGhldGhvcnNlbnMub3JnCi9kbnMtcXVlcnk
-
-## tiags-fr-8e0c8c0a6dfe
-
-tiags.fr.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDIxNy4xNTQuOC44NqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhBhZGd1YXJkLnRpYWdzLmZyCi9kbnMtcXVlcnk
 
 ## tiarap-91045084d97c
 
@@ -8624,14 +7864,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzUuMjUzLjYyLjkyoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEWFwcHMudHJ1Y2tiZWwuY29tCi9kbnMtcXVlcnk
 
-## truckbel-com-174a590803ef
-
-truckbel.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDUuMTg4LjU0LjI1MKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhF5dW5vLnRydWNrYmVsLmNvbQovZG5zLXF1ZXJ5
-
 ## tschoerner-eu-d039a2ffdeee
 
 tschoerner.eu.
@@ -8662,7 +7894,7 @@ tujenasnaszato.xyz.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTIwOS4zOC42My4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4SdHVqZW5hc25hc3phdG8ueHl6Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADjEyOS4yMTIuMTM0LjYzoIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnR1amVuYXNuYXN6YXRvLnh5egovZG5zLXF1ZXJ5
 
 ## twilightparadox-com-3d05d8f58054
 
@@ -8768,14 +8000,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDY4LjE4My4zOC40NKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLh1kbnMxLnVuZGVyc3RhbmRpbmdjeWJlci5jby51awovZG5zLXF1ZXJ5
 
-## unerror-network-75e3da9bdd34
-
-unerror.network.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTEwNC4yMS40NC4xMDQgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MTZG5zLnVuZXJyb3IubmV0d29yawovZG5zLXF1ZXJ5
-
 ## unpak-ac-id-05f328c9f9e3
 
 unpak.ac.id.
@@ -8790,7 +8014,7 @@ unruly citizen.
 support dot & doq
 No logging, No filtering, DNSSEC validation.
 
-sdns://AgcAAAAAAAAADDQ1Ljc5LjE2My41MqCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLht4eXowMS1zcnYudW5ydWx5Y2l0aXplbi5jb20KL2Rucy1xdWVyeQ
+sdns://AgcAAAAAAAAADTE0MC44Mi40MS4yNDOgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4beHl6MDEtc3J2LnVucnVseWNpdGl6ZW4uY29tCi9kbnMtcXVlcnk
 
 ## unx-io-987e19e62c9c
 
@@ -8838,7 +8062,7 @@ v.recipes.
 all variants benefit from anycast network, per-request pacing, and some more optimizations (doh3, caching, etc.). see the real-time dns metrics and performance data for information such as cache hit rate, requests over time, and more. check the page directly for other information such as notes and technical details.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzEwNC4yNi41LjY3IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCXYucmVjaXBlcwgvZG5zLWVjcw
+sdns://AgEAAAAAAAAACzEwNC4yNi40LjY3IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zCXYucmVjaXBlcwgvZG5zLWVjcw
 
 ## vaioswolke-xyz-eb10c427d581
 
@@ -8928,22 +8152,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjE2Ny45OS4xNTAuMTM0oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuDmRucy52aW5ueXAueHl6Ci9kbnMtcXVlcnk
 
-## virelonix-com-5a05c8e7d6e4
-
-virelonix.com.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTE0NC4zMS4xNjUuNDKgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4RZG5zLnZpcmVsb25peC5jb20KL2Rucy1xdWVyeQ
-
-## virttec-net-ea3965b7bff1
-
-virttec.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4yMDYuMTk1IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEWFsaW5hLnZpcnR0ZWMubmV0Ci9kbnMtcXVlcnk
-
 ## vkname-com-4fd1d87489d8
 
 vkname.com.
@@ -8998,7 +8206,7 @@ vrtmrz.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNTIuMjA0IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEGd3LWV4LnZydG1yei5uZXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDEwNC4yMS4yLjEyNyBuYqDv1goE2T8vhktURCcXpmbAOMjHBUavYxnk9GovcxBndy1leC52cnRtcnoubmV0Ci9kbnMtcXVlcnk
 
 ## vseti-top-c5417d120de2
 
@@ -9079,14 +8287,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAADTE4NS4xNi42MC4xOTSgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PZG9oLndlYm5tYWlsLmRlCi9kbnMtcXVlcnk
-
-## wehao-net-404576617616
-
-wehao.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTM4LjU1LjExOS4xODCgjFAzlz_-T_HvCqkphPyTKBunqSeO-L9kEia4mNENTnSgNp0c-FjjCcAqooJMN2PhLAWXXgMpG_8rtGJWe8vpPyEgMu27Ecwlj74zws0koUknDwvm9Eb1cmSzvRwluYUzJy4PcmVzb3Yud2VoYW8ubmV0Ci9kbnMtcXVlcnk
 
 ## wellstsai-com-e6a3ee155a1b
 
@@ -9232,14 +8432,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjg3LjIxMi4yMjcuMTYxIJEqOHyQL4XS58h6exQtrVsUbkrrxfkoQqwCLDp4FMTgDWRucy53b3JreC5kZXYKL2Rucy1xdWVyeQ
 
-## workx-dev-3a81bcf679e0
-
-workx.dev.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADTEwNC4yMS41NS4xNjEgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MOZG5zMi53b3JreC5kZXYKL2Rucy1xdWVyeQ
-
 ## wozcom-ru-f330b8949e55
 
 wozcom.ru.
@@ -9302,7 +8494,7 @@ xfinity.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDk2LjEwNi43LjIzMiD6FZeNKdZtjheTM0R4As184g4uTh98W5hVNgufwCLevg9kb2gueGZpbml0eS5jb20KL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAADDk2LjEwNi43LjIzNCD6FZeNKdZtjheTM0R4As184g4uTh98W5hVNgufwCLevg9kb2gueGZpbml0eS5jb20KL2Rucy1xdWVyeQ
 
 ## xfinity-com-dff15b583d9d
 
@@ -9310,7 +8502,7 @@ xfinity.com.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADDk2LjEwNi43LjIzMiD6FZeNKdZtjheTM0R4As184g4uTh98W5hVNgufwCLevhZkb2gyLmdzbGIyLnhmaW5pdHkuY29tCi9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAADDk2LjEwNi43LjIzNCD6FZeNKdZtjheTM0R4As184g4uTh98W5hVNgufwCLevhZkb2gyLmdzbGIyLnhmaW5pdHkuY29tCi9kbnMtcXVlcnk
 
 ## xhost-tw-1c92bd2af46e
 
@@ -9342,7 +8534,7 @@ xlion.tw.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xNDAuMTc1IG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zDGRucy54bGlvbi50dwovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADTEwNC4yMS41NC4xNzAgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MMZG5zLnhsaW9uLnR3Ci9kbnMtcXVlcnk
 
 ## xuispx-xyz-c3d35521dd44
 
@@ -9350,7 +8542,7 @@ xuispx.xyz.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADTEwNC4yMS4xNS4yMTcgbmKg79YKBNk_L4ZLVEQnF6ZmwDjIxwVGr2MZ5PRqL3MNYWcueHVpc3B4Lnh5egovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADjE3Mi42Ny4xNjQuMTMwIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zDWFnLnh1aXNweC54eXoKL2Rucy1xdWVyeQ
 
 ## xuming-studio-82bdfd0fa8ff
 
@@ -9390,7 +8582,7 @@ y2f.xyz.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAADzE3OS4yNTMuMjU1LjEzOaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMueTJmLnh5egovZG5zLXF1ZXJ5
+sdns://AgEAAAAAAAAADDQ1LjEyOS45LjE0M6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgtkbnMueTJmLnh5egovZG5zLXF1ZXJ5
 
 ## yandex-net-64043d87c8be
 
@@ -9398,7 +8590,7 @@ yandex.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACTc3Ljg4LjguOCAfoX_ObDDtbw3sSwas9BpsjE_wMgInWystIWh0TbH3mBljb21tb24uZG90LmRucy55YW5kZXgubmV0Ci9kbnMtcXVlcnk
+sdns://AgEAAAAAAAAACTc3Ljg4LjguMSAfoX_ObDDtbw3sSwas9BpsjE_wMgInWystIWh0TbH3mBljb21tb24uZG90LmRucy55YW5kZXgubmV0Ci9kbnMtcXVlcnk
 
 ## yandex-net-9f043aa71100
 
@@ -9414,7 +8606,7 @@ yandex.net.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACjc3Ljg4LjguODggH6F_zmww7W8N7EsGrPQabIxP8DICJ1srLSFodE2x95gXc2FmZS5kb3QuZG5zLnlhbmRleC5uZXQKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAACTc3Ljg4LjguMiAfoX_ObDDtbw3sSwas9BpsjE_wMgInWystIWh0TbH3mBdzYWZlLmRvdC5kbnMueWFuZGV4Lm5ldAovZG5zLXF1ZXJ5
 
 ## yazilimatolye-com-07943e991b7c
 
@@ -9447,14 +8639,6 @@ No additional information provided.
 DNSSEC validation.
 
 sdns://AgEAAAAAAAAACzMuNzUuMTIyLjg5oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuCnlvdmJhay5jb20KL2Rucy1xdWVyeQ
-
-## ys4-de-c65fafe672b0
-
-ys4.de.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADDEwNC4yMS4zOS4xN6CMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgZ5czQuZGUKL2Rucy1xdWVyeQ
 
 ## yu-dev-e0f844397262
 
@@ -9504,14 +8688,6 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADjExOC4yNy4xMjUuMjM1oIxQM5c__k_x7wqpKYT8kygbp6knjvi_ZBImuJjRDU50oDadHPhY4wnAKqKCTDdj4SwFl14DKRv_K7RiVnvL6T8hIDLtuxHMJY--M8LNJKFJJw8L5vRG9XJks70cJbmFMycuEnl1dmVsaXJ0dXQud2Vic2l0ZQovZG5zLXF1ZXJ5
 
-## yuyz-net-eacf29202df1
-
-yuyz.net.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE4NS4yMjIuMjE3LjcxILlEuNF4OYsiyCIS-Rt0Qj4wDm9SdtuUSrhngAQ-pcO4DGRucy55dXl6Lm5ldAovZG5zLXF1ZXJ5
-
 ## yuzia-cc-897a8ab1dccf
 
 yuzia.cc.
@@ -9544,29 +8720,13 @@ DNSSEC validation.
 
 sdns://AgEAAAAAAAAADDg5LjQzLjE3NC4xMKCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLgZ6ZG4ucm8KL2Rucy1xdWVyeQ
 
-## zemows-industries-3c644d822617
-
-zemows.industries.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADzE2Mi4yMjEuMjE4LjI0MaCMUDOXP_5P8e8KqSmE_JMoG6epJ474v2QSJriY0Q1OdKA2nRz4WOMJwCqigkw3Y-EsBZdeAykb_yu0YlZ7y-k_ISAy7bsRzCWPvjPCzSShSScPC-b0RvVyZLO9HCW5hTMnLhVkbnMuemVtb3dzLmluZHVzdHJpZXMKL2Rucy1xdWVyeQ
-
 ## zernico-de-25b57c1e17e9
 
 zernico.de.
 No additional information provided.
 DNSSEC validation.
 
-sdns://AgEAAAAAAAAACzEwNC4yMS4zMi4xIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zHGFkZ3VhcmQta2FydG9mZmVsLnplcm5pY28uZGUKL2Rucy1xdWVyeQ
-
-## zesi-org-c47233153b7f
-
-zesi.org.
-No additional information provided.
-DNSSEC validation.
-
-sdns://AgEAAAAAAAAADjE3Mi42Ny4xODYuMTIxIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zEGFkZ3VhcmQuemVzaS5vcmcKL2Rucy1xdWVyeQ
+sdns://AgEAAAAAAAAACzEwNC4yMS4xNi4xIG5ioO_WCgTZPy-GS1REJxemZsA4yMcFRq9jGeT0ai9zHGFkZ3VhcmQta2FydG9mZmVsLnplcm5pY28uZGUKL2Rucy1xdWVyeQ
 
 ## zombire-ru-434e69350ea3
 
