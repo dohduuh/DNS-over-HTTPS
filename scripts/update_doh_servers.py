@@ -8,6 +8,7 @@ import json
 import re
 import socket
 import select
+import subprocess
 import time
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -24,6 +25,7 @@ MARKDOWN_OUTPUT = Path("data/doh-servers.md")
 # Replace this with the public key from your own Minisign key pair.
 # Do not use the DNSCrypt project key unless you own its matching secret key.
 MINISIGN_PUBLIC_KEY = "RWRB6dGlvqOeI2Dx9yiNxgpcl2HoKwGgiT4ro2jA+h0rIY4lP8Gg5MZK"
+DOH_TEST_DNS_QUERY = "AAABAAABAAAAAAAAA3d3dwVpY2FubgNvcmcAAAEAAQ"
 
 
 def make_id(base_url: str) -> str:
@@ -419,6 +421,38 @@ def make_doh_stamp(server: dict) -> str:
     return "sdns://" + encoded
 
 
+def check_doh_active(server: dict) -> bool:
+    """Check whether the resolver answers a DNS wire-format query over DoH."""
+    separator = "&" if "?" in server["base_url"] else "?"
+    url = f"{server['base_url']}{separator}dns={DOH_TEST_DNS_QUERY}"
+    try:
+        result = subprocess.run(
+            [
+                "curl", "-v",
+                "--max-time", "15",
+                "--output", "/dev/null",
+                "--write-out", "%{http_code}",
+                "-H", "Accept: application/dns-message",
+                url,
+            ],
+            capture_output=True,
+            text=True,
+            timeout=20,
+            check=False,
+        )
+        status_code = result.stdout.strip()
+        active = result.returncode == 0 and status_code.startswith("2")
+        if not active:
+            print(
+                f"Inactive DoH endpoint {server['base_url']}: "
+                f"curl exit={result.returncode}, HTTP={status_code or 'unknown'}"
+            )
+        return active
+    except (OSError, subprocess.TimeoutExpired) as error:
+        print(f"DoH active check failed for {server['base_url']}: {error}")
+        return False
+
+
 def markdown_slug(value: str) -> str:
     """Create a simple lowercase heading slug."""
     slug = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
@@ -459,24 +493,16 @@ def render_markdown(servers: list[dict]) -> str:
         endpoint_id = server.get("id", "")
         heading = f"{markdown_slug(name)}-{endpoint_id}" if endpoint_id else markdown_slug(name)
         comment = server.get("comment") or "No additional information provided."
-        try:
-            stamp = make_doh_stamp(server)
-        except Exception as first_error:
-            # Retry once after a short delay before excluding the endpoint
-            # from Markdown. The endpoint remains in the JSON output.
-            print(
-                f"Retrying {server.get('base_url', '')} in 1 second: "
-                f"{first_error}"
-            )
-            time.sleep(1)
+        if server.get("active") is not True:
+            continue
 
+        stamp = server.get("_stamp")
+        if not stamp:
+            # Defensive fallback for callers that provide already-active servers.
             try:
                 stamp = make_doh_stamp(server)
-            except Exception as second_error:
-                print(
-                    f"Skipping {server.get('base_url', '')} in Markdown "
-                    f"after retry: {second_error}"
-                )
+            except Exception as error:
+                print(f"Skipping {server.get('base_url', '')} in Markdown: {error}")
                 continue
 
         properties = []
@@ -552,16 +578,43 @@ def main() -> None:
     if not servers:
         raise RuntimeError("Parsed the table, but found no DoH endpoint URLs.")
 
+    # Generate each DNS stamp first, then probe the endpoint using the same
+    # DNS-over-HTTPS GET request used by the published curl check.
+    for server in servers:
+        stamp = None
+        try:
+            stamp = make_doh_stamp(server)
+        except Exception as first_error:
+            print(
+                f"Retrying DNS stamp generation for {server['base_url']} "
+                f"in 1 second: {first_error}"
+            )
+            time.sleep(1)
+            try:
+                stamp = make_doh_stamp(server)
+            except Exception as second_error:
+                print(
+                    f"DNS stamp generation failed for {server['base_url']}: "
+                    f"{second_error}"
+                )
+
+        server["active"] = stamp is not None and check_doh_active(server)
+        if stamp is not None:
+            server["_stamp"] = stamp
+
+    markdown = render_markdown(servers)
+    json_servers = [
+        {key: value for key, value in server.items() if key != "_stamp"}
+        for server in servers
+    ]
+
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(
-        json.dumps({"servers": servers}, indent=2, ensure_ascii=False) + "\n",
+        json.dumps({"servers": json_servers}, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
 
-    MARKDOWN_OUTPUT.write_text(
-        render_markdown(servers),
-        encoding="utf-8",
-    )
+    MARKDOWN_OUTPUT.write_text(markdown, encoding="utf-8")
 
     print(f"Wrote {len(servers)} DoH endpoints to {OUTPUT}")
     print(f"Wrote Markdown list to {MARKDOWN_OUTPUT}")
