@@ -618,7 +618,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "1bed6c66ec8c",
@@ -638,7 +638,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "adblocking. also support dot & doq",
-      "active": true
+      "active": false
     },
     {
       "id": "b4b8ae26e42a",
@@ -868,7 +868,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "ecc90f850d0c",
@@ -1568,7 +1568,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "eb5ef0e09b67",
@@ -2838,7 +2838,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "4440076d552f",
@@ -3308,7 +3308,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "16ef265267c1",
@@ -3618,7 +3618,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "c6dc94f6bcd1",
@@ -3868,7 +3868,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "d7c326cb23f7",
@@ -4378,7 +4378,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "support dot, also resolve handshake domains",
-      "active": true
+      "active": false
     },
     {
       "id": "73ea010a7671",
@@ -4468,7 +4468,7 @@
       "flag_nofilter": true,
       "flag_dnssec": true,
       "comment": "no logging, dnssec, no filter",
-      "active": true
+      "active": false
     },
     {
       "id": "20b8540514c0",
@@ -5108,7 +5108,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "f0fc9165b35e",
@@ -5138,7 +5138,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "45ecc2ea5b8c",
@@ -5358,7 +5358,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "free, non-commercial eu public dns servers with security filtering",
-      "active": false
+      "active": true
     },
     {
       "id": "e7ea2d1445d9",
@@ -5368,7 +5368,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "free, non-commercial eu public dns servers with security filtering",
-      "active": false
+      "active": true
     },
     {
       "id": "45698028d75f",
@@ -5378,7 +5378,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "free, non-commercial eu public dns servers with security filtering",
-      "active": false
+      "active": true
     },
     {
       "id": "af881257963f",
@@ -5388,7 +5388,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "free, non-commercial eu public dns servers with security filtering",
-      "active": false
+      "active": true
     },
     {
       "id": "89fa32fa6ae0",
@@ -5488,7 +5488,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "761026ce64df",
@@ -6518,7 +6518,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "5f22db13d138",
@@ -6968,7 +6968,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "2ed862011eee",
@@ -7018,7 +7018,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "0752036e89cb",
@@ -7118,7 +7118,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "75511a2ffe92",
@@ -8238,7 +8238,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "ef392e77d3a8",
@@ -8428,7 +8428,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "57a150af69c2",
@@ -8618,7 +8618,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "a15256ae3cf7",
@@ -8868,7 +8868,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "d503171e7ff4",
@@ -9008,7 +9008,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "3ed0f38368f3",
@@ -9018,7 +9018,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "10545c339518",
@@ -9508,7 +9508,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "61b69e2e7298",
@@ -9571,6 +9571,16 @@
       "active": true
     },
     {
+      "id": "622190977406",
+      "name": "Reaslity DNS",
+      "base_url": "https://dns.reaslity.com/dns-query",
+      "flag_nolog": true,
+      "flag_nofilter": true,
+      "flag_dnssec": true,
+      "comment": "Small pilot run from Colombia. Filtered variants: /malware, /kids, /teens. Policy",
+      "active": true
+    },
+    {
       "id": "f1e63a91c4f4",
       "name": "redhosting.com.ar",
       "base_url": "https://dns.redhosting.com.ar/dns-query",
@@ -9578,7 +9588,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "block ads & gambling, use cloudflare upstream, support dot",
-      "active": true
+      "active": false
     },
     {
       "id": "0bd38e1268a8",
@@ -9628,7 +9638,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "d0c273ad2576",
@@ -9648,7 +9658,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "92441a45de3f",
@@ -9748,7 +9758,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "97dac36b8311",
@@ -9818,7 +9828,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "e4f7ce44808f",
@@ -9928,7 +9938,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "40f4bb04bb65",
@@ -10238,7 +10248,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "7a715ab9bc24",
@@ -10258,7 +10268,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "b0a76843d0ed",
@@ -10268,7 +10278,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "62dcdc3c7c92",
@@ -10398,7 +10408,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "98e9f7990d94",
@@ -10478,7 +10488,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "b1983661c3c0",
@@ -10678,7 +10688,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "20c1188d32df",
@@ -10688,7 +10698,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "5481ab960389",
@@ -10868,7 +10878,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": false
+      "active": true
     },
     {
       "id": "d6107e7636eb",
@@ -11138,7 +11148,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "full mixed resolver pool.",
-      "active": true
+      "active": false
     },
     {
       "id": "3e360ff8aebe",
@@ -11798,7 +11808,7 @@
       "flag_nofilter": false,
       "flag_dnssec": true,
       "comment": "",
-      "active": true
+      "active": false
     },
     {
       "id": "5b2ca9558190",
